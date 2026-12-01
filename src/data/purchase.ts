@@ -21,9 +21,9 @@
 export type SaleGroup = 'tk' | 'sd1' | 'sd2';
 
 export const purchaseLinks: Record<SaleGroup, string> = {
-  tk: 'https://petualanganpintar.myr.id/pl/petualangan-pintar-playgroup-dan-tk',
-  sd1: 'https://petualanganpintar.myr.id/pl/petualangan-pintar-sd-kelas-1-2',
-  sd2: 'https://petualanganpintar.myr.id/pl/petualangan-pintar-sd-kelas-3-4',
+  tk: 'https://edupay.myr.id/pl/petualangan-pintar-playgroup-dan-tk',
+  sd1: 'https://edupay.myr.id/pl/petualangan-pintar-sd-kelas-1-2',
+  sd2: 'https://edupay.myr.id/pl/petualangan-pintar-sd-kelas-3-4',
 };
 
 /** Link bayar kelompok itu, atau null kalau belum diisi. */
