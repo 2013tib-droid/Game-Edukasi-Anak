@@ -6,10 +6,10 @@ import BackIcon from '@/engine/ui/BackIcon';
 import PlayIcon from '@/engine/ui/PlayIcon';
 import SplashScreen from '@/app/SplashScreen';
 import { findGame, gameListPath } from '@/games/registry';
-import { useAuth } from '@/auth/AuthContext';
 import { removeDevice, type DeviceInfo } from '@/auth/entitlements';
 import { useGameAccess } from '@/portal/useGameAccess';
 import { countFreePlay } from '@/portal/stats';
+import LockScreen from '@/portal/LockScreen';
 
 /**
  * Gerbang akses + pemuat config.
@@ -21,41 +21,9 @@ import { countFreePlay } from '@/portal/stats';
  * Config game baru diunduh SESUDAH akses terbukti — jangan pindahkan
  * `meta.load()` ke atas gerbang ini.
  */
-/**
- * Ikon layar terkunci: naga maskot menawarkan kunci di samping gemboknya
- * (`public/assets/ui/terkunci.webp`). Emoji 🔒 tetap jadi cadangan lewat
- * `onError` — kontrak yang sama dengan `PartyPic`/`MascotPic`/`ErrorBoundary`,
- * jadi layar ini tak pernah kehilangan ikonnya. Lihat
- * docs/prompt-gambar-gembok.md.
- *
- * Gembok kecil di kartu portal (`GroupPage`, 22px) SENGAJA tetap emoji: di
- * ukuran itu ilustrasi jadi noda, dan di sana gemboknya cuma penanda.
- */
-function LockPic() {
-  const [failed, setFailed] = useState(false);
-  if (failed) {
-    return (
-      <div className="game-big-emoji" aria-hidden>
-        🔒
-      </div>
-    );
-  }
-  return (
-    <img
-      className="game-big-lock"
-      src={`${import.meta.env.BASE_URL}assets/ui/terkunci.webp`}
-      alt=""
-      aria-hidden
-      draggable={false}
-      onError={() => setFailed(true)}
-    />
-  );
-}
-
 export default function GamePage() {
   const { gameId } = useParams<{ gameId: string }>();
   const navigate = useNavigate();
-  const { user } = useAuth();
   const meta = gameId ? findGame(gameId) : undefined;
   const [config, setConfig] = useState<AnyGameConfig | null>(null);
 
@@ -96,25 +64,9 @@ export default function GamePage() {
   if (access.status === 'memeriksa') return <SplashScreen />;
 
   if (access.status === 'perlu-masuk' || access.status === 'perlu-aktivasi') {
-    return (
-      <div className="game-center">
-        <LockPic />
-        <h1>{meta.title}</h1>
-        <p style={{ fontSize: 20, maxWidth: 420 }}>
-          Game ini bagian dari versi lengkap. Minta bantuan Ayah/Bunda untuk membukanya ya!
-        </p>
-        {access.status === 'perlu-aktivasi' || user ? (
-          <Link to="/aktivasi" className="btn btn--primary">
-            🔑 Masukkan Kode Aktivasi
-          </Link>
-        ) : (
-          <Link to="/masuk" className="btn btn--primary">
-            👨‍👩‍👧 Masuk Akun Orang Tua
-          </Link>
-        )}
-        {backToGroup}
-      </div>
-    );
+    // Belum dibeli: layar gembok dua lapis (anak → gerbang orang tua →
+    // halaman jualan). Lihat `LockScreen`.
+    return <LockScreen meta={meta} back={backToGroup} />;
   }
 
   if (access.status === 'perangkat-penuh') {

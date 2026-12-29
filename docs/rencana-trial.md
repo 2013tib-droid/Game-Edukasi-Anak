@@ -88,7 +88,11 @@ pas.
 2. Saat launching, barulah `DEFAULT_LOCK_MODE` diubah jadi `'kunci'`
    (atau build dengan `VITE_LOCK_MODE=kunci`).
 3. Periksa layar gembok di `src/portal/GamePage.tsx` — apakah sudah berfungsi
-   sebagai ajakan membeli, bukan sekadar pesan "terkunci". **Belum diperiksa.**
+   sebagai ajakan membeli, bukan sekadar pesan "terkunci". ~~**Belum diperiksa.**~~
+   **Dikerjakan 2026-12-29**: layar gembok dua lapis — anak mendengar ajakan
+   minta bantuan Ayah/Bunda; orang tua, sesudah gerbang orang tua (soal
+   hitung), melihat contoh game, harga, tombol Beli, "Sudah punya kode?", dan
+   WhatsApp (`src/portal/LockScreen.tsx`).
 4. Verifikasi: buka `/kelompok/tk` dan `/kelompok/sd1` di mode `kunci` —
    masing-masing harus menampilkan tepat 1 game berlabel GRATIS tanpa gembok.
    **Sudah diuji headless 2026-09-22** (lihat CLAUDE.md).
@@ -97,4 +101,4 @@ pas.
 
 - Apakah progres game gratis benar-benar dibawa saat aktivasi (butuh cek
   apakah progres sekarang tersimpan per-perangkat atau per-akun).
-- Isi persis layar gembok sebagai halaman jualan.
+- ~~Isi persis layar gembok sebagai halaman jualan.~~ Lihat poin 3 di atas.

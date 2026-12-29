@@ -53,12 +53,15 @@ const ENGINE_SCOPE = 'engine';
 // `repeat` (AGAIN_LINE in Tracing.tsx — keep the two identical).
 // The last line = a locked stage on a `stageMap` is touched (LOCKED_LINE in
 // StageMapView.tsx — keep the two identical).
+// 'Game ini bagian dari versi lengkap…' = the locked-game screen (LOCK_LINE in
+// src/portal/LockScreen.tsx — keep the two identical).
 const ENGINE_LINES = [
   'Hebat! Kamu benar!',
   'Selamat! Kamu hebat sekali!',
   'Coba lagi, kamu pasti bisa!',
   'Bagus! Tulis sekali lagi!',
   'Tahap ini masih terkunci. Selesaikan tahap sebelumnya dulu ya!',
+  'Game ini bagian dari versi lengkap. Minta bantuan Ayah atau Bunda untuk membukanya, ya!',
 ];
 
 /**
