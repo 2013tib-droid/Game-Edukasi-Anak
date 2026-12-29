@@ -1,4 +1,6 @@
 import { useEffect, useRef, useState, type FormEvent } from 'react';
+import { createPortal } from 'react-dom';
+import './parent-gate.css';
 
 /**
  * Gerbang orang tua — Standar UX Anak di CLAUDE.md: "Area orang tua (akun,
@@ -17,6 +19,15 @@ import { useEffect, useRef, useState, type FormEvent } from 'react';
  *
  * Gerbang ini cuma penyaring anak, bukan keamanan: yang mengikat tetap
  * kepemilikan kelompok di Firestore.
+ *
+ * Dipakai di tiga pintu ke area orang tua: layar gembok, tombol
+ * "Orang Tua"/"Akun" di TopBar, dan lonceng pengumuman. Lolos TIDAK diingat:
+ * tiap ketukan ke pintu itu bertanya lagi, karena HP yang sama berpindah
+ * tangan ke anak beberapa menit kemudian.
+ *
+ * Digambar lewat portal ke <body>: `.topbar` memakai backdrop-filter, yang
+ * menjadikannya kotak acuan anak `position: fixed` — tanpa portal, latar
+ * gerbang dari TopBar/lonceng cuma menutupi bilah atasnya saja.
  */
 
 interface Sum {
@@ -63,7 +74,7 @@ export default function ParentGate({
     setSum((s) => newSum(s));
   }
 
-  return (
+  return createPortal(
     <div className="pgate" role="dialog" aria-modal="true" aria-labelledby="pgate-title">
       <form className="pgate__card" onSubmit={handleSubmit}>
         <h2 className="pgate__title" id="pgate-title">
@@ -100,6 +111,7 @@ export default function ParentGate({
           </button>
         </div>
       </form>
-    </div>
+    </div>,
+    document.body,
   );
 }
