@@ -1,11 +1,12 @@
 /**
  * Link bayar Mayar per kelompok — SATU-SATUNYA tempat link ini ditulis.
  *
- * Dipakai tombol "Beli" di kartu harga landing dan baris "Belum punya kode?"
- * di `/aktivasi`. Keduanya ada di AREA ORANG TUA. JANGAN pernah memasang link
- * ini di area anak (`/portal`, `/kelompok/*`, `/game/*`): standar UX anak
- * melarang pembelian dan link keluar di sana. Layar gembok game menaut ke
- * `/aktivasi`, bukan langsung ke sini.
+ * Dipakai tombol "Beli" di kartu harga landing, baris "Belum punya kode?"
+ * di `/aktivasi`, dan lapis orang tua layar gembok game (`LockScreen`) yang
+ * baru tampil SESUDAH lolos gerbang orang tua (`ParentGate`). Ketiganya AREA
+ * ORANG TUA. JANGAN pernah memasang link ini di area anak (`/portal`,
+ * `/kelompok/*`, `/game/*`) tanpa gerbang itu: standar UX anak melarang
+ * pembelian dan link keluar di sana.
  *
  * Nilai kosong = tombolnya tidak dirender sama sekali, jadi build tak pernah
  * menampilkan tombol mati.

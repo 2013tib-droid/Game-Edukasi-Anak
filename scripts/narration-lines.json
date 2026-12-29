@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-21",
-  "count": 2322,
-  "chars": 98428,
+  "generated": "2026-12-29",
+  "count": 2323,
+  "chars": 98515,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -5415,6 +5415,15 @@
     {
       "key": "bba8e787ee7e",
       "text": "Coba lagi, kamu pasti bisa!",
+      "scope": "engine",
+      "voice": "gadis",
+      "games": [
+        "engine"
+      ]
+    },
+    {
+      "key": "15e1e0cbe338",
+      "text": "Game ini bagian dari versi lengkap. Minta bantuan Ayah atau Bunda untuk membukanya, ya!",
       "scope": "engine",
       "voice": "gadis",
       "games": [

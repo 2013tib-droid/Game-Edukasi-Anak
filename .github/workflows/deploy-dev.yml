@@ -19,6 +19,7 @@
 # Cara memakai: tab Actions → "Deploy development" → Run workflow.
 #   - ref  : branch/commit yang di-build (bawaan: main)
 #   - nama : subfolder di /development/ (bawaan: diambil dari ref, mis. "main")
+#   - kunci: centang untuk build bergembok (mencoba layar gembok); bawaan terbuka
 # Beberapa nama boleh hidup bersamaan (mis. development/main/ dan
 # development/sd2/). Hapus subfoldernya dengan input `hapus`.
 #
@@ -40,6 +41,11 @@ on:
         default: ''
       hapus:
         description: 'Hapus subfolder ini dari Pages (tanpa build)'
+        required: false
+        type: boolean
+        default: false
+      kunci:
+        description: 'Build dengan gembok MENYALA (mode kunci, saklar 🔓/🔒 hidup) untuk mencoba layar gembok. Bawaan: terbuka'
         required: false
         type: boolean
         default: false
@@ -98,11 +104,12 @@ jobs:
           SITE_URL: https://2013tib-droid.github.io/Game-Edukasi-Anak/development/${{ steps.nama.outputs.nama }}/
           VITE_USE_HASH_ROUTER: '1'
           VITE_ALLOW_TEST_TOGGLE: '1'
-          VITE_LOCK_MODE: buka
           # Keputusan pemilik 2026-10-09: development SELALU terbuka (saklar
-          # disembunyikan, pilihan kunci di HP diabaikan). Hapus baris ini kalau
-          # mau mencoba alur terkunci lagi menjelang rilis.
-          VITE_FORCE_OPEN: '1'
+          # disembunyikan, pilihan kunci di HP diabaikan). Pengecualian
+          # (pemilik 2026-12-29): input `kunci` = build dengan gembok menyala
+          # dan saklar hidup, untuk mencoba layar gembok / gerbang orang tua.
+          VITE_LOCK_MODE: ${{ inputs.kunci && 'kunci' || 'buka' }}
+          VITE_FORCE_OPEN: ${{ !inputs.kunci && '1' || '' }}
         run: |
           npm ci
           npm run build
