@@ -6,6 +6,7 @@ import { isFirebaseConfigured } from '@/auth/firebase';
 import { fetchOwnedGroups } from '@/auth/entitlements';
 import { PaidOrderCard, usePaidOrders } from '@/auth/PaidOrders';
 import { formatDate, getUnreadIds, markAllRead } from '@/portal/notifications';
+import ParentGate from '@/portal/ParentGate';
 import './notifications.css';
 
 /**
@@ -24,10 +25,16 @@ import './notifications.css';
  * email, see `myPaidOrders`) sit on top with a one-tap "Aktifkan sekarang".
  * They are action items, not news: they keep counting in the badge until
  * activated, instead of being cleared by opening the panel.
+ *
+ * Opening the panel goes through `ParentGate` first: the bell sits on screens
+ * the child holds too, and the panel carries account actions ("Aktifkan
+ * sekarang") and parent news. Closing it needs no gate. The badge stays
+ * visible either way; it only counts.
  */
 export default function NotificationBell() {
   const { user } = useAuth();
   const [open, setOpen] = useState(false);
+  const [gate, setGate] = useState(false);
   const [unread, setUnread] = useState<string[]>([]);
   const [highlight, setHighlight] = useState<string[]>([]);
   const closeRef = useRef<HTMLButtonElement>(null);
@@ -81,6 +88,11 @@ export default function NotificationBell() {
       setOpen(false);
       return;
     }
+    setGate(true);
+  }
+
+  function openPanel() {
+    setGate(false);
     setHighlight(unread);
     markAllRead(visible);
     setUnread([]);
@@ -111,6 +123,8 @@ export default function NotificationBell() {
           </span>
         )}
       </button>
+
+      {gate && <ParentGate onPass={openPanel} onCancel={() => setGate(false)} />}
 
       {open && (
         <div className="notif__panel" role="dialog" aria-label="Pengumuman dan update">

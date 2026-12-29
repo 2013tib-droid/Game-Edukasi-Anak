@@ -162,9 +162,16 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
 
 ## Status Pengerjaan
 
+- **Gerbang orang tua di tombol "Orang Tua"/"Akun" dan lonceng** (2026-12-29, permintaan pemilik "Pasang gerbang lainnya"; temuan evaluasi poin 1). **Belum ter-deploy ke produksi.**
+  - `TopBar`: tombol akun sekarang `<button>` (bukan `<Link>`) yang membuka `ParentGate`; sesudah lolos baru `navigate()` ke `/masuk` atau `/aktivasi`. Berlaku di landing & portal (keduanya memakai `TopBar`).
+  - `NotificationBell`: ketukan untuk MEMBUKA panel melewati `ParentGate` dulu; menutup tidak. Badge tetap tampil (cuma angka).
+  - **Lolos gerbang tidak diingat**: tiap ketukan bertanya lagi, sama seperti layar gembok — HP yang sama berpindah tangan ke anak.
+  - `ParentGate` kini digambar lewat `createPortal` ke `<body>` dan gayanya pindah ke `src/portal/parent-gate.css`. **Jebakan:** `.topbar` memakai `backdrop-filter`, jadi anak `position: fixed` di dalamnya cuma menutupi bilah atas — tanpa portal, gerbang dari TopBar/lonceng terpotong.
+  - Nol narasi baru (gerbang memang tidak dinarasikan). Rute `/masuk` & `/aktivasi` sendiri tidak digerbang (orang tua yang membuka alamatnya langsung tidak ditanya).
+
 - **Layar gembok jadi halaman jualan, di balik gerbang orang tua** (2026-12-29, permintaan pemilik "Perbaiki layar gembok" dari evaluasi game; `docs/rencana-trial.md` poin 3). **Belum ter-deploy ke produksi.**
   - `src/portal/LockScreen.tsx` (dipakai `GamePage` untuk status `perlu-masuk`/`perlu-aktivasi`), dua lapis: **lapis anak** = gambar gembok (ketuk = dengar lagi), judul game, `LOCK_LINE` yang DIBACAKAN otomatis, tombol "Untuk Ayah/Bunda", Kembali — tanpa harga & tanpa link keluar. **Lapis orang tua** (sesudah `ParentGate`) = judul "Buka semua game {kelompok}", jumlah game (`playCount`), 3 contoh game (yang diketuk + 2 game berbayar berikon seni di kelompok yang sama), harga dari `priceLabel` di `groups.json` (sumber yang sama dengan `/aktivasi`), tombol "Beli Sekarang" ke link `purchase.ts` (tab baru), "Sudah punya kode?" → `/aktivasi`, WhatsApp dari `contact.ts`.
-  - **`src/portal/ParentGate.tsx` = gerbang orang tua pertama di app**: penjumlahan dua angka 13–39 yang selalu menyimpan, jawaban diketik (keyboard angka), tidak dinarasikan, salah = soal baru. Baru dipakai di layar gembok; tombol "Orang Tua"/lonceng belum digerbang (temuan evaluasi poin 1, terpisah).
+  - **`src/portal/ParentGate.tsx` = gerbang orang tua pertama di app**: penjumlahan dua angka 13–39 yang selalu menyimpan, jawaban diketik (keyboard angka), tidak dinarasikan, salah = soal baru. Sejak 2026-12-29 juga menjaga tombol "Orang Tua"/"Akun" dan lonceng (entri di atas).
   - Tombol lama "Masuk Akun Orang Tua"/"Masukkan Kode Aktivasi" hilang dari lapis anak; jalannya sekarang lewat lapis orang tua.
   - **Narasi baru 1 baris** di `ENGINE_LINES` (scope `engine`). Sampai render-narasi dijalankan, HP membacanya dengan suara bawaan.
   - Klik "Beli" dari layar gembok BELUM dihitung statistik: event baru perlu masuk `StatEvent` + `ALLOWED_EVENTS` functions + deploy backend.

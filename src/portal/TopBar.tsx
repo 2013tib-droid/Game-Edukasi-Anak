@@ -1,8 +1,10 @@
-import { Link } from 'react-router-dom';
+import { useState } from 'react';
+import { Link, useNavigate } from 'react-router-dom';
 import { HomeIcon, UserIcon } from '@/app/icons';
 import { useAuth } from '@/auth/AuthContext';
 import NotificationBell from '@/portal/NotificationBell';
 import LockToggle from '@/portal/LockToggle';
+import ParentGate from '@/portal/ParentGate';
 
 /**
  * App header — one cohesive frosted bar shared by the landing and portal, so
@@ -16,6 +18,11 @@ import LockToggle from '@/portal/LockToggle';
  * petunjuk akun di layar berubah jadi ajakan masuk lagi: terbaca persis
  * seperti keluar sendiri (laporan pemilik 2026-09-22). Satu sumber keputusan
  * = dua layar itu tidak bisa menyimpang lagi.
+ *
+ * Tombol akun (dan lonceng) ada di layar yang juga dipegang anak, jadi
+ * keduanya di balik `ParentGate` (Standar UX Anak: area akun & pembelian
+ * dipisah di balik gerbang orang tua). Karena itu tombolnya <button>, bukan
+ * <Link>: tujuannya baru dibuka sesudah soal gerbang terjawab.
  */
 const logo = `${import.meta.env.BASE_URL}assets/logo.svg`;
 
@@ -35,6 +42,9 @@ export default function TopBar({
   bell?: boolean;
 }) {
   const { user, loading } = useAuth();
+  const navigate = useNavigate();
+  const [gate, setGate] = useState(false);
+  const accountTo = user ? '/aktivasi' : '/masuk';
 
   return (
     <header className="topbar">
@@ -60,13 +70,23 @@ export default function TopBar({
             berarti setiap pemuatan halaman berkedip memperlihatkan keadaan
             keluar — keluhan yang sama dalam bentuk yang lebih kecil. */}
         {account && !loading && (
-          <Link
+          <button
+            type="button"
             className="topbar__btn topbar__btn--account"
-            to={user ? '/aktivasi' : '/masuk'}
+            onClick={() => setGate(true)}
           >
             <UserIcon />
             {user ? 'Akun' : 'Orang Tua'}
-          </Link>
+          </button>
+        )}
+        {gate && (
+          <ParentGate
+            onPass={() => {
+              setGate(false);
+              navigate(accountTo);
+            }}
+            onCancel={() => setGate(false)}
+          />
         )}
       </div>
     </header>

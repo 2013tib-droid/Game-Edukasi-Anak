@@ -1,0 +1,83 @@
+/* Gerbang orang tua — src/portal/ParentGate.tsx. Dipakai layar gembok,
+   tombol "Orang Tua"/"Akun" di TopBar, dan lonceng pengumuman. */
+
+.pgate {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  background: rgba(40, 30, 20, 0.55);
+}
+
+.pgate__card {
+  width: 100%;
+  max-width: 360px;
+  padding: 22px 20px 20px;
+  border-radius: 24px;
+  background: #fffaf0;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+  text-align: center;
+  color: #3a2e20;
+}
+
+.pgate__title {
+  margin: 0 0 4px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.pgate__lead {
+  margin: 0 0 14px;
+  font-size: 16px;
+}
+
+.pgate__sum {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+
+.pgate__input {
+  width: 120px;
+  min-height: 56px;
+  padding: 6px 10px;
+  border: 2px solid #e0d5c0;
+  border-radius: 16px;
+  background: #fff;
+  font: inherit;
+  font-size: 28px;
+  font-weight: 800;
+  text-align: center;
+  color: #3a2e20;
+}
+.pgate__input:focus {
+  outline: none;
+  border-color: #ffb703;
+}
+
+.pgate__wrong {
+  margin: 10px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #b3541a;
+}
+
+.pgate__actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 18px;
+}
+.pgate__actions .btn {
+  flex: 1;
+  padding-left: 12px;
+  padding-right: 12px;
+}
+.pgate__actions .btn:disabled {
+  opacity: 0.55;
+  cursor: default;
+}
