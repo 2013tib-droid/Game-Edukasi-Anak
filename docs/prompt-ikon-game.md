@@ -533,7 +533,7 @@ di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda" di BLOK
 
 ## Ikon "Bengkel Gerabah" (`pottery`) — 2026-12-31
 
-`bengkel-gerabah` (SD Kelas 3 & 4 · Seni Rupa, 🏺 cadangan) belum punya seni. Pakai BLOK
+`bengkel-gerabah` (SD Kelas 3 & 4 · Seni Rupa, 🏺 cadangan) — **sudah terpasang 2026-12-31.** Pakai BLOK
 GAYA + EKOR PROMPT di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda"
 di BLOK GAYA).
 

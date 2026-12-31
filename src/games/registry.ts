@@ -662,12 +662,13 @@ const ALL_GAMES: GameMeta[] = [
   },
   {
     // Tanah liat di roda putar (template `pottery`, 2026-12-31): bentuk dengan
-    // jari, warnai, beri motif, bakar — tanpa salah. Seni `pic` belum ada.
+    // jari, warnai, beri motif, bakar — tanpa salah.
     id: 'bengkel-gerabah',
     group: 'sd2',
     subject: 'seni-rupa',
     title: 'Bengkel Gerabah',
     emoji: '🏺',
+    pic: 'bengkel-gerabah',
     template: 'pottery',
     load: () => import('@/games/sd2/bengkel-gerabah'),
   },
