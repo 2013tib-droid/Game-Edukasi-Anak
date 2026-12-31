@@ -4,8 +4,9 @@ Disusun 2026-12-31. Permintaan pemilik: *"bikin game-nya berdasarkan kurikulum
 internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
-> **STATUS: USULAN. Belum ada satu game pun yang dibuat.** Jangan mulai membuat
-> config, template, atau aset sebelum pemilik memilih (bagian 6).
+> **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Kotak
+> Misteri & Racik Rasa sudah dibuat, masih `draft`.** 14 game lain belum: ajukan rancangan
+> levelnya dulu, baru mulai.
 
 ---
 
@@ -50,6 +51,27 @@ tiap game bertolak dari masalah nyata.
 **Yang muncul di sebagian besar kurikulum: pecahan, persen, rasio, pra-aljabar,
 volume, koordinat.** Itu inti kelompok ini. KPK & FPB tetap masuk karena ada di
 Fase C dan dicari orang tua di sini.
+
+#### Koreksi sesudah CP resmi dibuka (2026-12-31)
+
+Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D. Kolom
+"Kurikulum Merdeka" di atas ternyata terlalu longgar. Yang tertulis di sana:
+
+| Topik | Fase C (kelas 5–6) | Akibatnya |
+|---|---|---|
+| Bilangan belum diketahui | ya, empat operasi sampai **1.000**; huruf & persamaan linear = **Fase D** | Kotak Misteri: huruf jadi "Tantangan" |
+| Desimal | membandingkan & mengurutkan, **satu** angka di belakang koma | Toko Diskon |
+| Persen | disebut di **Fase B**, tidak diulang di Fase C | Toko Diskon |
+| Koordinat | "peta yang menggunakan sistem berpetak"; bidang Kartesius = **Fase D** | Kapal Penjelajah: empat kuadran = pengayaan |
+| Bilangan negatif | tidak disebut; bilangan bulat = **Fase D** | Kapal Penjelajah |
+| Volume | tidak disebut; satuan baku di Fase B, rumus & luas permukaan bangun ruang di **Fase D** | Kota Kubus |
+| Jaring-jaring | "mengkonstruksi dan mengurai" kubus & balok; kata jaring-jaring baru di **Fase D** | Kota Kubus |
+| Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
+| Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
+
+IPAS, Bahasa Indonesia, Pancasila, dan Bahasa Inggris **belum** dicocokkan. Berkas
+CP-nya: `bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf`
+(terbuka dari environment "Game-Edukasi-Anak").
 
 ### Sains / IPAS
 
@@ -121,7 +143,7 @@ sesi (P3), dan misi besar di level terakhir. Judul tanpa nama hewan.
 
 ### Gelombang 1: enam game, satu untuk tiap kekuatan utama
 
-**1. Kotak Misteri** · Matematika · pra-aljabar
+**1. Kotak Misteri** ✅ dibuat 2026-12-31 (`docs/riwayat/game/kotak-misteri.md`) · Matematika · pra-aljabar
 Timbangan berisi kotak tertutup dan balok angka. Anak mengambil benda yang sama
 dari kedua sisi sampai kotaknya sendirian, lalu isinya terbuka. Naik pelan-pelan
 ke lambang: `2x + 3 = 11`.
@@ -135,7 +157,7 @@ meredup, atau padam sesuai rangkaiannya. Benda rumah diuji: menghantar atau tida
 Misi: menerangi satu rumah supaya satu lampu putus tidak memadamkan semuanya.
 *Engine:* template baru. Biaya besar, tapi paling "wah".
 
-**3. Racik Rasa** · Matematika · rasio & pecahan
+**3. Racik Rasa** ✅ dibuat 2026-12-31 (`docs/riwayat/game/racik-rasa.md`) · Matematika · rasio & pecahan
 Kedai minuman: sirup dan air dicampur 1 : 4. Pesanan untuk 3 gelas berarti semua
 bahan dikali tiga. Kepekatan warnanya langsung kelihatan, jadi 2 : 8 terbukti
 sama dengan 1 : 4.
@@ -223,7 +245,8 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 ## 5. Aturan khusus `sd3`
 
 - **Batas bilangan (usulan):** sampai 1.000.000 untuk membaca bilangan, hitungan
-  sampai 100.000, sesuai Fase C. Desimal paling banyak dua angka di belakang koma.
+  sampai 100.000, sesuai Fase C. Desimal **satu** angka di belakang koma
+  (CP Fase C); dua angka hanya untuk uang/pengayaan. Bilangan yang belum diketahui: sampai 1.000.
 - **Rasa lebih besar umurnya:** warna lebih tenang, tokoh lebih sedikit, bengkel
   dan laboratorium alih-alih kebun hewan. Tetap tanpa ungu.
 - **Narasi:** soal tetap dibacakan (aturan proyek), tapi anak seumur ini sudah
@@ -237,7 +260,7 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 
 ---
 
-## 6. Keputusan yang ditunggu dari pemilik
+## 6. Keputusan pemilik (dijawab 2026-12-31: semua saran di bawah disetujui)
 
 | Pertanyaan | Saran |
 |---|---|
