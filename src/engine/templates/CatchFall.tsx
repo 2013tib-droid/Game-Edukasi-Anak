@@ -473,8 +473,9 @@ export default function CatchFall({ level, onCorrect }: TemplateProps<'catch-fal
           <>
             {data.from === 'pohon' && <BranchArt />}
             <div className="tb-canopy" style={{ left: geo.ox, width: geo.play }}>
-              {Array.from({ length: geo.lanes + 1 }, (_, i) => (
-                <div key={`b${i}`} className="tb-clump tb-clump--back" style={{ left: `${(i / geo.lanes) * 100}%` }}>
+              {/* Lebih dua di tiap ujung: layar yang lebih lebar dari daerah main. */}
+              {Array.from({ length: geo.lanes + 5 }, (_, i) => (
+                <div key={`b${i}`} className="tb-clump tb-clump--back" style={{ left: `${((i - 2) / geo.lanes) * 100}%` }}>
                   <Clump dark />
                 </div>
               ))}

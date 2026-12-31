@@ -435,6 +435,14 @@
 
 /* ---------- Layar pendek & HP dimiringkan ---------- */
 
+/* Pita kebun `Scene` terpotong datar di layar mendatar (HP dimiringkan DAN
+   tablet) — bukit rumput ini menutupi tepinya. */
+@media (min-aspect-ratio: 4/3) {
+  .tb-grass {
+    height: clamp(124px, 35vh, 216px);
+  }
+}
+
 @media (max-width: 360px) {
   .tb-prompt {
     font-size: 19px;
@@ -462,11 +470,6 @@
   .tb-order__pic {
     width: 30px;
     height: 30px;
-  }
-  /* Pita kebun `Scene` terpotong datar di layar pendek — bukit rumput ini
-     menutupi tepinya. */
-  .tb-grass {
-    height: max(108px, 30vh);
   }
   .tb-progress {
     flex: 0 1 auto;
