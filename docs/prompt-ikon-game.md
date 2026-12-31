@@ -571,7 +571,7 @@ GAYA SD 5-6, lalu:
 Jangan menggambar timbangan (itu ikon Timbangan Seimbang) atau tanda tanya. Pasang ke
 `public/assets/games/kotak-misteri.webp`, lalu isi `pic: 'kotak-misteri'` di registry.
 
-## `bengkel-listrik` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+## `bengkel-listrik` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 
 GAYA SD 5-6, lalu:
 
@@ -585,8 +585,7 @@ GAYA SD 5-6, lalu:
 
 Jangan menggambar stop kontak, tiang listrik, atau petir: anak hanya boleh meniru
 percobaan baterai. Papannya sengaja penuh supaya tak ada putih yang terkurung kabel
-(pelajaran keempat). Pasang ke `public/assets/games/bengkel-listrik.webp`, lalu isi
-`pic: 'bengkel-listrik'` di registry.
+(pelajaran keempat); hasilnya memang tanpa lubang.
 
 ## `racik-rasa` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 

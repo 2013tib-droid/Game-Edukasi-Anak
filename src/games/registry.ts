@@ -695,6 +695,7 @@ const ALL_GAMES: GameMeta[] = [
     subject: 'ipas',
     title: 'Bengkel Listrik',
     emoji: '💡',
+    pic: 'bengkel-listrik',
     draft: true,
     template: 'wire-lab',
     load: () => import('@/games/sd3/bengkel-listrik'),

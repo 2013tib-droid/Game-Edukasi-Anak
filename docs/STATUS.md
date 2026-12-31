@@ -12,13 +12,13 @@
 | Narasi | 2.528/2.528 baris punya rekaman | render #78 |
 
 - Dijual: `tk`, `sd1`, `sd2`. `sd3` cuma "Segera hadir".
-- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 4 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡, Racik Rasa, Robot Gudang); ikon seni baru Racik Rasa & Robot Gudang.
+- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 4 game `draft` (Kotak Misteri 📦, Bengkel Listrik, Racik Rasa, Robot Gudang); tinggal Kotak Misteri yang belum berikon seni.
 - Mode kunci menyala di produksi, development terbuka.
 
 ## Belum beres
 
 - [ ] **Kotak Misteri (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada (juga ikon mapel Koding & Logika). Sebelum `draft` dihapus: Deploy backend dulu (`ALLOWED_EVENTS` bertambah `main_/tamat_kotak-misteri`).
-- [ ] **Bengkel Listrik (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada. Seri/paralel = pengayaan, bukan "sesuai Kurikulum Merdeka".
+- [ ] **Bengkel Listrik (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Seri/paralel = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] **Racik Rasa (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar.
 - [ ] **Robot Gudang (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. KALAU/ULANGI/penghitung = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
