@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 10 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 9 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -228,7 +228,8 @@ puncaknya.
   syarat dan orang. Jangan digambar sebagai rangkaian kabel.
 - Engine: template baru. Biaya sedang.
 
-**16. Sandi Rahasia**
+**16. Sandi Rahasia** ✅ dibuat 2026-12-31 (`docs/riwayat/game/sandi-rahasia.md`), 9 slot: sandi
+geser dipecah jadi menulis & membaca, ditambah kunci berganti 1-2-3.
 - Slot: lampu biner jadi angka → angka jadi lampu → angka jadi huruf → sandi
   geser dengan roda → mencari besar geserannya → menebak dari huruf yang paling
   sering muncul → misi: pesan berlapis (biner lalu geser).
@@ -243,6 +244,12 @@ ditujukan untuk 11–14 tahun ✅, dan kartu biner CS Unplugged malah untuk 8–
 tahun ✅. Label "SMA" untuk tabel kebenaran & gerbang bertingkat itu penilaian
 sendiri 🟡; CP Informatika SMP/SMA yang terbaca tidak menyebut topiknya satu per
 satu.
+
+**Koreksi sesudah dokumen resmi dibaca (2026-12-31):** biner = Inggris Computing KS3 ✅
+dan California 6-8.DA.7 ✅ (setara SMP); sandi sudah ada di California kelas 3–5
+(3-5.NI.6) ✅, ganti huruf di kelas 6–8 (6-8.NI.6) ✅. CP Fase C TIDAK menyebut
+keduanya = pengayaan. "Gerbang logika" & "sistem bilangan" di BSKAP 046/2025 hanya
+ditemukan di CP SMK (Dasar-Dasar Teknik Elektronika). KS3 juga menyebut AND, OR, NOT ✅.
 
 **Kalau dipasarkan**, sebut "tantangan logika tingkat lanjut", bukan "materi
 SMA", sampai CP resminya dicek.

@@ -655,3 +655,20 @@ GAYA SD 5-6, lalu:
 
 Jangan menggambar kompas: itu ikon Kurir Kompas. Tiangnya jangan membentuk lubang
 tertutup dengan tali (latar yang terkurung tetap putih).
+
+## `sandi-rahasia` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu roda sandi bundar yang tebal, terlihat dari depan, terdiri dari tiga
+> lingkaran bertumpuk: lingkaran luar krem hangat, lingkaran tengah biru kehijauan tua,
+> dan lingkaran dalam kuning madu. Di lingkaran luar dan tengah hanya ada garis-garis
+> pembagi yang polos dan rapi seperti irisan kue. Tepat di tengah lingkaran kuning ada
+> satu lubang kunci berwarna cokelat tua. Satu kunci logam jingga yang kokoh menempel
+> miring di bagian kanan bawah roda, seluruhnya menumpang di atas roda. Roda polos tanpa
+> huruf, tanpa angka, tanpa simbol. Hanya satu roda dan satu kunci, bentuk keseluruhannya
+> hampir persegi. Warna utama biru kehijauan, krem, dan kuning madu, tanpa ungu.
+
+Roda hampir pasti diberi huruf oleh pembuat gambar: tolak hasil yang ada hurufnya.
+Jangan sampai mirip jam (tanpa jarum) atau kompas. Gagang kunci yang berlubang harus
+menumpang di atas roda, supaya lubangnya tidak menyisakan latar putih.
