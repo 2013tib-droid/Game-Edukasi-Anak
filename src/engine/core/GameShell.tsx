@@ -90,6 +90,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'mystery-box': lazy(() => import('@/engine/templates/MysteryBox')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
   pottery: lazy(() => import('@/engine/templates/Pottery')),
+  'robot-depot': lazy(() => import('@/engine/templates/RobotDepot')),
   'ratio-mix': lazy(() => import('@/engine/templates/RatioMix')),
   'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),
   'catch-fall': lazy(() => import('@/engine/templates/CatchFall')),

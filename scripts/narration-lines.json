@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2478,
-  "chars": 106019,
+  "count": 2528,
+  "chars": 108830,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -16273,6 +16273,456 @@
       "voice": "gadis",
       "games": [
         "racik-rasa"
+      ]
+    },
+    {
+      "key": "5fcb8b7a7bdd",
+      "text": "Ada peti yang belum berlabel. Periksa lagi programnya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "5553c407f424",
+      "text": "Ada peti yang belum ditaruh. Baris mana yang kurang?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "d5e23de0607b",
+      "text": "Ada peti yang salah tempat. Periksa lagi programnya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "68f2126059e1",
+      "text": "Angka di layar belum cocok. Kapan harus bertambah?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "d87b64845b01",
+      "text": "Bannya sudah kosong, tapi robot masih mau mengambil.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "5f08fc9c5930",
+      "text": "Kiriman pertama sudah benar, tapi yang ini belum.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "f0297f7feaca",
+      "text": "Layar harus menghitung peti besar saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "e97f031bb9d9",
+      "text": "Layar harus menghitung peti biru saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "03381562e5c2",
+      "text": "Layar harus menghitung peti hijau saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "eabd3a4d97fc",
+      "text": "Layar harus menghitung peti kecil saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "236eead75263",
+      "text": "Layar harus menghitung peti merah saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "cebdb6e842bf",
+      "text": "Layar harus menghitung peti pecah belah saja. Di mana hitungannya?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "873e1ff81c56",
+      "text": "Lihat contoh kemarin. Apa aturannya? Tulis di program robot!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "376caac41554",
+      "text": "Masih ada baris kosong. Isi dulu, ya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "296b2e943be6",
+      "text": "Masih ada peti di ban. Kapan robot harus berhenti?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "25dc9b1f2125",
+      "text": "Misi besar! Peti besar ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "722500b87cd7",
+      "text": "Misi besar! Peti biru ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "4b03ed98cd5a",
+      "text": "Misi besar! Peti hijau ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "e0f4523cf5a2",
+      "text": "Misi besar! Peti kuning ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "5b24f186cb88",
+      "text": "Misi besar! Peti merah ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "f25d5eddb4c4",
+      "text": "Misi besar! Peti pecah belah ke Rak A, peti lain naik ke truk.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "c04b2496bfe1",
+      "text": "Muatan truknya belum pas. Ikuti angkanya di layar!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "5811ae27cfbb",
+      "text": "Peti besar ke Rak A. Semua peti lain ke Rak B.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "0be5f7a2b151",
+      "text": "Peti besar ke Rak A. Sisanya: merah ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "49bd0ca1e865",
+      "text": "Peti besar ke Rak A. Sisanya: pecah belah ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "110b894f6fd5",
+      "text": "Peti biru ke Rak B. Semua peti lain ke Rak A.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "d77379d02264",
+      "text": "Peti hijau ke Rak B. Semua peti lain ke Rak A.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "efd897b3cc13",
+      "text": "Peti kuning ke Rak A. Sisanya: besar ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "4c18f31d0972",
+      "text": "Peti kuning ke Rak B. Semua peti lain ke Rak A.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "b16abd66d48c",
+      "text": "Peti merah ke Rak A. Semua peti lain ke Rak B.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "cc7b63de32eb",
+      "text": "Peti merah ke Rak A. Sisanya: pecah belah ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "c976d911a72a",
+      "text": "Peti pecah belah ke Rak A. Semua peti lain ke Rak B.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "f4043fc4101c",
+      "text": "Peti pecah belah ke Rak A. Sisanya: besar ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "45e6ff39a41f",
+      "text": "Peti pecah belah ke Rak A. Sisanya: kuning ke Rak B, lainnya Rak C.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "70d8afd419cb",
+      "text": "Pindahkan semua peti ke rak. Satu program untuk tiga kiriman!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "fb9bb93ab106",
+      "text": "Satu peti akan salah tempat. Baca programnya, lalu tebak petinya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "0f1f1bc82176",
+      "text": "Satu truk memuat dua peti. Kalau penuh, truknya berangkat!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "107c0b60b91e",
+      "text": "Satu truk memuat dua peti. Lengkapi hitungannya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "a492d7dee989",
+      "text": "Satu truk memuat empat peti. Kalau penuh, truknya berangkat!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "4f9f4eb45c06",
+      "text": "Satu truk memuat tiga peti. Kalau penuh, truknya berangkat!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "06cae486da0c",
+      "text": "Satu truk memuat tiga peti. Lengkapi hitungannya!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "c8e53bba9bfe",
+      "text": "Semua peti harus berlabel dan masuk rak. Satu program untuk semua!",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "d23979b4844b",
+      "text": "Tangan robot kosong. Apa yang harus dilakukan dulu?",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "1c9180e8e69b",
+      "text": "Tebakanmu benar! Sekarang perbaiki programnya.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "2dae295e7963",
+      "text": "Truk berangkat kalau beratnya delapan puluh kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "b43b8f7c076d",
+      "text": "Truk berangkat kalau beratnya empat puluh kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "0b19966b5394",
+      "text": "Truk berangkat kalau beratnya enam puluh kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "fe3d0f6dadc3",
+      "text": "Truk berangkat kalau beratnya lima puluh kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "bcb3e06c2bf9",
+      "text": "Truk berangkat kalau beratnya seratus kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
+      ]
+    },
+    {
+      "key": "7baa397879d0",
+      "text": "Truk berangkat kalau beratnya tiga puluh kilogram atau lebih.",
+      "scope": "robot-gudang",
+      "voice": "gadis",
+      "games": [
+        "robot-gudang"
       ]
     },
     {
