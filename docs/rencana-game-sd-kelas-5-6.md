@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 10 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), dan game 9 (Irama Kembar) sudah dibuat, masih `draft`.** 9 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -68,6 +68,7 @@ Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D.
 | Jaring-jaring | "mengkonstruksi dan mengurai" kubus & balok; kata jaring-jaring baru di **Fase D** | Kota Kubus |
 | Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
 | Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
+| Faktorisasi prima, KPK tiga bilangan | tidak disebut | Irama Kembar: "Tantangan" (l9 dan langkah akhir l10) |
 
 **Bahasa Indonesia (dibaca 2026-12-31):** Fase C hanya "menganalisis informasi serta
 nilai-nilai" dalam teks, plus kosakata denotatif & konotatif di Menulis. Ide pokok &
@@ -201,7 +202,7 @@ penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`)
 |---|---|---|---|---|
 | 7 | **Kota Kubus** | Matematika | volume, jaring-jaring, luas permukaan | menumpuk kubus satuan jadi gedung, melipat jaring-jaring yang benar jadi kubus |
 | 8 | **Toko Diskon** | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
-| 9 | **Irama Kembar** | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
+| 9 | **Irama Kembar** ✅ dibuat 2026-12-31 (`docs/riwayat/game/irama-kembar.md`) | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
 | 10 | **Laboratorium Peluang** | Matematika | peluang, rata-rata, diagram | merancang roda putar, menebak, memutar 50 kali, membandingkan |
 | 11 | **Penjaga Ekosistem** | IPAS | jaring-jaring makanan | menyambung siapa makan siapa, lalu melihat akibatnya kalau satu hilang |
 | 12 | **Misi Dalam Tubuh** | IPAS | napas, cerna, darah | mengantar oksigen dan sari makanan ke otot yang sedang berlari |
