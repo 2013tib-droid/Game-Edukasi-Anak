@@ -24,5 +24,6 @@ Langkah lengkap: `docs/alur-deploy.md`. Riwayat: `docs/riwayat/rilis-deploy.md`.
 - Build penguji hanya boleh berbase `/development/<nama>/` atau `/uji-…/` (`guardTesterBuild`); `check-release-build.mjs` menolak build penguji di produksi. Jangan lepas penjaga ini.
 - Branch Pages (`claude/web-demo-html-wa4dr9`) sekarang hanya pengalih + development. **Jangan men-deploy app ke folder `app/`.** Jekyll membuang berkas berawalan `_`/`.`.
 - `firebase.json` tanpa kunci `comment`. `/assets/voice` immutable; `items` & `mascot` tidak.
+- Dry run juga tampil hijau "success". Pastikan langkah "Deploy ke Firebase Hosting" = success, bukan skipped, sebelum menyebutnya tayang.
 - Sesudah deploy: catat nomor run + commit di `docs/STATUS.md`. HP yang masih membuka versi lama bisa memunculkan layar "tersendat"; muat ulang menyembuhkannya.
 - Git Bash di Windows merusak nilai env berbentuk path; pakai PowerShell.

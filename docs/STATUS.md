@@ -7,7 +7,7 @@
 
 | | Terakhir | Commit |
 |---|---|---|
-| Situs (Deploy web) | 2026-12-31, run 52893595446 (#57) | `e045a61` |
+| Situs (Deploy web) | 2026-12-31, run 52895031942 (#59) | `d63afff` |
 | Backend (Deploy backend) | 2026-12-31, run 52888734690 (#22) | `47c3e94` (functions & rules belum berubah lagi sejak itu) |
 | Narasi | 2.359/2.359 baris punya rekaman | render #74 |
 
@@ -17,7 +17,6 @@
 
 ## Belum beres
 
-- [ ] Mandi Busa, Tangkap Buah, Bengkel Gerabah sudah tayang tapi belum ada pengumuman di lonceng.
 - [ ] `GAMES` di `docs/dasbor-statistik.html` belum memuat 8 game: taman-labirin, wajah-perasaan, mandi-busa, labirin-hujan, timbangan-seimbang, tangkap-buah, kurir-kompas, bengkel-gerabah (tampil sebagai id).
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
 - [ ] Angka statistik gembok & game gratis di server sungguhan belum pernah dilihat.
