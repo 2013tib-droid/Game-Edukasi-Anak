@@ -1,8 +1,12 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #79 — game baru Meja Redaksi, SD Kelas 5 & 6 (35 baris baru, semuanya
+scope meja-redaksi; nol baris lama berubah atau pindah scope).
+only: meja-redaksi
+
 render #78 — game baru Robot Gudang, SD Kelas 5 & 6 (50 baris baru, semuanya
 scope robot-gudang; nol baris lama berubah atau pindah scope).
-only: robot-gudang
+(perintah only milik #78 dihapus)
 
 render #77 — game baru Racik Rasa, SD Kelas 5 & 6 (48 baris baru, semuanya
 scope racik-rasa; nol baris lama berubah atau pindah scope).

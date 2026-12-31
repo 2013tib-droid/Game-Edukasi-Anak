@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2528,
-  "chars": 108830,
+  "count": 2563,
+  "chars": 110072,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -14401,6 +14401,321 @@
       "voice": "gadis",
       "games": [
         "mata-jeli"
+      ]
+    },
+    {
+      "key": "308602cdd4b6",
+      "text": "Ada satu kata yang memihak. Sentuh kata itu!",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "a518f2a1610a",
+      "text": "Ada yang bisa dicek kebenarannya. Itu fakta.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "f7dda8cfebf8",
+      "text": "Apa yang bisa disimpulkan dari tulisan ini?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "31c8573a8195",
+      "text": "Berita ini belum lengkap. Apa yang perlu ditanyakan?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "5a37fe980b4e",
+      "text": "Buka ketiganya, lalu pilih sumber yang paling kuat.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "7b9facbb4d15",
+      "text": "Buktinya tidak berkata begitu.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "fdfebf2e723b",
+      "text": "Cocokkan dengan buktinya. Catatan mana yang benar?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "09b73ac8cea7",
+      "text": "Dua baris itu artinya sama.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "7f078998b0fc",
+      "text": "Dua baris itu membahas hal yang berbeda.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "f4f8bdbd0661",
+      "text": "Dua catatan ini bertentangan. Tandai satu baris di tiap catatan.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "52376fc31607",
+      "text": "Ia cuma mendengar dari orang lain.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "df44a873d577",
+      "text": "Ia cuma menebak.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "22cf9f5bb410",
+      "text": "Isinya cuma pendapat.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "383b5cad78b9",
+      "text": "Itu cuma sebagian kecil dari beritanya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "1acec15a6139",
+      "text": "Itu kabar lama.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "d7a2504c22ac",
+      "text": "Itu masih merendahkan.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "4b8c9301031d",
+      "text": "Itu melebih-lebihkan.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "0b0e9a7c8243",
+      "text": "Itu memuji berlebihan.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "898eb54cdea7",
+      "text": "Itu menuduh tanpa bukti.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "c03064770b64",
+      "text": "Itu menutupi kejadian sebenarnya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "e430c8401f79",
+      "text": "Itu sudah ditulis di beritanya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "30029e42ac1e",
+      "text": "Kalimat itu belum membuktikannya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "414393e85cb0",
+      "text": "Kalimat itu masih membahas topiknya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "1f61e7820166",
+      "text": "Kata itu tidak memihak siapa-siapa.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "17c4b8c68518",
+      "text": "Lho, di beritanya tidak ada itu.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "a4504de94253",
+      "text": "Masih ada pendapat yang tertinggal.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "ed57f795d921",
+      "text": "Naskah mana yang layak terbit?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "c3d7a9998c66",
+      "text": "Pilih judul yang mewakili seluruh beritanya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "df3d5ef9e2a7",
+      "text": "Pindahkan semua pendapat ke kolom Suara Pembaca.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "e0cc1acaf634",
+      "text": "Satu kalimat melenceng dari topik. Coret kalimat itu!",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "dad94d402346",
+      "text": "Sekarang, ganti dengan kata yang adil.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "24b0af5e10f3",
+      "text": "Sekarang, kalimat mana buktinya?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "44251a9f38c9",
+      "text": "Seperti apa sifat tokoh di kisah ini?",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "810dd9c16104",
+      "text": "Tidak ada buktinya di tulisan ini.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
+      ]
+    },
+    {
+      "key": "d6ff1ff1be5a",
+      "text": "Tidak jelas dari siapa kabarnya.",
+      "scope": "meja-redaksi",
+      "voice": "gadis",
+      "games": [
+        "meja-redaksi"
       ]
     },
     {
