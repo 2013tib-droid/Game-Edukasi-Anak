@@ -106,6 +106,9 @@ export default function GroupPage() {
             alignItems: 'center',
             justifyContent: 'center',
             gap: 12,
+            // Judul panjang ("Bahasa Indonesia", "Koding & Logika") + ikonnya
+            // meluber di HP 320 px pada ukuran penuh.
+            fontSize: heading.length > 14 ? 'clamp(23px, 7.4vw, 32px)' : undefined,
           }}
         >
           <GroupPic

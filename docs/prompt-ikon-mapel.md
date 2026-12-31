@@ -15,7 +15,7 @@ tambahkan `pic: 'matematika'` di barisnya. Tak ada kode lain yang berubah.
 |---|---|---|
 | `matematika` | `matematika.webp` (320×269, 20 kB) | ✅ terpasang 2026-10-11 — sempoa Pilihan 1. Empat bidang putih di jendela sempoa (terkurung, tak terjangkau flood-fill) ditembus manual; kilau mata dibiarkan. |
 | `bahasa-indonesia` · `seni-rupa` · `bahasa-inggris` · `ipas` | `<id>.webp` (sisi terpanjang 320, 13–16 kB) | ✅ terpasang 2026-10-11 — datang sebagai STIKER (bingkai putih die-cut + bayangan abu-abu). `cut-item.py` meninggalkan cincin abu-abu di sekeliling gambar, jadi dipotong `cut-soft.py <art> <out> 1024 185 22 5` lalu serpih abu-abu kecil (sisa bayangan, saturasi < 30) dibuang dan dipangkas ke kotak isinya. Dua bintang yang sangat pucat ikut terbuang (ABC & kanvas) — tak apa. |
-| `koding-logika` | — | belum ada gambar, masih emoji 🤖 (khusus `sd3`). Prompt di bagian paling bawah, **tanpa kawaii** (keputusan pemilik 2026-12-31). |
+| `koding-logika` | `koding-logika.webp` | ✅ terpasang 2026-12-31 (khusus `sd3`): laptop berisi balok perintah, **tanpa kawaii** (keputusan pemilik). `cut-item.py` saja, tanpa lubang. Judul mapel > 14 huruf mengecil di layar sempit (`GroupPage.tsx`): dulu "Bahasa Indonesia" & "Koding & Logika" terpotong di 320 px. Prompt di bagian paling bawah. |
 | `pancasila` | — | prompt di bawah, masih emoji 🦅 |
 
 ## Kenapa diganti (2026-10-11)

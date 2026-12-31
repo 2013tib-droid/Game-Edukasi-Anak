@@ -97,11 +97,12 @@ export const SUBJECT_STYLE: Record<SubjectId, SubjectStyle> = {
     look: { cover: '#33598f', ink: '#27467a', pattern: 'bintang', doodles: ['a', 'b', 'c', '?'] },
   },
   // Mapel pilihan mulai kelas 5 (Permendikdasmen 13/2025); khusus `sd3`,
-  // keputusan pemilik 2026-12-31. Belum punya seni: prompt-ikon-mapel.md.
+  // keputusan pemilik 2026-12-31.
   'koding-logika': {
     title: 'Koding & Logika',
     tag: 'Pikir & rancang',
     deco: '🤖',
+    pic: 'koding-logika',
     look: { cover: '#2b9c93', ink: '#1b6f68', pattern: 'kotak', doodles: ['→', '?', '✓', '↻'] },
   },
 };

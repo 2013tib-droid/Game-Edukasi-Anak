@@ -17,7 +17,7 @@
 
 ## Belum beres
 
-- [ ] **Kotak Misteri (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Ikon mapel Koding & Logika belum ada. Sebelum `draft` dihapus: Deploy backend dulu (`ALLOWED_EVENTS` bertambah `main_/tamat_kotak-misteri`).
+- [ ] **Kotak Misteri (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Sebelum `draft` dihapus: Deploy backend dulu (`ALLOWED_EVENTS` bertambah `main_/tamat_kotak-misteri`).
 - [ ] **Bengkel Listrik (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Seri/paralel = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] **Racik Rasa (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar.
 - [ ] **Robot Gudang (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. KALAU/ULANGI/penghitung = pengayaan, bukan "sesuai Kurikulum Merdeka".
