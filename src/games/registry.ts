@@ -232,6 +232,17 @@ const ALL_GAMES: GameMeta[] = [
     template: 'face-feel',
     load: () => import('@/games/tk/wajah-perasaan'),
   },
+  {
+    // Game REFRESHING (2026-12-31), bukan soal: gosok hewan berlumpur sampai
+    // berbusa, siram, keringkan, dandani. Tanpa salah, selalu tiga bintang.
+    // Seni ikonnya belum ada; tinggal menambah `pic: 'mandi-busa'`.
+    id: 'mandi-busa',
+    group: 'tk',
+    title: 'Mandi Busa',
+    emoji: '🫧',
+    template: 'bubble-bath',
+    load: () => import('@/games/tk/mandi-busa'),
+  },
   // --- SD Kelas 1 & 2 (group id tetap `sd1`) ---
   {
     // PALING ATAS (keputusan pemilik 2026-09-24, ditukar dengan "Pasang Kata"):

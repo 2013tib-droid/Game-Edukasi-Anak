@@ -14,6 +14,7 @@ import type { SpotDiffData } from '@/engine/core/spotDiff';
 import type { FaceFeelData } from '@/engine/core/feelings';
 import type { BalanceScaleData } from '@/engine/core/balance';
 import type { CompassMapData } from '@/engine/core/compass';
+import type { BubbleBathData } from '@/engine/core/bath';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -46,6 +47,7 @@ export type TemplateId =
   | 'maze' // labirin berdinding: tarik tokoh dengan jari sampai tujuan (Taman Labirin)
   | 'face-feel' // kenali, bentuk & tolong perasaan lewat wajah anak ayam (Wajah Perasaan)
   | 'balance-scale' // taruh balok di timbangan dua lengan sampai seimbang — makna "=" (Timbangan Seimbang)
+  | 'bubble-bath' // mandikan hewan: gosok → siram → handuk → hias, tanpa salah (Mandi Busa)
   | 'compass-map'; // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
 
 /* ---------- Per-template level payloads ---------- */
@@ -1602,6 +1604,8 @@ export interface LevelDataMap {
   'balance-scale': BalanceScaleData;
   /** Kurir Kompas — data & aturannya di `src/engine/core/compass.ts`. */
   'compass-map': CompassMapData;
+  /** Mandi Busa — data & aturannya di `src/engine/core/bath.ts`. */
+  'bubble-bath': BubbleBathData;
 }
 
 /* ---------- Game config ---------- */
@@ -1731,6 +1735,14 @@ export interface GameLevel<T extends TemplateId = TemplateId> {
   card?: LevelCard;
   /** Bagian proyek sesi dari level ini — hanya untuk game ber-`project`. */
   stamp?: LevelStamp;
+  /**
+   * Kalimat penutup level untuk game TANPA benar/salah (Mandi Busa). Kalau
+   * diisi, kalimat ini dibacakan menggantikan "Hebat! Kamu benar!" dan overlay
+   * singanya tidak tampil: tulisan "Kamu benar!" tergambar di dalam gambarnya,
+   * dan di sini tidak ada jawaban yang dibenarkan — yang dinikmati anak justru
+   * hasil akhirnya, jadi layarnya dibiarkan terlihat.
+   */
+  cheer?: string;
   data: LevelDataMap[T];
 }
 
@@ -1807,6 +1819,8 @@ export type MixedLevel = {
     card?: LevelCard;
     /** See `GameLevel.stamp`. */
     stamp?: LevelStamp;
+    /** See `GameLevel.cheer`. */
+    cheer?: string;
     template: T;
     data: LevelDataMap[T];
   };
