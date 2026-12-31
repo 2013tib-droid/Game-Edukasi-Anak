@@ -622,3 +622,20 @@ GAYA SD 5-6, tapi kalimat "tanpa wajah, tanpa mata, …" DIGANTI (robot tetap pu
 > hijau kebiruan, putih keabu-abuan, dan merah, tanpa ungu.
 
 Dua celah antara lengan dan badan ditembus `cut-holes.py`.
+
+## `meja-redaksi` (SD Kelas 5 & 6), MENUNGGU GAMBAR PEMILIK
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu koran terlipat yang tebal, bentuknya hampir persegi, terlihat dari depan.
+> Kertasnya berwarna krem hangat. Di halaman depannya hanya ada garis-garis polos
+> berwarna abu-abu kecokelatan sebagai pengganti tulisan, dan satu kotak gambar
+> sederhana berisi bukit hijau kebiruan dan matahari jingga. Satu pensil merah yang
+> tebal tergeletak miring di atas koran, seluruhnya berada di dalam tepi koran. Koran
+> polos tanpa judul, tanpa huruf, tanpa angka. Hanya satu koran dan satu pensil. Warna
+> utama krem, hijau kebiruan, dan merah, tanpa ungu.
+
+Koran hampir pasti diberi tulisan oleh pembuat gambar: tolak hasil yang ada hurufnya.
+Kertasnya krem (bukan putih) supaya tepinya tidak ikut terpotong bersama latar.
+Pasang: `cut-item.py <art> public/assets/games/meja-redaksi.webp 320`, tempel di atas latar
+berwarna, lalu tambah `pic: 'meja-redaksi',` di entri registry-nya.

@@ -713,6 +713,18 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd3/racik-rasa'),
   },
   {
+    // Editor koran sekolah (template `news-desk`, 2026-12-31): menafsirkan &
+    // menilai bacaan. `draft` = hanya tampil di development.
+    id: 'meja-redaksi',
+    group: 'sd3',
+    subject: 'bahasa-indonesia',
+    title: 'Meja Redaksi',
+    emoji: '📰',
+    draft: true,
+    template: 'news-desk',
+    load: () => import('@/games/sd3/meja-redaksi'),
+  },
+  {
     // Perulangan, percabangan, variabel (template `robot-depot`, 2026-12-31).
     // Mapelnya sendiri juga masih `draft` (subjects.ts).
     id: 'robot-gudang',
