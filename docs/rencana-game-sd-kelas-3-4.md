@@ -587,7 +587,7 @@ di atas:
 berikutnya **Istana Bilangan** (selesai 2026-10-06), lalu **Lompat Katak**
 (selesai 2026-10-06: bebas arah "asal tiba", bintang tetap dari salah, lompatan
 hemat = lencana pujian), lalu **Detektif Bacaan** (selesai 2026-10-07, keputusan di bawah), sisa: Bagi Kue. **P2 hanya untuk game `sd2` baru**; P4 di game lama &
-P5 belum. **Misi Robot & Lipat Kubus DITUNDA.** Isi slot Istana Bilangan
+P5 belum. **Misi Robot & Lipat Kubus DITUNDA** (Lipat Kubus dihapus dari daftar 2026-12-31: isinya jadi level 7 Kota Kubus, SD 5-6). Isi slot Istana Bilangan
 disetujui: bangun · baca balok · angka menyala · bentuk panjang · bandingkan ·
 tukar · bulat puluhan · bulat ratusan · misi pinjam (urutan mengurutkan,
 genap/ganjil, 399→400 dari rancangan lama dibuang).

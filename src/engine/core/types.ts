@@ -23,6 +23,7 @@ import type { RatioMixData } from '@/engine/core/ratio';
 import type { RobotDepotData } from '@/engine/core/depot';
 import type { NewsDeskData } from '@/engine/core/newsDesk';
 import type { SeaChartData } from '@/engine/core/sea';
+import type { CubeCityData } from '@/engine/core/cubes';
 import type { LogicGateData } from '@/engine/core/gate';
 import type { RhythmTwinData } from '@/engine/core/rhythm';
 import type { DiscountShopData } from '@/engine/core/discount';
@@ -66,6 +67,7 @@ export type TemplateId =
   | 'compass-map' // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
   | 'robot-depot' // program robot: ulangi, kalau, hitung; satu program untuk tiga kiriman (Robot Gudang)
   | 'news-desk' // editor koran: judul, fakta/pendapat, bukti, sumber (Meja Redaksi)
+  | 'cube-city' // kubus satuan: denah, tiga tampak, volume, jaring-jaring, luas permukaan (Kota Kubus)
   | 'sea-chart' // peta laut berpetak: taruh kapal, tulis titik, cermin, titik belok, kedalaman (Kapal Penjelajah)
   | 'logic-gate' // aturan pintu museum: DAN, ATAU, BUKAN, tabel kebenaran, dua gerbang (Gerbang Logika)
   | 'discount-shop' // toko: gunting pita harga, isi struk, urutkan berat, untung-rugi (Toko Diskon)
@@ -1646,6 +1648,8 @@ export interface LevelDataMap {
   'news-desk': NewsDeskData;
   /** Kapal Penjelajah — data & aturannya di `src/engine/core/sea.ts`. */
   'sea-chart': SeaChartData;
+  /** Kota Kubus — data & aturannya di `src/engine/core/cubes.ts`. */
+  'cube-city': CubeCityData;
   /** Gerbang Logika — data & aturannya di `src/engine/core/gate.ts`. */
   'logic-gate': LogicGateData;
   /** Irama Kembar — data & aturannya di `src/engine/core/rhythm.ts`. */

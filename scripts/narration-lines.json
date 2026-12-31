@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2957,
-  "chars": 128514,
+  "count": 3005,
+  "chars": 130615,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -14554,6 +14554,438 @@
       "voice": "gadis",
       "games": [
         "kode-warna"
+      ]
+    },
+    {
+      "key": "de3fd8b504ae",
+      "text": "Ada bagian yang terhitung dua kali.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4316a906b602",
+      "text": "Ada kubus yang belum terhitung. Coba putar gedungnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "3b888568ce1d",
+      "text": "Angka di denah itu tinggi gedungnya. Ayo bangun!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1c17f4474e2c",
+      "text": "Bangun gedung yang cocok dengan ketiga gambar ini.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "22bd91b0136f",
+      "text": "Bangun menara kota dari tiga gambar arsiteknya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "68302678621c",
+      "text": "Belum pas. Ada enam sisi yang dicat.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "73a500883d14",
+      "text": "Belum pas. Coba bayangkan gedungnya dipotong dua.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "f65a2d61e7a8",
+      "text": "Belum sama. Putar gedungnya ke sisi itu.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "87edb3b2c28b",
+      "text": "Belum tertutup rapat. Masih ada yang bolong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "ed04caf6fb53",
+      "text": "Berapa meter kubik volume menaramu?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "552482f92793",
+      "text": "Berapa meter kubik volume seluruh gedung ini?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "a2dbc93f3e0c",
+      "text": "Berapa meter persegi yang dicat di balok ini? Semua sisi, ya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e2eaa6e57ef0",
+      "text": "Cat semua sisinya, juga yang bawah. Berapa meter persegi?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "984ad425c9ff",
+      "text": "Dua sisinya bertumpuk, jadi ada yang bolong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "08213946ec16",
+      "text": "Gedung ini sudah jadi. Berapa meter kubik volumenya?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1b0791d7c42b",
+      "text": "Gedungnya menghadap ke arah lain. Lihat tulisan depan.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "22fc9e25666a",
+      "text": "Gedungnya tidak penuh. Ada bagian yang kosong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4e6e8ac72137",
+      "text": "Itu baru dijumlahkan. Volume itu isi seluruh gedung.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "25029bc7a006",
+      "text": "Itu baru satu lantai.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "7f7fe8e32a5b",
+      "text": "Itu volumenya. Yang dicat cuma bagian luarnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "04e092beeca3",
+      "text": "Kebanyakan. Satu kubus dihitung satu kali saja.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "b6b959498bde",
+      "text": "Kiri dan kanannya terbalik. Coba lihat lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "fecd0eeb6270",
+      "text": "Lihat gedung ini dari depan, lalu warnai yang tampak.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "17f84067ab7a",
+      "text": "Luas sisi ini belum pas. Hitung petaknya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "b85d9cb4d8fc",
+      "text": "Pilih sisi terakhir supaya jadi balok tertutup.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "eb5b3ac3c48b",
+      "text": "Potong gedung ini jadi dua balok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "9804a92c85f1",
+      "text": "Potongannya sudah benar. Jumlahkan sekali lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "48414256be4f",
+      "text": "Putar gedungnya, lalu tulis berapa kubusnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "56cc3e070f62",
+      "text": "Satu gedung lagi. Cocokkan ketiga gambarnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "18b7f63997fb",
+      "text": "Satu kubus isinya satu meter kubik. Isi sampai penuh!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e309fba674a7",
+      "text": "Sekarang bangun denah yang lebih besar ini.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "48fe920a0336",
+      "text": "Sekarang tulis volumenya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "58d660c9341c",
+      "text": "Sekarang warnai tampak sampingnya, dari kanan.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "5d7e19a08a3c",
+      "text": "Semua sisi balok ini mau dicat, juga yang bawah. Buka dulu!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4ba457b73b55",
+      "text": "Sisi bawahnya belum ikut dicat.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "fe4b8bcecc1f",
+      "text": "Tampak atasnya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "0ba82525a4f0",
+      "text": "Tampak depannya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "a130fc225a9c",
+      "text": "Tampak sampingnya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e3619cb506d6",
+      "text": "Tempel satu petak lagi supaya bisa dilipat jadi kubus.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "6c818086bdcf",
+      "text": "Terakhir, warnai tampak atasnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "30e8533046a0",
+      "text": "Tiap sisi punya kembaran di seberangnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "c16953a81fd3",
+      "text": "Tingginya belum sama dengan denah.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "af7121c6419f",
+      "text": "Tulis luas satu sisi tiap warna, lalu luas semuanya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1fe661b734b2",
+      "text": "Tulis volume tiap potongan, lalu jumlahnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "49f71afb7fc7",
+      "text": "Volume potongan ini belum pas. Hitung lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "49b9dc8de789",
+      "text": "Volumenya belum pas. Hitung isi satu lantai dulu.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "d22f6007eae4",
+      "text": "Yang di belakang tertutup. Cukup warnai yang paling tinggi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "06c8006520f3",
+      "text": "Yang ini lebih ramai. Berapa kubusnya?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
       ]
     },
     {

@@ -722,3 +722,20 @@ Kusennya krem (bukan putih) supaya tepinya tidak ikut terpotong bersama latar. J
 menggambar kabel atau bohlam: itu ikon Bengkel Listrik.
 Pasang: `cut-item.py <art> public/assets/games/gerbang-logika.webp 320`, tempel di atas
 latar berwarna, lalu tambah `pic: 'gerbang-logika',` di entri registry-nya.
+
+## `kota-kubus` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu gedung bertingkat yang tersusun dari balok-balok kubus kayu cat yang sama
+> besar, dilihat sedikit dari atas dan dari sudut, sehingga sisi depan, sisi kanan, dan
+> atapnya kelihatan. Bagian kiri belakang empat kubus tingginya, bagian tengah dua kubus,
+> dan bagian kanan depan satu kubus, seperti tangga. Kubusnya biru langit tua, kecuali
+> satu kubus jingga yang sedang ditaruh di puncak menara. Garis antar kubus terlihat
+> jelas. Tiap kubus biru punya satu jendela persegi kecil berwarna kuning hangat. Tanpa
+> huruf, tanpa angka, tanpa orang, tanpa pohon. Hanya satu gedung, bentuk keseluruhannya
+> hampir persegi. Warna utama biru, jingga, dan kuning hangat, tanpa ungu.
+
+Jangan sampai mirip kubus rubik (warna-warni) atau mainan bongkar pasang bertonjolan.
+Pasang: `cut-item.py <art> public/assets/games/kota-kubus.webp 320`, tempel di atas latar
+berwarna, lalu tambah `pic: 'kota-kubus',` di entri registry-nya.

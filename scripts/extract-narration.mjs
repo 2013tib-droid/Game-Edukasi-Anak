@@ -118,6 +118,7 @@ const mod = await load(
     `\nexport { gateLines } from ${JSON.stringify(path.resolve('src/engine/core/gate.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
+    `\nexport { cubeLines } from ${JSON.stringify(path.resolve('src/engine/core/cubes.ts').split(path.sep).join('/'))};` +
     `\nexport { shopLines } from ${JSON.stringify(path.resolve('src/engine/core/discount.ts').split(path.sep).join('/'))};` +
     `\nexport { cipherLines } from ${JSON.stringify(path.resolve('src/engine/core/cipher.ts').split(path.sep).join('/'))};` +
     `\nexport { rhythmLines } from ${JSON.stringify(path.resolve('src/engine/core/rhythm.ts').split(path.sep).join('/'))};` +
@@ -356,6 +357,13 @@ for (const config of mod.configs) {
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'sea-chart') {
       for (const st of level.data.steps) for (const line of mod.seaLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
+    // cube-city (Kota Kubus): each typical mistake has its own sentence, and a
+    // step can have a second half (cubeLines — the SAME sentences the template
+    // speaks). Later steps' lines come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'cube-city') {
+      for (const st of level.data.steps) for (const line of mod.cubeLines(st.task)) add(line, config.id, voice);
       continue;
     }
     // discount-shop (Toko Diskon): each typical mistake has its own sentence

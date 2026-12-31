@@ -122,6 +122,12 @@ jobs:
       - name: Periksa soal kapal penjelajah
         run: node scripts/check-sea-levels.mjs
 
+      # Kota Kubus: volume, tampak, dan cat dihitung ulang kubus per kubus,
+      # jaring-jaringnya dicek dengan dadu yang digulingkan, dan tiap kubus
+      # tersembunyi bisa terlihat kalau gedungnya diputar.
+      - name: Periksa soal kota kubus
+        run: node scripts/check-cube-levels.mjs
+
       # Toko Diskon: tiap isian punya tepat satu jawaban yang bisa diketik,
       # kesalahan khas tidak pernah kebetulan benar, dan promo tidak bisa
       # ditebak dari persennya saja.
