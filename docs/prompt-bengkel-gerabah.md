@@ -1,5 +1,7 @@
 # Prompt game baru SD Kelas 3 & 4: "Bengkel Gerabah" (Seni Rupa)
 
+> **SUDAH DIBANGUN 2026-12-31** — lihat entri Bengkel Gerabah di `CLAUDE.md`. Disimpan sebagai arsip.
+>
 > Salin SATU blok di bawah ke sesi Claude Code BARU. Angka fisika tanah liat di
 > dalamnya sudah disimulasikan (2026-12-31), bukan taksiran.
 

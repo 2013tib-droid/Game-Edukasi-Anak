@@ -233,7 +233,8 @@ function startPot(step: PotteryStep): Pot {
 /* ================================================================== */
 
 function sizeCanvas(c: HTMLCanvasElement, w: number, h: number): CanvasRenderingContext2D {
-  const dpr = Math.min(2, window.devicePixelRatio || 1);
+  // Paling banyak 1,2 juta piksel: tablet murah berlayar rapat tak perlu lebih.
+  const dpr = Math.min(2, window.devicePixelRatio || 1, Math.sqrt(1.2e6 / Math.max(1, w * h)));
   c.width = Math.max(1, Math.round(w * dpr));
   c.height = Math.max(1, Math.round(h * dpr));
   const ctx = c.getContext('2d')!;
@@ -264,6 +265,8 @@ function Stage({ bench, mode, first }: { bench: MutableRefObject<Bench>; mode: M
     let wctx: CanvasRenderingContext2D | null = null;
     let w = 0;
     let h = 0;
+    let wheelTop = 0;
+    let wheelH = 0;
     let raf = 0;
     let last = 0;
     let spin = 0;
@@ -276,8 +279,15 @@ function Stage({ bench, mode, first }: { bench: MutableRefObject<Bench>; mode: M
       w = box.clientWidth;
       h = box.clientHeight;
       ctx = sizeCanvas(canvas, w, h);
-      wctx = sizeCanvas(wheel, w, h);
       view.current = fitView(w, h, target ? target.h : H_MAX, 12, 6);
+      // Kanvas roda cuma setinggi rodanya: lebih sedikit piksel tiap frame di tablet.
+      const v = view.current;
+      wheelTop = Math.floor(v.baseY - 8 * v.s);
+      wheelH = Math.ceil(30 * v.s);
+      wheel.style.top = `${wheelTop}px`;
+      wheel.style.height = `${wheelH}px`;
+      wctx = sizeCanvas(wheel, w, wheelH);
+      box.style.setProperty('--floor', `${Math.round(view.current.baseY - 4 * view.current.s)}px`);
       bench.current.dirty = true;
       report();
     };
@@ -346,8 +356,8 @@ function Stage({ bench, mode, first }: { bench: MutableRefObject<Bench>; mode: M
         spin,
         guide: goal && target && modeRef.current === 'bentuk' ? { r: goal, h: target.h, done: b.match } : undefined,
       });
-      wctx.clearRect(0, 0, w, h);
-      drawWheel(wctx, v, spin);
+      wctx.clearRect(0, 0, w, wheelH);
+      drawWheel(wctx, { ...v, baseY: v.baseY - wheelTop }, spin);
     };
     let sparkled = bench.current.match;
 
@@ -417,7 +427,7 @@ function Stage({ bench, mode, first }: { bench: MutableRefObject<Bench>; mode: M
       paintRing(b.pot.color, p.ring, b.color);
       finger.current.last = p.ring;
     } else {
-      b.pot.bands = addBand(b.pot.bands, Math.round(p.ring), b.motif);
+      b.pot.bands = addBand(b.pot.bands, Math.round(p.ring), b.motif, b.pot.h);
       sfx('tick');
     }
     b.dirty = true;
@@ -507,7 +517,7 @@ function ShapeTools({ bench: b, step, onDone }: { bench: Bench; step: Extract<Po
     setH(to);
   };
   return (
-    <div className="pt-tools">
+    <div className={`pt-tools${free ? ' pt-tools--four' : ''}`}>
       <IconButton
         icon="undo"
         label="Ulang dari gumpalan"

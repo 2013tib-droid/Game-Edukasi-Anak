@@ -98,7 +98,8 @@
   left: 0;
   right: 0;
   bottom: 0;
-  height: 17%;
+  /* Tepi meja mengikuti letak roda putar (ditulis `Stage` saat mengukur). */
+  top: var(--floor, 83%);
   background: linear-gradient(180deg, #d9a873 0 7px, #e7bd8c 7px 100%);
 }
 
@@ -173,6 +174,13 @@
   background: #37a84f;
   color: #fff;
   box-shadow: 0 4px 0 #24793a;
+}
+
+/* Empat tombol sebaris di HP 320 px: sisanya cuma 72 px, jadi centang di ATAS tulisannya. */
+.pt-tools--four .pt-btn--done {
+  flex-direction: column;
+  gap: 1px;
+  font-size: 17px;
 }
 
 .pt-swatches {
@@ -444,6 +452,26 @@
 
   .pt-carry {
     height: min(62%, 220px);
+  }
+}
+
+/* ---------- tablet tegak: panggung dibatasi supaya kanvasnya tetap ringan ---------- */
+
+@media (min-width: 640px) and (max-aspect-ratio: 4/3) {
+  .pt-wrap {
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .pt-stage {
+    width: 100%;
+    max-width: 560px;
+    max-height: 720px;
+    margin-inline: auto;
+  }
+
+  .pt-shelf {
+    max-height: 760px;
   }
 }
 

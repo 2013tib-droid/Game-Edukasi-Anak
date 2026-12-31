@@ -1,5 +1,5 @@
 import { PAINT_HEX, type PaintColor } from '@/engine/core/paint';
-import { MOTIF_ART, RINGS, type Pot } from '@/engine/core/pottery';
+import { bandHeight, MOTIF_ART, RINGS, type Pot } from '@/engine/core/pottery';
 
 /**
  * Menggambar pot Bengkel Gerabah ke `<canvas>` 2D: panggung, gelembung
@@ -100,8 +100,6 @@ function light(hex: string): boolean {
 /** Warna motif: cokelat tua di atas warna muda, krem di atas warna gelap. */
 export const motifInk = (under: string) => (light(under) ? '#5a2c18' : '#fff6e3');
 
-const bandHeight = (h: number) => Math.min(17, h * 0.4);
-
 export function drawPot(ctx: CanvasRenderingContext2D, v: View, pot: Pot, look: PotLook = {}): void {
   const { r, h } = pot;
   const spin = look.spin ?? 0;
@@ -150,21 +148,25 @@ export function drawPot(ctx: CanvasRenderingContext2D, v: View, pot: Pot, look: 
   // Guratan jari: potongan garis pendek yang ikut berputar.
   ctx.lineCap = 'round';
   ctx.lineWidth = Math.max(1, v.s * 0.7);
-  for (let g = 0; g < 9; g += 1) {
-    const t = 0.07 + g * 0.105;
-    for (const half of [0, 1]) {
+  for (const half of [0, 1]) {
+    ctx.beginPath();
+    for (let g = 0; g < 9; g += 1) {
       const a0 = spin + g * 2.4 + half * Math.PI;
-      const pts: [number, number][] = [];
+      let pen = false;
       for (let k = 0; k <= 8; k += 1) {
         const a = Math.atan2(Math.sin(a0 + k * 0.13), Math.cos(a0 + k * 0.13));
-        if (Math.abs(a) < Math.PI / 2) pts.push(at(a, t + k * 0.003));
+        if (Math.abs(a) >= Math.PI / 2) {
+          pen = false;
+          continue;
+        }
+        const [x, y] = at(a, 0.07 + g * 0.105 + k * 0.003);
+        if (pen) ctx.lineTo(x, y);
+        else ctx.moveTo(x, y);
+        pen = true;
       }
-      if (pts.length < 2) continue;
-      ctx.beginPath();
-      pts.forEach(([x, y], k) => (k ? ctx.lineTo(x, y) : ctx.moveTo(x, y)));
-      ctx.strokeStyle = half ? 'rgba(255,235,215,0.3)' : 'rgba(70,28,12,0.3)';
-      ctx.stroke();
     }
+    ctx.strokeStyle = half ? 'rgba(255,235,215,0.3)' : 'rgba(70,28,12,0.3)';
+    ctx.stroke();
   }
 
   // Motif: tiap keping dilengkungkan titik demi titik ke badan pot.
@@ -178,12 +180,17 @@ export function drawPot(ctx: CanvasRenderingContext2D, v: View, pot: Pot, look: 
     ctx.fillStyle = ink;
     ctx.strokeStyle = ink;
     ctx.lineJoin = 'round';
+    const angles: number[] = [];
     for (let k = 0; k < n; k += 1) {
       const raw = spin + (k / n) * Math.PI * 2;
       const a0 = Math.atan2(Math.sin(raw), Math.cos(raw));
-      if (Math.abs(a0) > Math.PI / 2 + Math.PI / n) continue;
-      for (const st of MOTIF_ART[b.motif]) {
-        ctx.beginPath();
+      if (Math.abs(a0) <= Math.PI / 2 + Math.PI / n) angles.push(a0);
+    }
+    // Semua keping satu goresan = SATU jalur: jauh lebih ringan daripada satu
+    // fill/stroke per keping (terukur di tablet dengan CPU diperlambat).
+    for (const st of MOTIF_ART[b.motif]) {
+      ctx.beginPath();
+      for (const a0 of angles) {
         st.pts.forEach(([pu, pv], q) => {
           // Di balik tepi pot titiknya ditahan di tepi, jadi kepingnya menipis.
           const a = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, a0 + ((pu - 0.5) / n) * Math.PI * 2));
@@ -191,13 +198,12 @@ export function drawPot(ctx: CanvasRenderingContext2D, v: View, pot: Pot, look: 
           if (q) ctx.lineTo(x, y);
           else ctx.moveTo(x, y);
         });
-        if (st.fill) {
-          ctx.closePath();
-          ctx.fill();
-        } else {
-          ctx.lineWidth = (st.width ?? 0.1) * bh * v.s;
-          ctx.stroke();
-        }
+        if (st.fill) ctx.closePath();
+      }
+      if (st.fill) ctx.fill();
+      else {
+        ctx.lineWidth = (st.width ?? 0.1) * bh * v.s;
+        ctx.stroke();
       }
     }
   }
@@ -206,9 +212,10 @@ export function drawPot(ctx: CanvasRenderingContext2D, v: View, pot: Pot, look: 
   const img = strip(pot.fired ? 'gloss' : 'raw');
   const yTop = Math.floor(yOf(1) - r[RINGS - 1]! * v.s * TILT);
   const yEnd = Math.ceil(v.baseY + r[0]! * v.s * TILT);
-  for (let y = yTop; y < yEnd; y += 4) {
-    const R = radiusAt(r, (v.baseY - y - 2) / (h * v.s)) * v.s + 1;
-    ctx.drawImage(img, v.cx - R, y, R * 2, 4);
+  const row = Math.max(4, Math.round(v.s * 1.4));
+  for (let y = yTop; y < yEnd; y += row) {
+    const R = radiusAt(r, (v.baseY - y - row / 2) / (h * v.s)) * v.s + 1;
+    ctx.drawImage(img, v.cx - R, y, R * 2, row);
   }
   ctx.restore();
 

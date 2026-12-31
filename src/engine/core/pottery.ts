@@ -245,11 +245,16 @@ export interface MotifStroke {
 const seg = (a: [number, number], b: [number, number], n = 5): [number, number][] =>
   Array.from({ length: n + 1 }, (_, i) => [a[0] + ((b[0] - a[0]) * i) / n, a[1] + ((b[1] - a[1]) * i) / n]);
 
-const leaf = (): [number, number][] => {
-  const out: [number, number][] = [];
-  for (let i = 0; i <= 10; i += 1) out.push([0.1 + 0.08 * i, 0.5 + 0.3 * Math.sin((Math.PI * i) / 10)]);
-  for (let i = 9; i > 0; i -= 1) out.push([0.1 + 0.08 * i, 0.5 - 0.3 * Math.sin((Math.PI * i) / 10)]);
-  return out;
+/** Helai daun runcing dari pangkal ke ujung. */
+const leaf = (from: [number, number], to: [number, number], fat: number): [number, number][] => {
+  const [dx, dy] = [to[0] - from[0], to[1] - from[1]];
+  const at = (t: number, side: 1 | -1): [number, number] => {
+    const w = side * fat * Math.sin(Math.PI * t ** 0.8);
+    return [from[0] + dx * t - dy * w, from[1] + dy * t + dx * w];
+  };
+  const up = Array.from({ length: 9 }, (_, i) => at(i / 8, 1));
+  const down = Array.from({ length: 7 }, (_, i) => at((7 - i) / 8, -1));
+  return [...up, ...down];
 };
 
 export const MOTIF_ART: Record<MotifId, MotifStroke[]> = {
@@ -275,19 +280,28 @@ export const MOTIF_ART: Record<MotifId, MotifStroke[]> = {
   tumpal: [
     { pts: [...seg([0.04, 0.12], [0.96, 0.12]), ...seg([0.96, 0.12], [0.5, 0.92]), ...seg([0.5, 0.92], [0.04, 0.12])], fill: true },
   ],
-  daun: [{ pts: leaf(), fill: true }],
+  daun: [
+    { pts: seg([0.5, 0.05], [0.5, 0.42]), width: 0.09 },
+    { pts: leaf([0.5, 0.4], [0.5, 0.98], 0.3), fill: true },
+    { pts: leaf([0.5, 0.2], [0.04, 0.66], 0.26), fill: true },
+    { pts: leaf([0.5, 0.2], [0.96, 0.66], 0.26), fill: true },
+  ],
 };
 
+/** Tinggi satu pita motif — tiga pita tetap muat di cobek yang pendek. */
+export const bandHeight = (h: number) => Math.min(17, h * 0.3);
+
 /**
- * Tambah pita motif. Paling banyak tiga; ketukan di dekat pita lama atau
+ * Tambah pita motif. Paling banyak tiga; ketukan yang menimpa pita lama atau
  * ketukan keempat MENGGANTI pita terdekat — tak pernah menolak anak.
  */
-export function addBand(bands: readonly MotifBand[], ring: number, motif: MotifId): MotifBand[] {
+export function addBand(bands: readonly MotifBand[], ring: number, motif: MotifId, h: number): MotifBand[] {
+  const overlap = (bandHeight(h) / h) * (RINGS - 1) * 0.7;
   let near = -1;
   bands.forEach((b, i) => {
     if (near < 0 || Math.abs(b.ring - ring) < Math.abs(bands[near]!.ring - ring)) near = i;
   });
-  const replace = near >= 0 && (bands.length >= MAX_BANDS || Math.abs(bands[near]!.ring - ring) <= 3);
+  const replace = near >= 0 && (bands.length >= MAX_BANDS || Math.abs(bands[near]!.ring - ring) < overlap);
   return [...bands.filter((_, i) => !(replace && i === near)), { ring, motif }];
 }
 
