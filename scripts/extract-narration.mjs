@@ -119,6 +119,7 @@ const mod = await load(
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
     `\nexport { shopLines } from ${JSON.stringify(path.resolve('src/engine/core/discount.ts').split(path.sep).join('/'))};` +
     `\nexport { cipherLines } from ${JSON.stringify(path.resolve('src/engine/core/cipher.ts').split(path.sep).join('/'))};` +
+    `\nexport { rhythmLines } from ${JSON.stringify(path.resolve('src/engine/core/rhythm.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -361,6 +362,13 @@ for (const config of mod.configs) {
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'discount-shop') {
       for (const st of level.data.steps) for (const line of mod.shopLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
+    // rhythm-twin (Irama Kembar): each typical mistake has its own sentence
+    // (rhythmLines — the SAME sentences the template speaks). Later steps'
+    // lines come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'rhythm-twin') {
+      for (const st of level.data.steps) for (const line of mod.rhythmLines(st.task)) add(line, config.id, voice);
       continue;
     }
     // robot-depot (Robot Gudang): every way a program can fail is named aloud

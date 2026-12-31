@@ -1,0 +1,16 @@
+# Riwayat: irama-kembar
+
+> Entri terbaru di atas. Aturan yang berlaku tetap di `CLAUDE.md` dan `.claude/rules/`.
+
+- **Game SD Kelas 5 & 6 "Irama Kembar": KPK & FPB lewat persiapan pentas seni** (2026-12-31; 10 level disetujui pemilik, termasuk pohon faktor sebagai Tantangan dan kapan istilah KPK/FPB muncul). Template baru `rhythm-twin`. **`draft: true`**, Matematika, tidak masuk `FREE_GAME_IDS`.
+  - **Sumber aturan `src/engine/core/rhythm.ts`** (`meetFault`, `shareFault`, `typeFault`, `rhythmLines`), dipakai `RhythmTwin.tsx`, builder `src/games/sd3/irama-kembar.ts`, `scripts/check-rhythm-levels.mjs` (CI, mencacah satu per satu), dan narasi. Gambar SVG di `ui/RhythmArt.tsx`, CSS berawalan `ik-`.
+  - **Isi 10 × 6 varian**: l1 tandai ketukan (kelipatan) · l2 dua lampu bersama · l3 dua deret → "KPK" · l4 jadwal, lalu tanggalnya · l5 potong pita → "faktor" · l6 dua pita → "FPB" · l7 bingkisan · l8 KPK atau FPB? · l9 pohon faktor (Tantangan) · l10 misi: pita → bingkisan → tiga irama (Tantangan).
+  - **Dicocokkan dengan dokumen resmi** (teks aslinya): CP Fase B "mengenal kelipatan dan faktor", Fase C "menyelesaikan masalah yang berkaitan dengan KPK dan FPB" (BSKAP 046/2025); faktorisasi prima & KPK tiga bilangan TIDAK disebut = pengayaan. Singapura P4 2.1–2.5 (faktor & kelipatan persekutuan, tanpa istilah KPK/FPB), Inggris Year 5–6, California 6.NS.4 (FPB ≤ 100, KPK dari bilangan ≤ 12). Panduan Matematika 2025 dan teks Cambridge tidak terbuka.
+  - **Batas**: KPK ≤ 60 (l9 sampai 72, karena 24 & 36), FPB dari bilangan ≤ 60, tanggal ≤ 28.
+  - **Bukan uji refleks**: anak menandai dulu, baru iramanya diputar (230 ms per ketuk); semua bunyi terlihat sebagai lampu. Lampu papan padam lagi sesudah diputar supaya jawabannya tidak tertinggal; petunjuk P2 yang menyalakannya kembali.
+  - **Salah = senyap** dan menyebut salahnya: bersama tapi ada yang lebih awal, masih bersisa, masih bisa lebih besar, KPK/FPB tertukar, bukan prima. Kekecualian: kartu KPK/FPB di l8 (overlay). Petunjuk pohon faktor beda untuk FPB (faktor yang sama) dan KPK (kartu pertama + yang belum ada).
+  - **JEBAKAN:** (1) field `who` dibaca `check-item-ids.mjs` sebagai id seni → pakai `tool`/`tools`. (2) Sepuluh lencana proyek di 320 px menyentuh tombol 🔊 → `min-width` `.project-page` di `engine.css` turun ke 11 px (hanya terasa di game 10 level). (3) Kotak kalimat memegang tinggi soalnya (`ik-ghost`), kalau tidak papannya melompat waktu kalimat salah muncul. (4) HP miring: alat musik berjajar ke bawah di kiri papan, papan pita 8 kolom. (5) Uji di dev server butuh `VITE_FORCE_OPEN=1`.
+  - Kotak ketukan 40–42 px lebarnya di 320 px & HP miring (di bawah 64 px): 24–30 ketukan harus terlihat sekaligus tanpa scroll.
+  - **112 baris narasi baru**, scope `irama-kembar`, nol baris lama berubah → render #83. Cara mesin membaca "KPK" dan "FPB" (dieja huruf demi huruf?) **belum didengar**.
+  - Teruji headless (dev server, suara dipalsukan): ke-60 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, salah dulu di tiap langkah dan kalimat salahnya dicocokkan; nol scroll, nol elemen keluar layar, nol error console. Kecepatan asli: jarak bunyi iramanya rata. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar.**
+  - Ikon masih emoji 🎶; prompt gambarnya di `docs/prompt-ikon-game.md`.

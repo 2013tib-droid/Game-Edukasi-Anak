@@ -750,6 +750,18 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd3/kapal-penjelajah'),
   },
   {
+    // KPK & FPB lewat irama dan pita (template `rhythm-twin`, 2026-12-31).
+    // `draft` = hanya tampil di development.
+    id: 'irama-kembar',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Irama Kembar',
+    emoji: '🎶',
+    draft: true,
+    template: 'rhythm-twin',
+    load: () => import('@/games/sd3/irama-kembar'),
+  },
+  {
     // Persen, harga bayar, desimal, untung & rugi (template `discount-shop`,
     // 2026-12-31). `draft` = hanya tampil di development.
     id: 'toko-diskon',

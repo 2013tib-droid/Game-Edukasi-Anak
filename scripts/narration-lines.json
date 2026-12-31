@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2769,
-  "chars": 118511,
+  "count": 2881,
+  "chars": 124480,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -7768,6 +7768,1014 @@
       "voice": "gadis",
       "games": [
         "hutan-hewan"
+      ]
+    },
+    {
+      "key": "67e7a1cfb4d6",
+      "text": "Angklung tiap enam hari, tari tiap sembilan hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d1a40bf83390",
+      "text": "Bagi rata ke sebanyak mungkin kantong, tanpa sisa. Berapa kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4c3dd42cbeb8",
+      "text": "Belum ada yang pas di situ.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ad7bee5464fd",
+      "text": "Belum bersama. Baru sebagian yang pas.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "76595bc1133c",
+      "text": "Belum pas. Bagi rata ke semua kantong.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bd8f6d8a9b50",
+      "text": "Belum pas. Hitung maju dari hari ini.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7b5487cd3c00",
+      "text": "Benar bersama, tapi ada yang lebih awal.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "97faf737a080",
+      "text": "Benar, tapi ada yang lebih kecil.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c49b8e73732b",
+      "text": "Berapa apel di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e86480406998",
+      "text": "Berapa balon di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "913e2d90a381",
+      "text": "Berapa buku di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "6df88c0c184c",
+      "text": "Berapa FPB dari delapan belas dan tiga puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "11a9fa2698a5",
+      "text": "Berapa FPB dari dua puluh dan tiga puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d89f62190340",
+      "text": "Berapa FPB dari dua puluh delapan dan empat puluh dua?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4d9d9ee2c36f",
+      "text": "Berapa FPB dari dua puluh empat dan tiga puluh enam?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "5f45738428f5",
+      "text": "Berapa FPB dari enam belas dan empat puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "fac02f234ba0",
+      "text": "Berapa FPB dari lima belas dan dua puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8f10521e729b",
+      "text": "Berapa jeruk di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "711670c8f678",
+      "text": "Berapa KPK dari delapan dan dua belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ae6b8e8449cd",
+      "text": "Berapa KPK dari empat dan empat belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0aca1acad1be",
+      "text": "Berapa KPK dari enam dan delapan?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "1030f0ca1507",
+      "text": "Berapa KPK dari enam dan sepuluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "23814a840958",
+      "text": "Berapa KPK dari sembilan dan dua belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e8525b2e183d",
+      "text": "Berapa KPK dari sembilan dan enam?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "6013a2967673",
+      "text": "Berapa mangga di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "901d25d16f0e",
+      "text": "Berapa pensil di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "fd18d820fc0d",
+      "text": "Berapa roti di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "5a67c1eb6ef0",
+      "text": "Bilangan itu belum ada di dua deret.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4f5951163311",
+      "text": "Biru tiap delapan ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e863a1bd3187",
+      "text": "Biru tiap dua ketuk, jingga tiap lima. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "a822ce2d6825",
+      "text": "Biru tiap empat ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "787dc26f8607",
+      "text": "Biru tiap empat ketuk, jingga tiap sepuluh. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e839f39868fc",
+      "text": "Biru tiap enam ketuk, jingga tiap delapan. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e0461c6b9c02",
+      "text": "Biru tiap enam ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2253ce6a04af",
+      "text": "Biru tiap enam ketuk, jingga tiap sembilan. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "284bebcb6e4f",
+      "text": "Biru tiap lima ketuk, jingga tiap dua. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "26feed742fdd",
+      "text": "Biru tiap sembilan ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4675017b8dc9",
+      "text": "Biru tiap sepuluh ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bcf0b312785f",
+      "text": "Biru tiap tiga ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f5a9e992ffed",
+      "text": "Biru tiap tiga ketuk, jingga tiap lima. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "3a1f0e245e64",
+      "text": "Buku dan pensil dibagi rata ke kotak. Paling banyak berapa kotak?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "87ec33a06df0",
+      "text": "Cari KPK: bilangan terkecil yang ada di dua deret.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c1636dd5fa6c",
+      "text": "Di ketukan ini ada bunyi yang belum ditandai.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "757f7e1f8ced",
+      "text": "Di ketukan ini alat musiknya diam.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "93383aa282f1",
+      "text": "Drama tiap delapan hari, musik tiap tiga hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "14b24af7b2f2",
+      "text": "Drama tiap empat hari, silat tiap enam hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "697bb6038401",
+      "text": "Dua bus baru saja berangkat bersama. Kapan berangkat bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "983a0b6698c5",
+      "text": "Dua jenis bunga dibagi rata ke vas. Paling banyak berapa vas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "de25169e01e4",
+      "text": "Dua lampu baru saja berkedip bersama. Kapan berkedip bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2a2cd215bdf1",
+      "text": "Dua papan dipotong sama panjang. Paling panjang berapa potongannya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f344bb8384e0",
+      "text": "Dua pelari mulai dari garis yang sama. Kapan bertemu di garis itu lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c5a6642e597e",
+      "text": "Dua roda mulai berputar bersama. Kapan di posisi awal bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "632af9370edb",
+      "text": "Gelas dan sedotan harus sama banyak. Paling sedikit berapa buah?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "27710a3e0b45",
+      "text": "Gong berbunyi tiap delapan ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8229bd7a90ba",
+      "text": "Gong berbunyi tiap empat ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7892c0bd3cd9",
+      "text": "Gong berbunyi tiap enam ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "1c0bba6d2256",
+      "text": "Gong berbunyi tiap lima ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "be8f61a228d1",
+      "text": "Gong berbunyi tiap tiga ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f0be0c1524be",
+      "text": "Gong berbunyi tiap tujuh ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8078c6954f53",
+      "text": "Hari ini tanggal dua. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0fe9040c3af3",
+      "text": "Hari ini tanggal enam. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "56429e06e2ad",
+      "text": "Hari ini tanggal lima. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "77a788d76199",
+      "text": "Hari ini tanggal sembilan. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d454224d1133",
+      "text": "Hari ini tanggal tiga. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "144f279858b5",
+      "text": "Hari ini tanggal tujuh. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7615a5979c8e",
+      "text": "Isi dua jeriken dituang ke botol sama besar. Paling besar berapa liter?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e3021898e178",
+      "text": "Itu bukan bilangan prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d729607351a4",
+      "text": "Itu FPB. Yang dicari KPK.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "45918f464b24",
+      "text": "Itu KPK. Yang dicari FPB.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7ee31f087e82",
+      "text": "Kendang berbunyi tiap empat ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "44cacf42f367",
+      "text": "Kendang berbunyi tiap enam ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c9321dc3aa47",
+      "text": "Kendang berbunyi tiap lima ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "23b6118da710",
+      "text": "Kendang berbunyi tiap tiga ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "24ac983b36b1",
+      "text": "Kendang berbunyi tiap tujuh ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "64eebe973cf5",
+      "text": "Kertas ini dibagi jadi persegi sama besar. Paling besar berapa sisinya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f5a2c1946063",
+      "text": "Lihat faktor prima yang sama di keduanya. Berapa FPB-nya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ef5fad6d772b",
+      "text": "Masih ada panjang lain yang pas.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "043bb1a66750",
+      "text": "Masih ada sisanya.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e64174dae5f6",
+      "text": "Musik tiap empat hari, drama tiap sepuluh hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "400e9f52834f",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari delapan belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f9b4b1503c0c",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2899d3190abb",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua puluh empat!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "cb8671729a97",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua puluh!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0d7f1d6dc0c5",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari enam belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "597c1e1ef349",
+      "text": "Pas, tapi masih bisa lebih besar.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "766e6ebbb6f3",
+      "text": "Pas, tapi masih bisa lebih panjang.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "226b5f0fc6fa",
+      "text": "Pecah delapan belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c653dc188cfd",
+      "text": "Pecah dua belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2f37fb7f82e3",
+      "text": "Pecah dua puluh dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "636489f55205",
+      "text": "Pecah dua puluh empat dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "87f0929e8095",
+      "text": "Pecah enam belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "07cb220ae0ad",
+      "text": "Piket kelas dan piket taman hari ini bersamaan. Kapan bersamaan lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ce0b59f73e0b",
+      "text": "Pita delapan meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "acfbe2e29d8c",
+      "text": "Pita dua belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2661b731dd99",
+      "text": "Pita empat belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "62a502dbd4bb",
+      "text": "Pita enam meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "caad77ef29c3",
+      "text": "Pita lima belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4b0d6941efd7",
+      "text": "Pita sepuluh meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "03902bbbdb8a",
+      "text": "Potong dua pita sama panjang, sepanjang mungkin, tanpa sisa.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "34106f335458",
+      "text": "Sekarang pecah delapan belas sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "cf0937372131",
+      "text": "Sekarang pecah dua puluh empat sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "545dd12bfa53",
+      "text": "Sekarang pecah dua puluh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ac79610c58d5",
+      "text": "Sekarang pecah dua puluh tujuh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e646e6b97304",
+      "text": "Sekarang pecah tiga puluh enam sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "da8cce1c54fb",
+      "text": "Sekarang pecah tiga puluh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c54c6c4189ef",
+      "text": "Sekarang, berapa KPK-nya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "827ad3fe8308",
+      "text": "Silat tiap tiga hari, tari tiap tujuh hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ed2444f9064a",
+      "text": "Siswa dibagi rata ke beberapa regu. Paling banyak berapa regu?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "b68921765ca8",
+      "text": "Tari tiap enam hari, musik tiap delapan hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f9399a12ce37",
+      "text": "Terakhir, tiga alat musik. Kapan pertama kali berbunyi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8dd0a5685ce0",
+      "text": "Terlalu besar, tidak muat.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bf3825662b4d",
+      "text": "Tidak habis dibagi bilangan itu.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
       ]
     },
     {

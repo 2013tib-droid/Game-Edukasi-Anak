@@ -9,10 +9,10 @@
 |---|---|---|
 | Situs (Deploy web) | 2026-12-31, run 52895031942 (#59) | `d63afff` |
 | Backend (Deploy backend) | 2026-12-31, run 52888734690 (#22) | `47c3e94` (functions & rules belum berubah lagi sejak itu) |
-| Narasi | 2.769/2.769 baris punya rekaman | render #81 & #82 |
+| Narasi | 2.881/2.881 baris punya rekaman | render #81–#83 |
 
 - Dijual: `tk`, `sd1`, `sd2`. `sd3` cuma "Segera hadir".
-- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 8 game `draft` (Kotak Misteri, Bengkel Listrik, Racik Rasa, Robot Gudang, Meja Redaksi, Kapal Penjelajah, Toko Diskon, Sandi Rahasia); semuanya sudah punya ikon seni kecuali Meja Redaksi, Kapal Penjelajah, Toko Diskon & Sandi Rahasia.
+- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 9 game `draft` (Kotak Misteri, Bengkel Listrik, Racik Rasa, Robot Gudang, Meja Redaksi, Kapal Penjelajah, Toko Diskon, Sandi Rahasia, Irama Kembar); semuanya sudah punya ikon seni kecuali Meja Redaksi, Kapal Penjelajah, Toko Diskon, Sandi Rahasia & Irama Kembar.
 - Mode kunci menyala di produksi, development terbuka.
 
 ## Belum beres
@@ -25,6 +25,7 @@
 - [ ] **Kapal Penjelajah (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Ikon seni menunggu gambar pemilik (prompt di `docs/prompt-ikon-game.md`). Hanya level 1–2 yang "sesuai Kurikulum Merdeka", sisanya pengayaan.
 - [ ] **Toko Diskon (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Ikon seni menunggu gambar pemilik (prompt di `docs/prompt-ikon-game.md`). Diskon & untung-rugi TIDAK disebut di CP SD: tulis "penerapan soal uang", bukan "sesuai Kurikulum Merdeka".
 - [ ] **Sandi Rahasia (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar. Ikon seni menunggu gambar pemilik (prompt di `docs/prompt-ikon-game.md`). Biner & sandi seluruhnya pengayaan, bukan "sesuai Kurikulum Merdeka".
+- [ ] **Irama Kembar (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar (terutama cara "KPK" & "FPB" dibaca). Ikon seni menunggu gambar pemilik (prompt di `docs/prompt-ikon-game.md`). Pohon faktor & KPK tiga bilangan = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
 - [ ] Angka statistik gembok & game gratis di server sungguhan belum pernah dilihat.
 - [ ] Build demo itch.io belum dibuat.
@@ -33,7 +34,7 @@
 
 - Masa refund 7 hari di halaman Ketentuan masih usulan.
 - 3 ide game dari referensi: `docs/rencana-referensi-3-game.md`. **Jangan mulai sebelum pemilik bilang "kerjakan".**
-- **SD Kelas 5 & 6 (`sd3`)**: `docs/rencana-game-sd-kelas-5-6.md`. Keputusan bagian 6 sudah dijawab, Kotak Misteri, Bengkel Listrik, Racik Rasa, Robot Gudang, Meja Redaksi, Kapal Penjelajah, Toko Diskon & Sandi Rahasia sudah dibuat, 8 game lain belum (tanya dulu). Mapel Koding & Logika hanya tampil di development (`draft`). Baca koreksi kurikulum di bagian 2 sebelum memilih materinya. Kota Kubus bertumpang tindih dengan Lipat Kubus di bawah; Misi Robot sebagian isinya sudah jadi Robot Gudang.
+- **SD Kelas 5 & 6 (`sd3`)**: `docs/rencana-game-sd-kelas-5-6.md`. Keputusan bagian 6 sudah dijawab, Kotak Misteri, Bengkel Listrik, Racik Rasa, Robot Gudang, Meja Redaksi, Kapal Penjelajah, Toko Diskon, Sandi Rahasia & Irama Kembar sudah dibuat, 7 game lain belum (tanya dulu). Mapel Koding & Logika hanya tampil di development (`draft`). Baca koreksi kurikulum di bagian 2 sebelum memilih materinya. Kota Kubus bertumpang tindih dengan Lipat Kubus di bawah; Misi Robot sebagian isinya sudah jadi Robot Gudang.
 - Ditunda: Misi Robot, Lipat Kubus. Jelajah Kampung (IPAS) belum dibuat, sebagian isinya sudah jadi Kurir Kompas: tanya dulu.
 - Waktu Tepat: kalender & konversi hari–minggu belum dibuat.
 - `firebase-functions` versi lama; naik versi = perubahan tersendiri.
