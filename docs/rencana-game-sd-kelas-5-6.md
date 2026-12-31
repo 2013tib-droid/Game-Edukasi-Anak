@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 9 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), game 8 (Toko Diskon), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 8 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -62,6 +62,7 @@ Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D.
 | Bilangan belum diketahui | ya, empat operasi sampai **1.000**; huruf & persamaan linear = **Fase D** | Kotak Misteri: huruf jadi "Tantangan" |
 | Desimal | membandingkan & mengurutkan, **satu** angka di belakang koma | Toko Diskon |
 | Persen | disebut di **Fase B**, tidak diulang di Fase C | Toko Diskon |
+| Diskon, untung-rugi | **tidak disebut** di SD (Fase C cuma "masalah yang berkaitan dengan uang"; Fase D "literasi finansial") | Toko Diskon: penerapan/pengayaan |
 | Koordinat | "peta yang menggunakan sistem berpetak"; bidang Kartesius = **Fase D** | Kapal Penjelajah: empat kuadran = pengayaan |
 | Bilangan negatif | tidak disebut; bilangan bulat = **Fase D** | Kapal Penjelajah |
 | Volume | tidak disebut; satuan baku di Fase B, rumus & luas permukaan bangun ruang di **Fase D** | Kota Kubus |
@@ -200,7 +201,7 @@ penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`)
 | # | Game | Mapel | Materi | Yang dilakukan anak |
 |---|---|---|---|---|
 | 7 | **Kota Kubus** | Matematika | volume, jaring-jaring, luas permukaan | menumpuk kubus satuan jadi gedung, melipat jaring-jaring yang benar jadi kubus |
-| 8 | **Toko Diskon** | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
+| 8 | **Toko Diskon** ✅ dibuat 2026-12-31 (`docs/riwayat/game/toko-diskon.md`) | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
 | 9 | **Irama Kembar** | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
 | 10 | **Laboratorium Peluang** | Matematika | peluang, rata-rata, diagram | merancang roda putar, menebak, memutar 50 kali, membandingkan |
 | 11 | **Penjaga Ekosistem** | IPAS | jaring-jaring makanan | menyambung siapa makan siapa, lalu melihat akibatnya kalau satu hilang |
@@ -296,7 +297,7 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 ## 7. Sumber
 
 **Dokumen resmi yang harus dibuka sebelum produksi:**
-- [Silabus Matematika SD Singapura 2021 (MOE)](https://www.moe.gov.sg/-/media/files/primary/2021-primary-mathematics-syllabus-p1-to-p6-updated-dec-2024.pdf)
+- [Silabus Matematika SD Singapura 2021, versi Oktober 2025 (MOE)](https://www.moe.gov.sg/api/media/92bff26d-b2b4-4535-b868-b8415c744b91/2021-Primary-Mathematics-Syllabus-P1-to-P6-Updated-October-2025.pdf) (alamat lama versi Desember 2024 sudah 404)
 - [Cambridge Primary Mathematics 0096](https://cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/mathematics/) · [Cambridge Primary Science 0097](https://cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/science/)
 - [Kurikulum Inggris SD (gov.uk)](https://assets.publishing.service.gov.uk/media/5a81a9abe5274a2e8ab55319/PRIMARY_national_curriculum.pdf)
 - [Common Core kelas 5](https://ospi.k12.wa.us/sites/default/files/2022-12/mathstandards_grade5.pdf) · [kelas 6](https://ospi.k12.wa.us/sites/default/files/2022-12/mathstandards_grade6.pdf)

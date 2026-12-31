@@ -656,6 +656,24 @@ GAYA SD 5-6, lalu:
 Jangan menggambar kompas: itu ikon Kurir Kompas. Tiangnya jangan membentuk lubang
 tertutup dengan tali (latar yang terkurung tetap putih).
 
+## `toko-diskon` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu:
+
+> Objek: satu label harga besar dari karton tebal warna kuning keemasan, berbentuk
+> persegi panjang dengan satu ujung meruncing, agak miring, dengan tali pendek berwarna
+> merah bata di ujung runcingnya. Di tengah label ada satu simbol persen (%) besar warna
+> merah bata. Di depan sudut kanan bawahnya ada satu gunting bergagang merah bata dengan
+> mata logam, tertutup dan bersandar pada label. Label adalah bagian paling besar. Selain
+> simbol persen, tanpa angka, tanpa huruf, tanpa mata uang. Hanya satu label dan satu
+> gunting, bentuk keseluruhannya hampir persegi. Warna utama kuning keemasan, merah bata,
+> dan hijau toska untuk tepi label, tanpa ungu.
+
+Jangan menggambar mesin kasir atau uang: itu ikon Toko Kembalian. Lubang tali dan lubang
+gagang gunting ditembus dengan `cut-holes.py`.
+Pasang: `cut-item.py <art> public/assets/games/toko-diskon.webp 320`, tempel di atas latar
+berwarna, lalu tambah `pic: 'toko-diskon',` di entri registry-nya.
+
 ## `sandi-rahasia` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
 
 GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:

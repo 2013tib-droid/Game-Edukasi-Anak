@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2693,
-  "chars": 115621,
+  "count": 2769,
+  "chars": 118511,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -21961,6 +21961,690 @@
       "voice": "gadis",
       "games": [
         "timbangan-seimbang"
+      ]
+    },
+    {
+      "key": "8f8ab71c3610",
+      "text": "Belum pas. Coba hitung lagi pelan-pelan.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "9a058fbec4a4",
+      "text": "Berapa harga alpukat yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1aca734a4f84",
+      "text": "Berapa harga anggur yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "63987a5832bc",
+      "text": "Berapa harga apel yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3170be89de71",
+      "text": "Berapa harga jeruk yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cb1948893517",
+      "text": "Berapa harga mangga yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1f2c164af1c9",
+      "text": "Berapa harga pir yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a37834bdf92a",
+      "text": "Berapa ruginya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "444c706fab7c",
+      "text": "Berapa rupiah potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "86563c610ab9",
+      "text": "Berapa untung tokomu hari ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b9b06f278f49",
+      "text": "Berapa untungnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c5813c00f9fa",
+      "text": "Delapan buku laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "2a1c00e3d64e",
+      "text": "Delapan susu laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d2cc6e277018",
+      "text": "Diskonnya seperempat harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a96548a6c628",
+      "text": "Diskonnya seperlima harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7a115ec9f27d",
+      "text": "Diskonnya sepersepuluh harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ee98faef0213",
+      "text": "Diskonnya setengah harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "e5ff7cca80c2",
+      "text": "Diskonnya tiga per empat harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a8030b8414d4",
+      "text": "Diskonnya tiga per lima harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f74f26283ae7",
+      "text": "Dua belas balon laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "259bd8b4d996",
+      "text": "Empat topi laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3b105023a674",
+      "text": "Harga awalnya harus lebih mahal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d3ef648168e5",
+      "text": "Harga bola ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "082059639f1b",
+      "text": "Harga boneka ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7d79eac48c13",
+      "text": "Harga payung ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "fa9e9b3a5738",
+      "text": "Harga sepatu ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "bf61e72e257f",
+      "text": "Harga tas ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8ade657cef3e",
+      "text": "Harga topi ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7c9f90f1a1e7",
+      "text": "Harganya turun. Berapa persen diskonnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "48d20c001364",
+      "text": "Hitung dulu harga bayar di Toko A.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "74583d4ecd35",
+      "text": "Ini harga sesudah diskon. Berapa harga awalnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3ec22d6bc41b",
+      "text": "Itu baru satu barang yang laku.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "0ec2905850b8",
+      "text": "Itu harga satu kilogram.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c67124fd9513",
+      "text": "Itu hasil jualnya. Cari selisihnya dengan modal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b3df20194d03",
+      "text": "Itu potongannya. Berapa yang harus dibayar?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d64d8bb55ff5",
+      "text": "Itu yang dibayar. Yang dicari potongannya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "9486757a6ee8",
+      "text": "Jadi terlalu murah. Potong lebih sedikit.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cf104970ea2f",
+      "text": "Jadi, berapa yang harus dibayar?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ed81b5a3aa6f",
+      "text": "Jadi, untung atau rugi?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "89e96d81409c",
+      "text": "Kalau yang ini, berapa harga awalnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ded75872d7bf",
+      "text": "Kalau yang ini, berapa persen?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b5c22e585b43",
+      "text": "Kok potongannya lebih besar dari harganya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f09d160bcc7a",
+      "text": "Laku dua bola! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8a3945d55dc0",
+      "text": "Laku dua boneka! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3b1e656ff8a6",
+      "text": "Laku empat topi! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1f68374dc5f5",
+      "text": "Laku lima buku! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7dd00eae6448",
+      "text": "Laku lima kursi! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4a1e9ecc535e",
+      "text": "Laku tiga payung! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "85ec20e9f544",
+      "text": "Masih ada yang lebih ringan dari itu.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ed1077bfa250",
+      "text": "Masih terlalu mahal. Potong lebih banyak.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "732f05be8db0",
+      "text": "Modalnya dihitung untuk semua barang yang laku.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4a946b46f0ab",
+      "text": "Pasang diskon dua puluh lima persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d99ab7b34d82",
+      "text": "Pasang diskon dua puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "524de82f6d94",
+      "text": "Pasang diskon empat puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b9fc1418050e",
+      "text": "Pasang diskon sepuluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f75576a3eca9",
+      "text": "Pasang diskon terbesar yang masih untung.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "93ac5e2e6991",
+      "text": "Pasang diskon tiga puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "6f51ff177586",
+      "text": "Pasang diskon tujuh puluh lima persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "82b33195ee72",
+      "text": "Persen itu bagian dari harga, bukan ribuan rupiah.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c93473f74162",
+      "text": "Persennya dihitung dari harga awal, bukan harga sekarang.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ad592a320c5f",
+      "text": "Potongannya kurang besar. Geser lagi.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "111f414505d6",
+      "text": "Potongannya terlalu besar. Geser balik.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4b8bd41f561d",
+      "text": "Sekarang harga bayar di Toko B.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "0ec41b0c3ab6",
+      "text": "Sekarang potong dua per lima harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "748ea69ef208",
+      "text": "Sekarang potong seperempat harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cb094c44d85a",
+      "text": "Sekarang potong seperlima harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8c718d3cbccb",
+      "text": "Sekarang potong setengah harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cf4ac682cd76",
+      "text": "Sekarang potong tiga per empat harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "76393b539f50",
+      "text": "Sekarang potong tiga per sepuluh harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "430cbe965040",
+      "text": "Sembilan roti laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "277530c38d24",
+      "text": "Sentuh berurutan, dari yang paling ringan.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "522575887db4",
+      "text": "Sepuluh pensil laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f6a399f7a6da",
+      "text": "Sesudah diskon, harganya harus turun.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3dabb02eb44c",
+      "text": "Toko mana yang lebih murah?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1ff65f6458ea",
+      "text": "Untung, tapi diskonnya masih bisa lebih besar.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3f606126be01",
+      "text": "Wah, rugi! Harga jualnya di bawah modal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
       ]
     },
     {

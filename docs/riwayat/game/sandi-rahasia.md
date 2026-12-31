@@ -11,6 +11,6 @@
   - Nilai lampu tampil di l1–l2, disembunyikan di l3 & l9, muncul lagi di petunjuk 1. **Salah = senyap**, kalimatnya menyebut salahnya (deretan dibaca sebagai bilangan, banyak lampu, terbalik, arah roda, huruf awal ikut dihitung).
   - **JEBAKAN:** (1) kata biasa bisa memuat kata tak pantas ("PANTAI"); pemeriksa memutar tiap sandi ke 26 kunci dan menolaknya, ganti katanya, jangan longgarkan. (2) SVG roda harus `position: absolute`; kalau tidak, tinggi aslinya melarkan baris grid di HP miring. (3) `--side` menyisakan tepi supaya tombol − / + tidak menutupi huruf. (4) 21, 4, 10 sama saja dibaca terbalik, jadi cuma boleh di soal pertama l2 atau sebagai kunci brankas.
   - Di bawah 64 px supaya muat tanpa scroll: kunci huruf l3 (±38 × 43 px di HP 320), kartu huruf 44–56 px, keping pesan l7 (cukup ketuk salah satu huruf yang sama).
-  - **58 baris narasi baru**, scope `sandi-rahasia`, nol baris lama berubah → render #81.
+  - **58 baris narasi baru**, scope `sandi-rahasia`, nol baris lama berubah → render #82.
   - Teruji headless (dev server, suara dipalsukan): ke-54 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, tiga kali salah dulu di tiap langkah dan kalimat salahnya dicocokkan; roda diseret dengan mouse; nol scroll, nol teks meluber, nol error console. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar.**
   - Ikon masih emoji 🔐; prompt gambarnya di `docs/prompt-ikon-game.md`.

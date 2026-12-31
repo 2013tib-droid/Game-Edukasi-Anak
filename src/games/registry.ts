@@ -750,6 +750,18 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd3/kapal-penjelajah'),
   },
   {
+    // Persen, harga bayar, desimal, untung & rugi (template `discount-shop`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'toko-diskon',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Toko Diskon',
+    emoji: '🏷️',
+    draft: true,
+    template: 'discount-shop',
+    load: () => import('@/games/sd3/toko-diskon'),
+  },
+  {
     // Bilangan biner, sandi geser & memecahkan sandi (template `cipher-desk`,
     // 2026-12-31). `draft` = hanya tampil di development.
     id: 'sandi-rahasia',
