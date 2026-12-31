@@ -15,7 +15,7 @@ tambahkan `pic: 'matematika'` di barisnya. Tak ada kode lain yang berubah.
 |---|---|---|
 | `matematika` | `matematika.webp` (320×269, 20 kB) | ✅ terpasang 2026-10-11 — sempoa Pilihan 1. Empat bidang putih di jendela sempoa (terkurung, tak terjangkau flood-fill) ditembus manual; kilau mata dibiarkan. |
 | `bahasa-indonesia` · `seni-rupa` · `bahasa-inggris` · `ipas` | `<id>.webp` (sisi terpanjang 320, 13–16 kB) | ✅ terpasang 2026-10-11 — datang sebagai STIKER (bingkai putih die-cut + bayangan abu-abu). `cut-item.py` meninggalkan cincin abu-abu di sekeliling gambar, jadi dipotong `cut-soft.py <art> <out> 1024 185 22 5` lalu serpih abu-abu kecil (sisa bayangan, saturasi < 30) dibuang dan dipangkas ke kotak isinya. Dua bintang yang sangat pucat ikut terbuang (ABC & kanvas) — tak apa. |
-| `koding-logika` | — | belum ada, masih emoji 🤖 (khusus `sd3`, 2026-12-31). Usul: satu robot kecil berbentuk kotak, berwajah imut, layar perutnya kosong; tanpa tulisan, tanpa angka, tanpa ungu |
+| `koding-logika` | — | belum ada gambar, masih emoji 🤖 (khusus `sd3`). Prompt di bagian paling bawah, **tanpa kawaii** (keputusan pemilik 2026-12-31). |
 | `pancasila` | — | prompt di bawah, masih emoji 🦅 |
 
 ## Kenapa diganti (2026-10-11)
@@ -83,3 +83,18 @@ Catatan per gambar:
   (pelajaran keempat `prompt-ikon-game.md`).
 - **`ipas` & `seni-rupa`**: celah di antara kaki penyangga/mikroskop juga terkurung —
   periksa di atas latar gelap.
+
+## Baris prompt: `koding-logika` (khusus `sd3`, TANPA kawaii)
+
+BLOK GAYA di atas tidak dipakai. Tiap pesan = GAYA SD 5-6 (`docs/prompt-ikon-game.md`) +
+baris ini + EKOR PROMPT:
+
+> Objek: satu laptop terbuka yang kokoh, terlihat dari depan, badannya abu-abu terang.
+> Layarnya biru tua dan berisi empat balok warna polos bersudut tumpul yang tersusun
+> bertingkat, sebagian menjorok ke dalam, seperti susunan balok perintah koding:
+> kuning, jingga, merah, dan biru muda. Balok-baloknya tebal, besar, dan memenuhi layar,
+> semuanya kosong tanpa isi. Papan ketiknya hanya deretan tombol polos. Hanya satu
+> laptop, layarnya tinggi, bentuk keseluruhannya hampir persegi. Tanpa ungu.
+
+Hindari robot & peti (Robot Gudang), anak panah (Misi Kode), dan gembok/kunci (dipakai
+untuk layar terkunci). Tanpa tanda kurung kode `{ }`: itu tulisan.
