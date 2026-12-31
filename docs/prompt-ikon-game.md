@@ -500,7 +500,7 @@ BLOK GAYA).
 
 ## Ikon "Tangkap Buah" (`catch-fall`) — 2026-12-31
 
-`tangkap-buah` (SD Kelas 1 & 2, 🧺 cadangan) belum punya seni. Pakai BLOK GAYA + EKOR
+`tangkap-buah` (SD Kelas 1 & 2, 🧺 cadangan) — **SUDAH TERPASANG 2026-12-31.** Pakai BLOK GAYA + EKOR
 PROMPT di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda" di BLOK
 GAYA).
 

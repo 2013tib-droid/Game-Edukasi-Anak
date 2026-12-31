@@ -426,12 +426,13 @@ const ALL_GAMES: GameMeta[] = [
   },
   {
     // Jeda menyegarkan: geser keranjang, tangkap buah yang jatuh. Tak bisa
-    // kalah — template `catch-fall` (2026-12-31). Seni ikon belum ada
-    // (prompt: akhir docs/prompt-ikon-game.md).
+    // kalah — template `catch-fall` (2026-12-31). Ikon seni: keranjang rotan
+    // berwajah + apel jatuh; 🧺 cadangan.
     id: 'tangkap-buah',
     group: 'sd1',
     title: 'Tangkap Buah',
     emoji: '🧺',
+    pic: 'tangkap-buah',
     template: 'catch-fall',
     load: () => import('@/games/sd1/tangkap-buah'),
   },
