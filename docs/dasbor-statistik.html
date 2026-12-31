@@ -1,5 +1,6 @@
 <title>Dasbor Statistik Petualangan Pintar</title>
 <meta name="claude:viewport-fit-sides" content="cover">
+<meta name="claude:search" content="Dasbor statistik bulanan Petualangan Pintar: corong pembeli, layar gembok, penjualan per kelompok, game yang dimainkan, dan perbandingan antar bulan. Pemilik mengunggah berkas JSON bulanan dan melihat kartu angka, tabel, serta grafik batang. Nama lain: laporan penjualan, analitik game.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,800&display=swap">
 <style>
@@ -49,7 +50,7 @@ button:focus-visible, .filebtn:focus-within, select:focus-visible, input:focus-v
 .months button { min-height: 36px; padding: 4px 12px; font-weight: 600; }
 .months button[aria-pressed="true"] { background: var(--chip); color: var(--accent); border-color: var(--accent); font-weight: 800; }
 .tag { display: inline-block; font-size: 11.5px; font-weight: 800; border-radius: 99px; padding: 1px 8px; border: 1px solid currentColor; letter-spacing: .02em; white-space: nowrap; }
-.tag.contoh { color: var(--warn); } .tag.jarang { color: var(--warn); } .tag.belum { color: var(--bad); } .tag.gratis { color: var(--ok); }
+.tag.jarang { color: var(--warn); } .tag.belum { color: var(--bad); } .tag.gratis { color: var(--ok); }
 .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
 .kpi { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; padding: 14px 16px; display: grid; gap: 2px; align-content: start; }
 .kpi .label { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
@@ -75,6 +76,7 @@ th { text-align: left; font-size: 12px; font-weight: 800; letter-spacing: .05em;
 td { padding: 8px; border-bottom: 1px solid var(--line); }
 td.r, th.r { text-align: right; white-space: nowrap; }
 tr.sub td { font-size: 13px; }
+@media (max-width: 480px) { #lock th, #lock td { padding-inline: 4px; } #lock th { letter-spacing: 0; text-transform: none; } }
 .g { font-weight: 800; } .g-tk { color: var(--tk); } .g-sd1 { color: var(--sd1); } .g-sd2 { color: var(--sd2); } .g-lain { color: var(--muted); }
 /* games */
 .groups { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 12px; }
@@ -139,17 +141,17 @@ code { font-size: 13px; background: var(--chip); padding: 1px 6px; border-radius
         <div class="funnel" id="funnel"></div>
         <p class="small muted" style="margin:0">Landing & coba gratis tidak tercatat per kelompok. Aktivasi bisa melebihi bayar: kode yang dibeli bulan lalu, atau kode uji, ditukar bulan ini.</p>
       </section>
-      <section class="card" aria-labelledby="h-gembok">
-        <div class="card-head"><h2 id="h-gembok">Layar gembok</h2><span class="small muted">browser per hari</span></div>
-        <div class="tablewrap"><table id="lockTable"></table></div>
-        <p class="small muted" style="margin:0">Persen dari tahap sebelumnya. Pembeli lama yang sedang tidak masuk akun ikut terhitung di "Terlihat". Angka "Klik beli" di corong dan per kelompok sudah termasuk klik dari sini.</p>
-      </section>
       <section class="card" aria-labelledby="h-kel">
         <h2 id="h-kel">Per kelompok</h2>
         <div class="tablewrap"><table id="groupsTable"></table></div>
         <div class="prices row" id="prices"></div>
       </section>
     </div>
+
+    <section class="card" aria-labelledby="h-gembok">
+      <div class="card-head"><h2 id="h-gembok">Layar gembok</h2><span class="small muted">browser per hari · persen dari tahap sebelumnya</span></div>
+      <div id="lock"></div>
+    </section>
 
     <section class="card" aria-labelledby="h-game">
       <div class="card-head">
@@ -190,8 +192,8 @@ code { font-size: 13px; background: var(--chip); padding: 1px 6px; border-radius
 </div>
 
 <script>
-// Titles from src/games/registry.ts (2026-11-04). A game not listed here shows its id.
-const GAMES = {"hutan-hewan":["tk","Hutan Hewan"],"taman-huruf":["tk","Taman Huruf"],"labirin-warna":["tk","Labirin Warna"],"pasar-buah":["tk","Pasar Buah"],"kenal-huruf":["tk","Kenal Huruf"],"tulis-angka":["tk","Tulis Angka"],"jalan-kendaraan":["tk","Jalan Kendaraan"],"kartu-kembar":["tk","Kartu Kembar"],"puzzle-gambar":["tk","Puzzle Gambar"],"anggota-tubuh":["tk","Anggota Tubuh"],"kode-kelinci":["tk","Kode Kelinci"],"petak-ajaib":["tk","Cari Jagung"],"cari-beda":["tk","Cari Beda"],"tulis-huruf":["sd1","Tulis Huruf"],"rute-kendaraan":["sd1","Rute Kendaraan"],"misi-kode":["sd1","Misi Kode"],"kode-warna":["sd1","Panah Warna"],"teliti-gambar":["sd1","Teliti Gambar"],"hitung-hebat":["sd1","Hitung Hebat"],"suku-kata":["sd1","Suku Kata"],"ejaan-jitu":["sd1","Ejaan Jitu"],"tangga-membaca":["sd1","Tangga Membaca"],"pasangan-pintar":["sd1","Pasangan Pintar"],"jam-pintar":["sd1","Jam Pintar"],"pasang-kata":["sd1","Pasang Kata"],"pola-pintar":["sd1","Pola Pintar"],"cerita-kancil":["sd1","Baca Cerita"],"istana-bilangan":["sd2","Istana Bilangan"],"kebun-ilmu":["sd2","Kebun Ilmu"],"kapten-kata":["sd2","Bahasa Inggris"],"sahabat-bumi":["sd2","Sahabat Bumi"],"lab-cahaya-bunyi":["sd2","Lab Cahaya & Bunyi"],"mata-jeli":["sd2","Mata Jeli"],"toko-kembalian":["sd2","Toko Kembalian"],"ukur-yuk":["sd2","Ukur Yuk"],"detektif-data":["sd2","Detektif Data"],"waktu-tepat":["sd2","Waktu Tepat"],"perisai-garuda":["sd2","Perisai Garuda"],"susun-kalimat":["sd2","Susun Kalimat"],"kali-kilat":["sd2","Kali Kilat"],"lompat-katak":["sd2","Lompat Katak"],"bagi-kue":["sd2","Bagi Kue"],"detektif-bacaan":["sd2","Detektif Bacaan"],"sanggar-warna":["sd2","Sanggar Warna"],"studio-kolase":["sd2","Studio Kolase"]};
+// Titles from src/games/registry.ts (2026-12-31). A game not listed here shows its id.
+const GAMES = {"hutan-hewan":["tk","Hutan Hewan"],"taman-huruf":["tk","Taman Huruf"],"labirin-warna":["tk","Labirin Warna"],"pasar-buah":["tk","Pasar Buah"],"kenal-huruf":["tk","Kenal Huruf"],"tulis-angka":["tk","Tulis Angka"],"jalan-kendaraan":["tk","Jalan Kendaraan"],"kartu-kembar":["tk","Kartu Kembar"],"puzzle-gambar":["tk","Puzzle Gambar"],"anggota-tubuh":["tk","Anggota Tubuh"],"kode-kelinci":["tk","Kode Kelinci"],"petak-ajaib":["tk","Cari Jagung"],"cari-beda":["tk","Cari Beda"],"taman-labirin":["tk","Taman Labirin"],"wajah-perasaan":["tk","Wajah Perasaan"],"mandi-busa":["tk","Mandi Busa"],"labirin-hujan":["sd1","Labirin Hujan"],"timbangan-seimbang":["sd1","Timbangan Seimbang"],"tangkap-buah":["sd1","Tangkap Buah"],"kurir-kompas":["sd2","Kurir Kompas"],"bengkel-gerabah":["sd2","Bengkel Gerabah"],"tulis-huruf":["sd1","Tulis Huruf"],"rute-kendaraan":["sd1","Rute Kendaraan"],"misi-kode":["sd1","Misi Kode"],"kode-warna":["sd1","Panah Warna"],"teliti-gambar":["sd1","Teliti Gambar"],"hitung-hebat":["sd1","Hitung Hebat"],"suku-kata":["sd1","Suku Kata"],"ejaan-jitu":["sd1","Ejaan Jitu"],"tangga-membaca":["sd1","Tangga Membaca"],"pasangan-pintar":["sd1","Pasangan Pintar"],"jam-pintar":["sd1","Jam Pintar"],"pasang-kata":["sd1","Pasang Kata"],"pola-pintar":["sd1","Pola Pintar"],"cerita-kancil":["sd1","Baca Cerita"],"istana-bilangan":["sd2","Istana Bilangan"],"kebun-ilmu":["sd2","Kebun Ilmu"],"kapten-kata":["sd2","Bahasa Inggris"],"sahabat-bumi":["sd2","Sahabat Bumi"],"lab-cahaya-bunyi":["sd2","Lab Cahaya & Bunyi"],"mata-jeli":["sd2","Mata Jeli"],"toko-kembalian":["sd2","Toko Kembalian"],"ukur-yuk":["sd2","Ukur Yuk"],"detektif-data":["sd2","Detektif Data"],"waktu-tepat":["sd2","Waktu Tepat"],"perisai-garuda":["sd2","Perisai Garuda"],"susun-kalimat":["sd2","Susun Kalimat"],"kali-kilat":["sd2","Kali Kilat"],"lompat-katak":["sd2","Lompat Katak"],"bagi-kue":["sd2","Bagi Kue"],"detektif-bacaan":["sd2","Detektif Bacaan"],"sanggar-warna":["sd2","Sanggar Warna"],"studio-kolase":["sd2","Studio Kolase"]};
 const FREE = ['hutan-hewan', 'tulis-huruf', 'toko-kembalian', 'kebun-ilmu']; // FREE_GAME_IDS in src/data/access.ts
 const GROUPS = { tk: 'Playgroup dan TK', sd1: 'SD Kelas 1 & 2', sd2: 'SD Kelas 3 & 4' };
 const DEFAULT_PRICES = { tk: 19000, sd1: 29000, sd2: 39000 };
@@ -226,7 +228,6 @@ function clean(raw) {
       game: (raw.akun?.game || []).filter((r) => isId(r.game)).map((r) => ({ game: r.game, akunMain: int(r.akunMain), hariTamat: int(r.hariTamat) })),
     },
     peristiwa,
-    contoh: raw.contoh === true,
   };
 }
 
@@ -244,7 +245,9 @@ function derive(s) {
     view: g('landing_view'), coba: g('landing_main_click'), beli, bayar: g('mayar_paid'), aktif: g('redeem_ok'),
     aktifTombol: g('redeem_ok_tombol'), bayarLain: Math.max(0, g('mayar_paid') - bayarGrup), per,
     pendapatan: Object.values(per).reduce((a, x) => a + x.pendapatan, 0),
-    freeOpen: s.gratis.reduce((a, r) => a + r.dibuka, 0), freeDone: s.gratis.reduce((a, r) => a + r.ditamatkan, 0),
+    // No free-game rows = the counter was not running yet (it started 2026-11-04): unknown, not zero.
+    freeOpen: s.gratis.length ? s.gratis.reduce((a, r) => a + r.dibuka, 0) : null,
+    freeDone: s.gratis.length ? s.gratis.reduce((a, r) => a + r.ditamatkan, 0) : null,
     akunMain: s.akun.pernahMain, akunTamat: s.akun.menamatkan,
   };
 }
@@ -252,7 +255,7 @@ const sortedMonths = () => Object.keys(months).sort();
 function prevOf(m) { const l = sortedMonths(); const i = l.indexOf(m); return i > 0 ? l[i - 1] : null; }
 
 function delta(now, before, money) {
-  if (before == null) return '';
+  if (before == null || now == null) return '';
   const d = now - before;
   if (d === 0) return `<span class="delta flat">sama dengan bulan lalu</span>`;
   const p = before > 0 ? ` (${d > 0 ? '+' : ''}${Math.round((d / before) * 100)}%)` : '';
@@ -270,7 +273,7 @@ function render() {
   if (!current || !months[current]) current = list[list.length - 1];
   const s = months[current], d = derive(s), p = prevOf(current), pd = p ? derive(months[p]) : null;
 
-  $('#months').innerHTML = list.map((m) => `<button type="button" data-m="${m}" aria-pressed="${m === current}">${monthLabel(m)}${months[m].contoh ? ' <span class="tag contoh">contoh</span>' : ''}</button>`).join('');
+  $('#months').innerHTML = list.map((m) => `<button type="button" data-m="${m}" aria-pressed="${m === current}">${monthLabel(m)}</button>`).join('');
   $('#madeAt').textContent = s.dibuat ? 'Dibuat ' + new Date(s.dibuat).toLocaleString('id-ID', { dateStyle: 'medium', timeStyle: 'short' }) : '';
 
   const kp = [
@@ -294,13 +297,18 @@ function render() {
   if (d.bayarLain) gRows.push(`<tr class="sub"><td class="g g-lain">Tanpa kelompok</td><td class="r">—</td><td class="r num">${fmt(d.bayarLain)}</td><td class="r">—</td><td class="r muted">tidak dihitung</td></tr>`);
   gRows.push(`<tr><td><strong>Total</strong></td><td class="r num"><strong>${fmt(d.beli)}</strong></td><td class="r num"><strong>${fmt(d.bayar)}</strong></td><td class="r num"><strong>${fmt(d.aktif)}</strong></td><td class="r num"><strong>${rp(d.pendapatan)}</strong></td></tr>`);
   $('#groupsTable').innerHTML = `<thead><tr><th>Kelompok</th><th class="r">Klik beli</th><th class="r">Bayar</th><th class="r">Aktif</th><th class="r">Pendapatan</th></tr></thead><tbody>${gRows.join('')}</tbody>`;
-  const lock = Object.entries(GROUPS).map(([k, name]) => [name, d.per[k], k]);
-  $('#lockTable').innerHTML = `<thead><tr><th>Kelompok</th><th class="r">Terlihat</th><th class="r">Lolos gerbang</th><th class="r">Klik beli</th></tr></thead><tbody>${lock.map(([name, x, k]) =>
-    `<tr><td class="g g-${k}">${name}</td><td class="r num">${fmt(x.lihat)}</td><td class="r num">${fmt(x.ortu)}<span class="muted small"> · ${pct(x.ortu, x.lihat)}</span></td><td class="r num">${fmt(x.beliGembok)}<span class="muted small"> · ${pct(x.beliGembok, x.ortu)}</span></td></tr>`).join('')}</tbody>`;
   if (!$('#prices').dataset.done) {
     $('#prices').innerHTML = '<span class="small muted">Harga per kelompok:</span>' + Object.entries(GROUPS).map(([k, n]) => `<label for="price-${k}">${k.toUpperCase()} <input type="number" id="price-${k}" data-g="${k}" min="0" step="1000" value="${prices[k]}"></label>`).join('');
     $('#prices').dataset.done = '1';
   }
+
+  // locked-game screen: seen → parent gate passed → "Beli" tapped. No events = the counter was not running yet.
+  const lockRows = Object.entries(GROUPS).map(([k, name]) => { const x = d.per[k];
+    return `<tr><td class="g g-${k}">${name}</td><td class="r num">${fmt(x.lihat)}</td><td class="r num">${fmt(x.ortu)}<br><span class="muted small">${pct(x.ortu, x.lihat)}</span></td><td class="r num">${fmt(x.beliGembok)}<br><span class="muted small">${pct(x.beliGembok, x.ortu)}</span></td></tr>`; }).join('');
+  $('#lock').innerHTML = Object.keys(s.peristiwa).some((k) => k.startsWith('gembok_'))
+    ? `<div class="tablewrap"><table><thead><tr><th>Kelompok</th><th class="r">Terlihat</th><th class="r">Gerbang</th><th class="r">Beli</th></tr></thead><tbody>${lockRows}</tbody></table></div>
+      <p class="small muted" style="margin:10px 0 0">Gerbang = soal penjaga orang tua berhasil dijawab. Pembeli lama yang sedang tidak masuk akun ikut terhitung di "Terlihat". Klik beli di sini sudah termasuk di angka "Klik beli" lainnya.</p>`
+    : `<p class="empty">Belum ada data untuk ${monthLabel(current)}. Penghitung layar gembok baru aktif sejak 31 Desember 2026.</p>`;
 
   // games, grouped by kelompok
   const acc = s.akun.game;
@@ -340,7 +348,7 @@ function render() {
     const conv = [['Pengunjung → bayar', (x) => (x.view ? x.bayar / x.view : null)], ['Klik beli → bayar', (x) => (x.beli ? x.bayar / x.beli : null)]];
     $('#compareNote').textContent = `${list.length} bulan tersimpan`;
     $('#compare').innerHTML = `<table><thead><tr><th>Angka</th>${list.map((m) => `<th class="r">${shortMonth(m)}</th>`).join('')}<th class="r">Perubahan</th></tr></thead><tbody>${
-      rowsDef.map(([n, k, money]) => `<tr><td>${n}</td>${ds.map((x) => `<td class="r num">${money ? rp(x[k]) : fmt(x[k])}</td>`).join('')}<td class="r">${delta(ds[ds.length - 1][k], ds[ds.length - 2][k], money).replace(/<span class="delta flat">sama dengan bulan lalu<\/span>/, '<span class="delta flat">sama</span>')}</td></tr>`).join('')
+      rowsDef.map(([n, k, money]) => `<tr><td>${n}</td>${ds.map((x) => x[k] == null ? '<td class="r small muted">belum ada data</td>' : `<td class="r num">${money ? rp(x[k]) : fmt(x[k])}</td>`).join('')}<td class="r">${delta(ds[ds.length - 1][k], ds[ds.length - 2][k], money).replace(/<span class="delta flat">sama dengan bulan lalu<\/span>/, '<span class="delta flat">sama</span>')}</td></tr>`).join('')
     }${conv.map(([n, f]) => { const v = ds.map(f); const a = v[v.length - 1], b = v[v.length - 2];
       const dd = a != null && b != null ? Math.round((a - b) * 1000) / 10 : null;
       return `<tr class="sub"><td class="muted">${n}</td>${v.map((x) => `<td class="r num muted">${x == null ? '—' : (Math.round(x * 1000) / 10).toLocaleString('id-ID') + '%'}</td>`).join('')}<td class="r">${dd == null ? '' : `<span class="delta ${dd > 0 ? 'up' : dd < 0 ? 'down' : 'flat'}">${dd > 0 ? '+' : ''}${dd.toLocaleString('id-ID')} poin</span>`}</td></tr>`; }).join('')}</tbody></table>`;
@@ -363,7 +371,7 @@ function ingest(text, name) {
   try { raw = JSON.parse(text); } catch { banner(`<strong>${esc(name)} bukan JSON yang sah.</strong> Pakai berkas statistik-YYYY-MM.json apa adanya dari skrip.`, true); return; }
   try {
     const s = clean(raw);
-    const replacing = months[s.bulan] && !months[s.bulan].contoh;
+    const replacing = !!months[s.bulan];
     saveMonth(s).then(() => { if (replacing) banner(`<strong>${monthLabel(s.bulan)}</strong> diperbarui dengan berkas baru.`); });
   } catch (e) { banner(`<strong>${esc(e.message)}</strong>`, true); }
 }

@@ -17,7 +17,6 @@
 
 ## Belum beres
 
-- [ ] `GAMES` di `docs/dasbor-statistik.html` belum memuat 8 game: taman-labirin, wajah-perasaan, mandi-busa, labirin-hujan, timbangan-seimbang, tangkap-buah, kurir-kompas, bengkel-gerabah (tampil sebagai id).
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
 - [ ] Angka statistik gembok & game gratis di server sungguhan belum pernah dilihat.
 - [ ] Build demo itch.io belum dibuat.
