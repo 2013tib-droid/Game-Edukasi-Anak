@@ -688,6 +688,18 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd3/kotak-misteri'),
   },
   {
+    // Rangkaian listrik (template `wire-lab`, 2026-12-31): tarik kabel, uji
+    // penghantar, seri & paralel. `draft` = hanya tampil di development.
+    id: 'bengkel-listrik',
+    group: 'sd3',
+    subject: 'ipas',
+    title: 'Bengkel Listrik',
+    emoji: '💡',
+    draft: true,
+    template: 'wire-lab',
+    load: () => import('@/games/sd3/bengkel-listrik'),
+  },
+  {
     id: 'racik-rasa',
     group: 'sd3',
     subject: 'matematika',

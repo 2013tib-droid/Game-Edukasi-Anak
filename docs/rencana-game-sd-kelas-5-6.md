@@ -4,8 +4,8 @@ Disusun 2026-12-31. Permintaan pemilik: *"bikin game-nya berdasarkan kurikulum
 internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
-> **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Kotak
-> Misteri & Racik Rasa sudah dibuat, masih `draft`.** 14 game lain belum: ajukan rancangan
+> **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
+> Misteri), game 2 (Bengkel Listrik), dan game 3 (Racik Rasa) sudah dibuat, masih `draft`.** 13 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -77,7 +77,7 @@ CP-nya: `bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSK
 
 | Topik | Cambridge | Singapura | Inggris (Year 5–6) | Kurikulum Merdeka |
 |---|---|---|---|---|
-| Rangkaian listrik seri & paralel | ✅ 6Pe.02 | ✅ P5 | ✅ Year 6 | ✅ kls 5: magnet & listrik |
+| Rangkaian listrik seri & paralel | ✅ 6Pe.02 | ✅ P5 (dokumen resmi dibaca) | ✅ Year 6, **hanya seri** (dokumen resmi dibaca) | 🟡 bab buku kls 5 "Magnet, Listrik…"; di cuplikan CP Fase C tidak ditemukan → pengayaan |
 | Jaring-jaring makanan, ekosistem | ✅ 6Be.01–02 | ✅ P6 | ✅ makhluk hidup & habitat | ✅ kls 5 |
 | Tubuh: napas, darah, gerak | ✅ kesehatan & penyakit | ✅ P5 | ✅ | ✅ kls 5: napas, cerna, darah; kls 6: rangka, otot, saraf |
 | Bumi, bulan, matahari | 🟡 | – | ✅ Year 5 | ✅ kls 6: bumi & antariksa |
@@ -151,7 +151,7 @@ ke lambang: `2x + 3 = 11`.
 seimbang; di sini timbangannya sudah seimbang dan harus tetap seimbang.
 *Engine:* perluasan `balance-scale`. Biaya sedang.
 
-**2. Bengkel Listrik** · IPAS · rangkaian seri & paralel, saklar, penghantar
+**2. Bengkel Listrik** ✅ dibuat 2026-12-31 (`docs/riwayat/game/bengkel-listrik.md`) · IPAS · rangkaian seri & paralel, saklar, penghantar
 Anak menarik kabel antar baterai, lampu, saklar, dan motor. Lampunya menyala,
 meredup, atau padam sesuai rangkaiannya. Benda rumah diuji: menghantar atau tidak.
 Misi: menerangi satu rumah supaya satu lampu putus tidak memadamkan semuanya.

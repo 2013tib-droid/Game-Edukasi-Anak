@@ -44,7 +44,7 @@ Aturan di `.claude/rules/` termuat otomatis saat file terkait dibuka dengan alat
 | `tk` | Playgroup dan TK | usia 4–7 |
 | `sd1` | SD Kelas 1 & 2 | usia 6–8 |
 | `sd2` | SD Kelas 3 & 4 | usia 8–10, ber-mapel |
-| `sd3` | SD Kelas 5 & 6 | tampil "Segera hadir", game pertamanya masih `draft`, **belum dijual** |
+| `sd3` | SD Kelas 5 & 6 | tampil "Segera hadir", semua gamenya masih `draft`, **belum dijual** |
 
 - Sumber: `src/data/groups.json`. Judul = jenjang sekolah, umur jadi bagian pertama deskripsi. Istilah "SD Awal/Tengah/Akhir" dipensiunkan.
 - **Id kelompok, id game, dan id level TIDAK PERNAH diubah atau dinomori ulang** walau judulnya ganti: bintang anak, sesi, route, dan folder suara menempel ke id. Jangan memberi id game yang diawali `bonus-`, atau bernama `shared`/`engine`.

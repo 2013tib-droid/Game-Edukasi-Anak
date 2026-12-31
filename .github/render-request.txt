@@ -1,8 +1,12 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
-render #76 — game baru Racik Rasa, SD Kelas 5 & 6 (48 baris baru, semuanya
+render #77 — game baru Racik Rasa, SD Kelas 5 & 6 (48 baris baru, semuanya
 scope racik-rasa; nol baris lama berubah atau pindah scope).
 only: racik-rasa
+
+render #76 — game baru Bengkel Listrik, SD Kelas 5 & 6 (50 baris baru, semuanya
+scope bengkel-listrik; nol baris lama berubah atau pindah scope).
+(perintah only milik #76 dihapus)
 
 render #75 — game baru Kotak Misteri, SD Kelas 5 & 6 (21 baris baru, semuanya
 scope kotak-misteri; nol baris lama berubah atau pindah scope).

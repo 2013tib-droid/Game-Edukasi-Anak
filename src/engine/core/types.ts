@@ -18,6 +18,7 @@ import type { CompassMapData } from '@/engine/core/compass';
 import type { BubbleBathData } from '@/engine/core/bath';
 import type { CatchFallData } from '@/engine/core/catchFall';
 import type { PotteryData } from '@/engine/core/pottery';
+import type { WireLabData } from '@/engine/core/circuit';
 import type { RatioMixData } from '@/engine/core/ratio';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
@@ -43,6 +44,7 @@ export type TemplateId =
   | 'paint-studio' // campur cat, warnai, susun motif batik (Sanggar Warna)
   | 'eco-mission' // pilah sampah, daur air, jaga sungai (Sahabat Bumi)
   | 'collage-studio' // sobek & tempel kolase, susun mozaik (Studio Kolase)
+  | 'wire-lab' // rangkaian listrik: tarik kabel, uji penghantar, seri & paralel (Bengkel Listrik)
   | 'light-lab' // percobaan cahaya, bayangan, bunyi & energi (Lab Cahaya & Bunyi)
   | 'word-voyage' // kosakata & kalimat bahasa Inggris, 7 mode berganti (Kapten Kata)
   | 'code-quest' // susun kartu panah lalu Jalankan — coding anak (Kode Kelinci, Misi Kode)
@@ -1600,6 +1602,8 @@ export interface LevelDataMap {
   'eco-mission': EcoMissionData;
   'collage-studio': CollageStudioData;
   'light-lab': LightLabData;
+  /** Bengkel Listrik — data & aturannya di `src/engine/core/circuit.ts`. */
+  'wire-lab': WireLabData;
   'word-voyage': WordVoyageData;
   'code-quest': CodeQuestData;
   'color-path': ColorPathData;

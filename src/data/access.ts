@@ -193,6 +193,11 @@ export function isGameVisible(game: { draft?: boolean }): boolean {
   return !game.draft || TEST_TOGGLE_ALLOWED;
 }
 
+/** MAPEL `draft` di `subjects.ts` — aturan yang sama dengan `isGameVisible`. */
+export function isSubjectVisible(subject: { draft?: boolean }): boolean {
+  return !subject.draft || TEST_TOGGLE_ALLOWED;
+}
+
 /** Gratis selamanya (juga saat mode 'kunci'). */
 export function isFreeGame(gameId: string): boolean {
   return FREE_GAME_IDS.includes(gameId);

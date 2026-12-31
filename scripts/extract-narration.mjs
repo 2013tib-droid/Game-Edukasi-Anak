@@ -116,6 +116,7 @@ const mod = await load(
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
+    `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
 
@@ -304,6 +305,14 @@ for (const config of mod.configs) {
     // object the template uses). Step sentences come through `steps[].say`.
     if ((level.template ?? config.template) === 'compass-map') {
       if (level.data.steps.some((st) => st.task.kind === 'follow' || st.task.kind === 'go')) add(mod.COMPASS_LINES.check, config.id, voice);
+      continue;
+    }
+
+    // wire-lab (Bengkel Listrik): short circuits, "belum seri/paralel" and the
+    // other nudges are read aloud (WIRE_LINES via linesOf — the SAME sentences
+    // the template speaks). Later steps' lines come through `steps[].say`.
+    if ((level.template ?? config.template) === 'wire-lab') {
+      for (const st of level.data.steps) for (const line of mod.wireLines(st.task)) add(line, config.id, voice);
       continue;
     }
 

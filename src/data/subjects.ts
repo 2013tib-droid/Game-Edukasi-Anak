@@ -15,6 +15,7 @@
  */
 import type { GroupId } from '@/engine/core/types';
 import type { NotebookLook } from '@/portal/Notebook';
+import { isSubjectVisible } from '@/data/access';
 
 export type SubjectId =
   | 'matematika'
@@ -109,6 +110,8 @@ export interface GroupSubject {
   id: SubjectId;
   /** Materi di jenjang ini — beda per kelompok. */
   description: string;
+  /** Belum tayang: hanya tampil di development (`isSubjectVisible`, access.ts). */
+  draft?: true;
 }
 
 export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>> = {
@@ -127,12 +130,12 @@ export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>
     { id: 'pancasila', description: 'Makna sila, hak & kewajiban, budaya daerah.' },
     { id: 'seni-rupa', description: 'Gambar ruang, motif nusantara, warna & kolase.' },
     { id: 'bahasa-inggris', description: 'Daily activities, time, places, jobs & sentences.' },
-    { id: 'koding-logika', description: 'Perintah, percabangan, perulangan & teka-teki logika.' },
+    { id: 'koding-logika', description: 'Perintah, percabangan, perulangan & teka-teki logika.', draft: true },
   ],
 };
 
 export function subjectsFor(group: GroupId): readonly GroupSubject[] | null {
-  return SUBJECTS_BY_GROUP[group] ?? null;
+  return SUBJECTS_BY_GROUP[group]?.filter(isSubjectVisible) ?? null;
 }
 
 export function isSubjectId(v: string | undefined): v is SubjectId {

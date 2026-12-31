@@ -560,6 +560,20 @@ Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
 Jangan menggambar timbangan: itu ikon Timbangan Seimbang. Pasang ke
 `public/assets/games/kotak-misteri.webp`, lalu isi `pic: 'kotak-misteri'` di registry.
 
+## `bengkel-listrik` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+
+Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+
+> Satu bohlam lampu menyala yang imut, berwajah (mata besar berkilau, senyum kecil)
+> di kacanya, duduk di atas satu baterai kecil. Satu kabel merah dan satu kabel biru
+> melengkung menghubungkan bohlam ke baterai. Cahaya kuning hangat di sekeliling
+> bohlam. Baterainya polos, tanpa tulisan dan tanpa merek. Warna kuning, oranye, dan
+> biru tua, tanpa ungu.
+
+Jangan menggambar stop kontak, tiang listrik, atau petir: anak hanya boleh meniru
+percobaan baterai. Pasang ke `public/assets/games/bengkel-listrik.webp`, lalu isi
+`pic: 'bengkel-listrik'` di registry.
+
 ## `racik-rasa` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
 
 Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
