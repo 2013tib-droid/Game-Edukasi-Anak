@@ -547,31 +547,45 @@ di BLOK GAYA).
 - Pasang: `scripts/cut-item.py <art> public/assets/games/bengkel-gerabah.webp 320`, tempel
   di atas latar berwarna, lalu tambah `pic: 'bengkel-gerabah',` di entri registry-nya.
 
+## GAYA SD 5-6: ikon `sd3` TANPA kawaii (keputusan pemilik 2026-12-31)
+
+BLOK GAYA di atas TIDAK dipakai untuk `sd3`. Patokannya ikon `racik-rasa` yang sudah
+terpasang. Tiap pesan = paragraf ini + baris objek + EKOR PROMPT:
+
+> Buatkan satu ikon untuk game edukasi anak usia 10-12 tahun. Gaya: ilustrasi datar
+> modern yang rapi dan bersih, seperti ikon aplikasi atau game untuk anak yang lebih
+> besar. BUKAN kawaii: tanpa wajah, tanpa mata, tanpa mulut, tanpa pipi merona. Bentuk
+> tegas dan proporsional, tidak gemuk menggelembung. Warna kaya tapi tenang, bukan
+> pastel pucat, dengan dua atau tiga tingkat bayangan datar. Outline cokelat tua yang
+> rapi dengan tebal merata.
+
 ## `kotak-misteri` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
 
-Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+GAYA SD 5-6, lalu:
 
-> Satu peti kayu tertutup yang imut, berwajah (mata besar berkilau, senyum kecil)
-> di papan depannya. Tutupnya sedikit terangkat dan cahaya kuning keluar dari
-> celahnya. Papan kayunya polos, tanpa tulisan, tanpa angka, tanpa tanda tanya.
-> Hanya satu peti, bentuknya hampir persegi. Warna cokelat madu dan biru kehijauan,
-> tanpa ungu.
+> Objek: satu peti kayu tertutup yang kokoh, bentuknya hampir persegi, dengan penguat
+> sudut dari logam biru kehijauan. Tutupnya sedikit terangkat dan cahaya kuning terang
+> keluar dari celahnya, isinya tidak terlihat. Papan kayunya polos. Hanya satu peti.
+> Warna utama cokelat madu dan biru kehijauan, tanpa ungu.
 
-Jangan menggambar timbangan: itu ikon Timbangan Seimbang. Pasang ke
+Jangan menggambar timbangan (itu ikon Timbangan Seimbang) atau tanda tanya. Pasang ke
 `public/assets/games/kotak-misteri.webp`, lalu isi `pic: 'kotak-misteri'` di registry.
 
 ## `bengkel-listrik` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
 
-Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+GAYA SD 5-6, lalu:
 
-> Satu bohlam lampu menyala yang imut, berwajah (mata besar berkilau, senyum kecil)
-> di kacanya, duduk di atas satu baterai kecil. Satu kabel merah dan satu kabel biru
-> melengkung menghubungkan bohlam ke baterai. Cahaya kuning hangat di sekeliling
-> bohlam. Baterainya polos, tanpa tulisan dan tanpa merek. Warna kuning, oranye, dan
-> biru tua, tanpa ungu.
+> Objek: satu papan rakitan tebal berwarna biru tua polos, bentuknya hampir persegi
+> dengan sudut tumpul, terlihat dari depan. Di atasnya terpasang satu bohlam besar yang
+> menyala kuning hangat, kawat pijarnya terlihat jelas di dalam kaca. Di bawah bohlam
+> ada satu baterai kecil berwarna jingga dan abu-abu tua, polos tanpa simbol. Satu kabel
+> merah dan satu kabel biru muda yang tebal melengkung rapi menghubungkan kedua ujung
+> baterai ke dudukan bohlam. Bohlam adalah bagian paling besar. Semuanya berada di dalam
+> papan. Warna utama biru tua, kuning, dan jingga, tanpa ungu.
 
 Jangan menggambar stop kontak, tiang listrik, atau petir: anak hanya boleh meniru
-percobaan baterai. Pasang ke `public/assets/games/bengkel-listrik.webp`, lalu isi
+percobaan baterai. Papannya sengaja penuh supaya tak ada putih yang terkurung kabel
+(pelajaran keempat). Pasang ke `public/assets/games/bengkel-listrik.webp`, lalu isi
 `pic: 'bengkel-listrik'` di registry.
 
 ## `racik-rasa` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
