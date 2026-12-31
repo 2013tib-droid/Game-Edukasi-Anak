@@ -235,11 +235,12 @@ const ALL_GAMES: GameMeta[] = [
   {
     // Game REFRESHING (2026-12-31), bukan soal: gosok hewan berlumpur sampai
     // berbusa, siram, keringkan, dandani. Tanpa salah, selalu tiga bintang.
-    // Seni ikonnya belum ada; tinggal menambah `pic: 'mandi-busa'`.
+    // Ikon seni 2026-12-31 (bak mandi berwajah + bebek karet); 🫧 cadangan.
     id: 'mandi-busa',
     group: 'tk',
     title: 'Mandi Busa',
     emoji: '🫧',
+    pic: 'mandi-busa',
     template: 'bubble-bath',
     load: () => import('@/games/tk/mandi-busa'),
   },
