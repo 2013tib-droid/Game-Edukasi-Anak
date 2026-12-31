@@ -14,6 +14,7 @@ import type { SpotDiffData } from '@/engine/core/spotDiff';
 import type { FaceFeelData } from '@/engine/core/feelings';
 import type { BalanceScaleData } from '@/engine/core/balance';
 import type { CompassMapData } from '@/engine/core/compass';
+import type { CatchFallData } from '@/engine/core/catchFall';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -46,6 +47,7 @@ export type TemplateId =
   | 'maze' // labirin berdinding: tarik tokoh dengan jari sampai tujuan (Taman Labirin)
   | 'face-feel' // kenali, bentuk & tolong perasaan lewat wajah anak ayam (Wajah Perasaan)
   | 'balance-scale' // taruh balok di timbangan dua lengan sampai seimbang — makna "=" (Timbangan Seimbang)
+  | 'catch-fall' // geser keranjang, tangkap buah yang jatuh — tanpa kalah (Tangkap Buah)
   | 'compass-map'; // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
 
 /* ---------- Per-template level payloads ---------- */
@@ -1602,6 +1604,8 @@ export interface LevelDataMap {
   'balance-scale': BalanceScaleData;
   /** Kurir Kompas — data & aturannya di `src/engine/core/compass.ts`. */
   'compass-map': CompassMapData;
+  /** Tangkap Buah — data & aturannya di `src/engine/core/catchFall.ts`. */
+  'catch-fall': CatchFallData;
 }
 
 /* ---------- Game config ---------- */
