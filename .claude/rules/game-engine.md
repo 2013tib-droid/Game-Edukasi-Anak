@@ -29,6 +29,7 @@ Satu game boleh campur template per level (`MixedGameConfig`).
 - Salah taruh / salah coba = SENYAP (`onWrong(true)`); salah memilih jawaban = overlay. Eksplorasi tidak dihitung salah.
 - Pindah level menunggu suara pujian SELESAI, bukan hitungan detik. Game tanpa jawaban benar memakai `cheer`.
 - Bintang = nilai terbaik per level. Game dilebur/pindah id → tulis migrasi di `progress.ts`.
+- **Game baru / judul ganti → perbarui dasbor statistik**: tambah `"<id>":["<kelompok>","<judul>"]` di `GAMES` pada `docs/dasbor-statistik.html` DAN artifact yang tayang (alamatnya di `docs/riwayat/statistik.md`). Baca versi tayangnya dulu lalu `edit_version`; jangan menerbitkan berkas repo mentah-mentah. Game gratis baru: `FREE` di file yang sama. Kalau alat artifact tidak ada di sesi itu, catat di `docs/STATUS.md`.
 - Ikon game: `pic` di registry (emoji cadangan). `iconClock` menang atas `pic`.
 
 ## Tata letak (paling sering salah)
