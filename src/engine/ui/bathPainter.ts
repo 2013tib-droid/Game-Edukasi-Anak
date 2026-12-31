@@ -15,15 +15,26 @@ import { seeded } from '@/engine/core/random';
 /**
  * PELUKIS MANDI BUSA — semua yang bergerak di panggung, di luar React.
  *
- * Satu `<canvas>` menutupi panggung di atas gambar hewannya. Isinya disusun
- * dari tiga lapis yang disimpan di canvas tak terlihat sebesar gambar:
- * LUMPUR, BUSA, dan TETES AIR. Tiap lapis dipotong mengikuti badan hewan
- * (`destination-in` dengan gambarnya sendiri), jadi tak satu pun bisa keluar
- * dari badannya; mata & mulut dilubangi lembut supaya wajahnya tetap terlihat.
+ * MENGGOSOK = MENGHAPUS SAJA. Tiap tahap punya dua lapis `<canvas>` sebesar
+ * gambarnya: `under` (yang akan muncul) dan `cover` (yang digosok habis).
+ *
+ *   gosok : cover = hewan berlumpur · under = hewan penuh busa
+ *   siram : cover = busa            · under = tetes air
+ *   handuk: cover = tetes air       · under = kosong (hewannya sendiri)
+ *
+ * Semua isinya dilukis SEKALI saat gambar siap (`layout`), termasuk pemotongan
+ * mengikuti badan hewan. Selama jari bergerak yang terjadi cuma satu goresan
+ * `destination-out` per frame di `cover`. Versi pertama menumbuhkan busa
+ * gelembung demi gelembung dan memotongnya satu-satu: ±29 salinan antar-canvas
+ * per frame, dan di HP pemilik terasa tersendat (2026-12-31). JANGAN
+ * mengembalikan `drawImage(canvas)` ke jalur gosok.
+ *
+ * Partikel (air jatuh, busa kecil, kilau) punya canvas sendiri sebesar
+ * panggung. Denyut petunjuk & busa yang memudar = kelas CSS (kerja GPU).
  *
  * SATU loop `requestAnimationFrame`. Pointer event cuma mencatat posisi; garis
- * antar posisi diisi rapat di loop, jadi gosokan cepat tak berlubang. React
- * baru diberi tahu saat sebuah tahap selesai (`onDone`).
+ * antar posisi digores utuh, jadi gosokan cepat tak berlubang. React baru
+ * diberi tahu saat sebuah tahap selesai (`onDone`).
  *
  * Kemajuan = titik periksa yang sudah kena kuas (kisi ±16×16 di dalam badan),
  * BUKAN hasil membaca canvas: `getImageData` dipanggil sekali saat gambar siap.
@@ -71,18 +82,11 @@ interface Particle {
   life: number;
 }
 
-interface Growing {
-  x: number;
-  y: number;
-  r: number;
-  age: number;
-  step: number;
-  soft: boolean;
-}
-
 const MAX_PARTICLES = 40;
-/** Piksel canvas paling banyak: tablet besar tak perlu lebih tajam dari ini. */
-const MAX_PIXELS = 1_100_000;
+/** Piksel tiap lapis paling banyak: tablet besar tak perlu lebih tajam dari ini. */
+const MAX_PIXELS = 800_000;
+/** Canvas partikel dibersihkan tiap frame, jadi sengaja lebih kasar. */
+const MAX_SPARK_PIXELS = 420_000;
 const FINISH_MS = 520;
 const RUB_HOLD_MS = 130;
 
@@ -96,12 +100,12 @@ function layer(w: number, h: number): [HTMLCanvasElement, Ctx] {
 }
 
 /** Kuas bulat berpinggir lembut. */
-function softSprite(color: string, core = 0.62): HTMLCanvasElement {
+function softSprite(core = 0.62): HTMLCanvasElement {
   const [c, g] = layer(128, 128);
   const grad = g.createRadialGradient(64, 64, 0, 64, 64, 64);
-  grad.addColorStop(0, `rgba(${color},1)`);
-  grad.addColorStop(core, `rgba(${color},1)`);
-  grad.addColorStop(1, `rgba(${color},0)`);
+  grad.addColorStop(0, 'rgba(0,0,0,1)');
+  grad.addColorStop(core, 'rgba(0,0,0,1)');
+  grad.addColorStop(1, 'rgba(0,0,0,0)');
   g.fillStyle = grad;
   g.fillRect(0, 0, 128, 128);
   return c;
@@ -173,10 +177,14 @@ function starSprite(): HTMLCanvasElement {
 }
 
 export class BathPainter {
-  private ctx: Ctx;
+  private spark: Ctx;
+  private under: Ctx;
+  private cover: Ctx;
   private raf = 0;
   private last = 0;
+  /** Piksel canvas per piksel CSS: lapis gambar & partikel. */
   private dpr = 1;
+  private sparkDpr = 1;
   private stageW = 0;
   private stageH = 0;
   /** Gambar utuh di panggung (piksel CSS). */
@@ -186,16 +194,8 @@ export class BathPainter {
   private body: HTMLImageElement | HTMLCanvasElement | null = null;
   private alpha: { w: number; h: number; a: Uint8Array } | null = null;
 
-  private mask: HTMLCanvasElement | null = null;
-  /** Topeng busa: sedikit lebih ke dalam, garis luar hewannya tetap terlihat. */
-  private inner: HTMLCanvasElement | null = null;
-  private mud: [HTMLCanvasElement, Ctx] | null = null;
-  private foam: [HTMLCanvasElement, Ctx] | null = null;
-  private wet: [HTMLCanvasElement, Ctx] | null = null;
-  private scratch: [HTMLCanvasElement, Ctx] | null = null;
-
-  private brush = softSprite('0,0,0');
-  private cream = softSprite('246,252,255', 0.5);
+  /** Lukisan jadi, dibuat sekali per ukuran layar. */
+  private art: { dirty: HTMLCanvasElement; foam: HTMLCanvasElement; wet: HTMLCanvasElement } | null = null;
   private bubble = bubbleSprite();
   private drop = dropSprite();
   private star = starSprite();
@@ -207,15 +207,18 @@ export class BathPainter {
   private phase: 'main' | 'finish' | 'idle' = 'idle';
   private finishAge = 0;
   private fade: { age: number; ms: number; done: () => void } | null = null;
-  private veil = 1;
+  /** Titik garis gosokan yang belum digores ke `cover` (piksel panggung). */
+  private trail: [number, number, number, number][] = [];
+  private shown = -1;
+  /** Jarak gosokan sejak tonjolan busa terakhir. */
+  private gap = 0;
+  private lastPuff = 0;
 
   private pointers = new Map<number, { x: number; y: number; queue: [number, number][] }>();
   private lastWork = 0;
   private rubbing = false;
+  private sparked = false;
   private hinting = false;
-  private dirty = true;
-  private growing: Growing[] = [];
-  private density = new Map<number, number>();
   private parts: Particle[] = Array.from({ length: MAX_PARTICLES }, () => ({
     on: false,
     kind: 'air',
@@ -232,7 +235,7 @@ export class BathPainter {
   private blobs: MudBlob[];
 
   constructor(
-    canvas: HTMLCanvasElement,
+    layers: { under: HTMLCanvasElement; cover: HTMLCanvasElement; spark: HTMLCanvasElement },
     private who: BathWho,
     seed: number,
     private bigEl: HTMLElement | null,
@@ -241,7 +244,9 @@ export class BathPainter {
     private headroom: number,
     private hooks: PainterHooks,
   ) {
-    this.ctx = canvas.getContext('2d')!;
+    this.under = layers.under.getContext('2d')!;
+    this.cover = layers.cover.getContext('2d')!;
+    this.spark = layers.spark.getContext('2d')!;
     this.rnd = seeded(seed ^ 0x5bd1e995);
     this.blobs = mudBlobs(who, seed);
   }
@@ -292,7 +297,6 @@ export class BathPainter {
     if (!this.body || w < 40 || h < 40) return this.rect;
     this.stageW = w;
     this.stageH = h;
-    this.dpr = Math.min(2, window.devicePixelRatio || 1, Math.sqrt(MAX_PIXELS / (w * h)));
     const [sw, sh] = BATH_BODY[this.who].size;
     const vehicle = !BATH_BODY[this.who].face;
     const padX = 8;
@@ -313,50 +317,95 @@ export class BathPainter {
         : padTop + (h - padTop - padBottom) / 2 - (this.box.y + this.box.h / 2) * rh,
     };
     this.r = brushPx(this.box.w * rw, this.box.h * rh) / 2;
-    const canvas = this.ctx.canvas;
-    canvas.width = Math.round(w * this.dpr);
-    canvas.height = Math.round(h * this.dpr);
+    this.dpr = Math.min(2, window.devicePixelRatio || 1, Math.sqrt(MAX_PIXELS / (rw * rh)));
+    this.sparkDpr = Math.min(this.dpr, Math.sqrt(MAX_SPARK_PIXELS / (w * h)));
+    this.spark.canvas.width = Math.round(w * this.sparkDpr);
+    this.spark.canvas.height = Math.round(h * this.sparkDpr);
 
-    const lw = rw * this.dpr;
-    const lh = rh * this.dpr;
-    // Topeng: badan hewannya, dengan mata & mulut dilubangi lembut.
-    const [mask, mg] = layer(lw, lh);
-    mg.drawImage(this.body, 0, 0, mask.width, mask.height);
-    mg.globalCompositeOperation = 'destination-out';
-    const u = Math.sqrt(lw * lh);
-    for (const s of faceSpots(this.who)) {
-      const rr = s.r * u * 1.12;
-      mg.drawImage(this.brush, s.x * lw - rr, s.y * lh - rr, rr * 2, rr * 2);
+    // Yang sudah digosok harus tetap tergosok sesudah HP diputar.
+    const was = this.stage ? layer(this.cover.canvas.width, this.cover.canvas.height) : null;
+    was?.[1].drawImage(this.cover.canvas, 0, 0);
+    const lw = Math.round(rw * this.dpr);
+    const lh = Math.round(rh * this.dpr);
+    for (const g of [this.under, this.cover]) {
+      g.canvas.width = lw;
+      g.canvas.height = lh;
+      Object.assign(g.canvas.style, { left: `${this.rect.x}px`, top: `${this.rect.y}px`, width: `${rw}px`, height: `${rh}px` });
     }
-    this.mask = mask;
-    // Dikikis ke dalam: irisan gambarnya sendiri yang digeser ke delapan arah.
-    const [inner, ig] = layer(lw, lh);
+    this.paintArt(lw, lh);
+    if (was) {
+      this.put(this.under, this.stage === 'gosok' ? this.art!.foam : this.stage === 'siram' ? this.art!.wet : null);
+      this.put(this.cover, was[0]);
+    }
+    return this.rect;
+  }
+
+  private put(g: Ctx, src: HTMLCanvasElement | null): void {
+    g.globalCompositeOperation = 'source-over';
+    g.clearRect(0, 0, g.canvas.width, g.canvas.height);
+    if (src) g.drawImage(src, 0, 0, g.canvas.width, g.canvas.height);
+  }
+
+  /** Tiga lukisan yang dipakai semua tahap. Mahal, tapi cuma sekali. */
+  private paintArt(w: number, h: number): void {
+    const u = Math.sqrt(w * h);
+    // Topeng: badan hewannya, dengan mata & mulut dilubangi lembut.
+    const [mask, mg] = layer(w, h);
+    mg.drawImage(this.body!, 0, 0, w, h);
+    mg.globalCompositeOperation = 'destination-out';
+    const hole = softSprite();
+    for (const f of faceSpots(this.who)) {
+      const rr = f.r * u * 1.12;
+      mg.drawImage(hole, f.x * w - rr, f.y * h - rr, rr * 2, rr * 2);
+    }
+    // Topeng busa dikikis ke dalam, supaya garis luar hewannya tetap terlihat:
+    // irisan gambarnya sendiri yang digeser ke delapan arah.
+    const [inner, ig] = layer(w, h);
     ig.drawImage(mask, 0, 0);
     ig.globalCompositeOperation = 'destination-in';
     for (let i = 0; i < 8; i += 1) {
       const a = (i / 8) * Math.PI * 2;
-      ig.drawImage(this.body, Math.cos(a) * u * 0.014, Math.sin(a) * u * 0.014, mask.width, mask.height);
+      ig.drawImage(this.body!, Math.cos(a) * u * 0.014, Math.sin(a) * u * 0.014, w, h);
     }
-    this.inner = inner;
 
-    const keep = (old: [HTMLCanvasElement, Ctx] | null): [HTMLCanvasElement, Ctx] => {
-      const next = layer(lw, lh);
-      if (old) next[1].drawImage(old[0], 0, 0, next[0].width, next[0].height);
-      return next;
-    };
-    const first = !this.mud;
-    this.mud = keep(this.mud);
-    this.foam = keep(this.foam);
-    this.wet = keep(this.wet);
-    const sc = Math.ceil(this.r * 3 * this.dpr);
-    this.scratch = layer(sc, sc);
-    if (first) this.paintMud();
-    this.dirty = true;
-    return this.rect;
+    // Lumpur ditaruh di atas SALINAN hewannya, jadi lapisnya padat dan busa di
+    // bawahnya tak menembus sebelum digosok.
+    const [mud, dg] = layer(w, h);
+    this.paintMud(mud, dg, mask);
+    const [dirty, cg] = layer(w, h);
+    cg.drawImage(this.body!, 0, 0, w, h);
+    cg.drawImage(mud, 0, 0);
+
+    // Acak-tetap per hewan: memutar HP tidak mengocok ulang busanya.
+    const rnd = seeded(this.blobs.length * 977 + Math.round(this.blobs[0]!.x * 1e5));
+    const r = this.r * this.dpr;
+    const [foam, fg] = layer(w, h);
+    fg.fillStyle = '#f3faff';
+    fg.fillRect(0, 0, w, h);
+    const step = r * 0.36;
+    const spots: [number, number, number][] = [];
+    for (let y = 0; y < h + step; y += step)
+      for (let x = 0; x < w + step; x += step)
+        spots.push([x + (rnd() - 0.5) * step * 1.5, y + (rnd() - 0.5) * step * 1.5, r * (0.16 + rnd() * rnd() * 0.36)]);
+    // Besar di belakang, kecil di depan.
+    spots.sort((a, b) => b[2] - a[2]);
+    for (const [x, y, q] of spots) {
+      if (this.alphaAt(x / w, y / h) > 20) fg.drawImage(this.bubble, x - q, y - q, q * 2, q * 2);
+    }
+    fg.globalCompositeOperation = 'destination-in';
+    fg.drawImage(inner, 0, 0);
+
+    const [wet, wg] = layer(w, h);
+    const gap = r * 0.62;
+    for (let y = gap / 2; y < h; y += gap)
+      for (let x = gap / 2; x < w; x += gap) {
+        if (rnd() < 0.3) continue;
+        this.addDrop(wg, x + (rnd() - 0.5) * gap * 0.8, y + (rnd() - 0.5) * gap * 0.8, r * (0.24 + rnd() * 0.18), u);
+      }
+    this.art = { dirty, foam, wet };
   }
 
-  private paintMud(): void {
-    const [c, g] = this.mud!;
+  private paintMud(c: HTMLCanvasElement, g: Ctx, mask: HTMLCanvasElement): void {
     const u = Math.sqrt(c.width * c.height);
     // Debu tipis di seluruh badan: bagian yang belum digosok selalu kelihatan.
     g.fillStyle = 'rgba(122,82,42,0.42)';
@@ -402,7 +451,7 @@ export class BathPainter {
       g.fill();
     }
     g.globalCompositeOperation = 'destination-in';
-    g.drawImage(this.mask!, 0, 0);
+    g.drawImage(mask, 0, 0);
     g.globalCompositeOperation = 'source-over';
   }
 
@@ -413,8 +462,12 @@ export class BathPainter {
     this.phase = 'main';
     this.hits = 0;
     this.points = [];
-    this.veil = 1;
-    const { box, rect } = this;
+    this.trail = [];
+    this.shown = -1;
+    const { box, rect, art } = this;
+    if (!art) return;
+    this.put(this.under, stage === 'gosok' ? art.foam : stage === 'siram' ? art.wet : null);
+    this.put(this.cover, stage === 'gosok' ? art.dirty : stage === 'siram' ? art.foam : art.wet);
     const cell = Math.max(box.w * rect.w, box.h * rect.h) / GRID;
     const u = Math.sqrt(rect.w * rect.h);
     const spots = faceSpots(this.who);
@@ -428,8 +481,7 @@ export class BathPainter {
       }
     this.lastWork = performance.now();
     this.big.next = performance.now() + 2200;
-    this.hooks.onProgress(0);
-    this.dirty = true;
+    this.report(0);
     this.start();
   }
 
@@ -440,6 +492,7 @@ export class BathPainter {
       done();
       return;
     }
+    this.under.canvas.classList.add('bb-canvas--gone');
     this.fade = { age: 0, ms: 620, done };
     for (let i = 0; i < 16; i += 1) {
       const p = this.points[Math.floor(this.rnd() * this.points.length)];
@@ -454,11 +507,16 @@ export class BathPainter {
   }
 
   private clearAll(): void {
-    for (const l of [this.mud, this.foam, this.wet]) l?.[1].clearRect(0, 0, l[0].width, l[0].height);
-    this.growing = [];
-    this.density.clear();
-    this.veil = 1;
-    this.dirty = true;
+    this.put(this.under, null);
+    this.put(this.cover, null);
+    this.under.canvas.classList.remove('bb-canvas--gone');
+  }
+
+  private report(p: number): void {
+    const pct = Math.floor(p * 100);
+    if (pct === this.shown) return;
+    this.shown = pct;
+    this.hooks.onProgress(p);
   }
 
   /* ---------- Jari ---------- */
@@ -488,129 +546,122 @@ export class BathPainter {
   private drain(p: { x: number; y: number; queue: [number, number][] }): void {
     for (const [x, y] of p.queue) {
       this.popBig(x, y);
-      const d = Math.hypot(x - p.x, y - p.y);
-      const n = Math.max(1, Math.ceil(d / (this.r * 0.35)));
-      for (let i = 1; i <= n; i += 1) this.work(p.x + ((x - p.x) * i) / n, p.y + ((y - p.y) * i) / n);
+      this.work(p.x, p.y, x, y);
       p.x = x;
       p.y = y;
     }
     p.queue.length = 0;
   }
 
-  /** Alatnya bekerja di titik panggung (x, y). */
-  private work(x: number, y: number): void {
+  /** Alatnya bekerja sepanjang garis (x0, y0) → (x, y), piksel panggung. */
+  private work(x0: number, y0: number, x: number, y: number): void {
     if (this.phase !== 'main' || !this.stage) return;
-    const { r } = this;
-    const near =
-      x > this.rect.x + this.box.x * this.rect.w - r &&
-      x < this.rect.x + (this.box.x + this.box.w) * this.rect.w + r &&
-      y > this.rect.y + this.box.y * this.rect.h - (this.stage === 'siram' ? r * 6 : r) &&
-      y < this.rect.y + (this.box.y + this.box.h) * this.rect.h + r;
-    if (!near) return;
+    const { r, rect, box } = this;
+    const reach = this.stage === 'siram' ? r * 3 : 0;
+    const L = rect.x + box.x * rect.w - r;
+    const T = rect.y + box.y * rect.h - r;
+    const out =
+      Math.max(x0, x) < L ||
+      Math.min(x0, x) > L + box.w * rect.w + r * 2 ||
+      Math.max(y0, y) + reach < T ||
+      Math.min(y0, y) > T + box.h * rect.h + r * 2;
+    if (out) return;
     this.lastWork = performance.now();
-    if (this.stage === 'siram') {
-      // Air jatuh lurus di bawah pancuran.
-      for (let k = 0; k < 4; k += 1) this.stamp(x, y + r * (0.35 + k * 0.72));
-    } else this.stamp(x, y);
+    let fresh = 0;
+    // Air jatuh lurus di bawah pancuran: garis yang sama, empat kali lebih rendah.
+    for (let k = 0; k < (reach ? 4 : 1); k += 1) {
+      const dy = reach ? r * (0.35 + k * 0.72) : 0;
+      this.trail.push([x0, y0 + dy, x, y + dy]);
+      fresh += this.touch(x0, y0 + dy, x, y + dy);
+    }
+    this.hits += fresh;
+    if (this.stage === 'gosok') this.puff(x, y);
     if (this.hits >= this.points.length * CLEAN_AT) this.finish();
   }
 
-  /** Satu cap kuas: hapus lapis lama, tumbuhkan lapis baru, tandai titiknya. */
-  private stamp(x: number, y: number, k = 1): void {
-    const { r, rect, dpr } = this;
-    const lx = (x - rect.x) * dpr;
-    const ly = (y - rect.y) * dpr;
-    const rr = r * k * dpr;
-    const wipe = this.stage === 'gosok' ? this.mud : this.stage === 'siram' ? this.foam : this.wet;
-    const g = wipe![1];
-    g.globalCompositeOperation = 'destination-out';
-    g.drawImage(this.brush, lx - rr, ly - rr, rr * 2, rr * 2);
-    g.globalCompositeOperation = 'source-over';
-    this.dirty = true;
+  /** Tandai titik periksa yang jaraknya ke garis kurang dari kuas. */
+  private touch(x0: number, y0: number, x1: number, y1: number): number {
+    const { rect } = this;
+    const dx = x1 - x0;
+    const dy = y1 - y0;
+    const len = dx * dx + dy * dy;
+    const near = (this.r * 0.92) ** 2;
     let fresh = 0;
     for (const p of this.points) {
       if (p.hit) continue;
-      const px = rect.x + p.nx * rect.w;
-      const py = rect.y + p.ny * rect.h;
-      if (Math.hypot(px - x, py - y) > r * k * 0.88) continue;
+      const px = rect.x + p.nx * rect.w - x0;
+      const py = rect.y + p.ny * rect.h - y0;
+      const t = len ? Math.max(0, Math.min(1, (px * dx + py * dy) / len)) : 0;
+      if ((px - dx * t) ** 2 + (py - dy * t) ** 2 > near) continue;
       p.hit = true;
       fresh += 1;
-      if (this.stage === 'siram') {
-        this.addDrop(px, py);
-        if (this.rnd() < 0.3)
-          this.spawn('busa', px + (this.rnd() - 0.5) * r, py + (this.rnd() - 0.5) * r, (this.rnd() - 0.5) * 90, this.rnd() * 90, r * (0.16 + this.rnd() * 0.18), 0.6 + this.rnd() * 0.4);
+      if (this.stage === 'siram' && this.rnd() < 0.3)
+        this.spawn('busa', px + x0, py + y0, (this.rnd() - 0.5) * 90, this.rnd() * 90, this.r * (0.16 + this.rnd() * 0.18), 0.6 + this.rnd() * 0.4);
+    }
+    return fresh;
+  }
+
+  /** Gelembung kecil meletik dari spons — yang membuat busanya terasa hidup. */
+  private puff(x: number, y: number): void {
+    const now = performance.now();
+    if (now - this.lastPuff < 55) return;
+    this.lastPuff = now;
+    const a = this.rnd() * Math.PI * 2;
+    this.spawn('busa', x + Math.cos(a) * this.r * 0.7, y + Math.sin(a) * this.r * 0.7, Math.cos(a) * 120, Math.sin(a) * 90 - 110, this.r * (0.14 + this.rnd() * 0.2), 0.5 + this.rnd() * 0.3);
+  }
+
+  /** Hapus `cover` sepanjang garis yang terkumpul: dua goresan, sekali per frame. */
+  private rub(): void {
+    if (!this.trail.length) return;
+    const { cover: g, rect, dpr, r } = this;
+    g.globalCompositeOperation = 'destination-out';
+    g.lineCap = 'round';
+    g.lineJoin = 'round';
+    g.beginPath();
+    for (const [x0, y0, x1, y1] of this.trail) {
+      g.moveTo((x0 - rect.x) * dpr, (y0 - rect.y) * dpr);
+      // Titik yang diam pun digores: panjang nol tidak digambar sebagian browser.
+      g.lineTo((x1 - rect.x) * dpr + 0.01, (y1 - rect.y) * dpr);
+    }
+    g.strokeStyle = 'rgba(0,0,0,0.45)';
+    g.lineWidth = r * 2 * dpr;
+    g.stroke();
+    g.strokeStyle = '#000';
+    g.lineWidth = r * 1.76 * dpr;
+    g.stroke();
+    if (this.stage === 'gosok') {
+      // Tepi busa bergelombang, bukan garis lurus bekas penghapus. Semua
+      // tonjolannya satu path, jadi tetap satu gambar per frame.
+      g.fillStyle = '#000';
+      g.beginPath();
+      for (const [x0, y0, x1, y1] of this.trail) {
+        this.gap += Math.hypot(x1 - x0, y1 - y0);
+        const n = Math.min(24, Math.floor(this.gap / (r * 0.26)));
+        if (n) this.gap = 0;
+        for (let i = 1; i <= n; i += 1) {
+          // Ke kiri-kanan arah gosokan: di situlah tepinya.
+          const a = Math.atan2(y1 - y0, x1 - x0) + (i % 2 ? 1 : -1) * (Math.PI / 2) + (this.rnd() - 0.5);
+          const q = r * (0.24 + this.rnd() * 0.2) * dpr;
+          const x = (x0 + ((x1 - x0) * i) / n - rect.x + Math.cos(a) * r * 0.86) * dpr;
+          const y = (y0 + ((y1 - y0) * i) / n - rect.y + Math.sin(a) * r * 0.86) * dpr;
+          g.moveTo(x + q, y);
+          g.arc(x, y, q, 0, Math.PI * 2);
+        }
       }
+      g.fill();
     }
-    this.hits += fresh;
-    if (this.stage === 'gosok') this.lather(x, y, k);
-    if (fresh) this.hooks.onProgress(Math.min(1, this.hits / (this.points.length * CLEAN_AT)));
+    this.trail.length = 0;
   }
 
-  /** Busa tumbuh di bekas kuas (dibatasi per kotak kecil supaya tak menumpuk). */
-  private lather(x: number, y: number, k = 1): void {
-    const { r } = this;
-    for (let i = 0; i < 3; i += 1) {
-      const a = this.rnd() * Math.PI * 2;
-      const d = Math.sqrt(this.rnd()) * r * 0.86 * k;
-      const bx = x + Math.cos(a) * d;
-      const by = y + Math.sin(a) * d;
-      const cell = this.cell(bx, by);
-      const n = this.density.get(cell) ?? 0;
-      if (n >= 3) continue;
-      if (this.alphaAt((bx - this.rect.x) / this.rect.w, (by - this.rect.y) / this.rect.h) < 60) continue;
-      this.density.set(cell, n + 1);
-      const soft = n === 0;
-      this.growing.push({ x: bx, y: by, r: soft ? r * 0.52 : r * (0.17 + this.rnd() * 0.24), age: 0, step: 0, soft });
-    }
-  }
-
-  private cell(x: number, y: number): number {
-    const c = this.r * 0.42;
-    return Math.floor(x / c) * 4096 + Math.floor(y / c);
-  }
-
-  /** Tutup celah busa tepat di titik periksa ini. */
-  private fill(x: number, y: number): void {
-    const key = this.cell(x, y);
-    const n = this.density.get(key) ?? 0;
-    if (n >= 90) return;
-    this.density.set(key, n + 90);
-    this.growing.push({ x, y, r: this.r * 0.5, age: 0, step: 0, soft: true });
-    this.growing.push({ x: x + (this.rnd() - 0.5) * this.r * 0.5, y: y + (this.rnd() - 0.5) * this.r * 0.5, r: this.r * (0.18 + this.rnd() * 0.2), age: -60, step: 0, soft: false });
-  }
-
-  /** Cap satu gelembung ke lapis busa, dipotong mengikuti badan. */
-  private bake(b: Growing, scale: number): void {
-    const [sc, sg] = this.scratch!;
-    const { dpr, rect } = this;
-    const rr = b.r * scale * dpr;
-    const size = Math.min(sc.width, Math.ceil(rr * 2) + 2);
-    const lx = Math.round((b.x - rect.x) * dpr - size / 2);
-    const ly = Math.round((b.y - rect.y) * dpr - size / 2);
-    sg.globalCompositeOperation = 'source-over';
-    sg.clearRect(0, 0, size, size);
-    sg.drawImage(b.soft ? this.cream : this.bubble, size / 2 - rr, size / 2 - rr, rr * 2, rr * 2);
-    sg.globalCompositeOperation = 'destination-in';
-    sg.drawImage(this.inner!, lx, ly, size, size, 0, 0, size, size);
-    this.foam![1].drawImage(sc, 0, 0, size, size, lx, ly, size, size);
-    this.dirty = true;
-  }
-
-  private addDrop(x: number, y: number): void {
-    const [c, g] = this.wet!;
-    const { dpr, rect, r } = this;
-    if (this.rnd() < 0.35) return;
-    const w = r * (0.24 + this.rnd() * 0.18) * dpr;
+  /** Setetes air, hanya kalau seluruhnya ada di badan dan di luar wajah. */
+  private addDrop(g: Ctx, x: number, y: number, w: number, u: number): void {
+    const c = g.canvas;
     const h = w * 1.25;
-    const lx = (x - rect.x + (this.rnd() - 0.5) * r * 0.4) * dpr - w / 2;
-    const ly = (y - rect.y + (this.rnd() - 0.5) * r * 0.4) * dpr - h / 2;
-    if (lx < 0 || ly < 0 || lx + w > c.width || ly + h > c.height) return;
-    // Hanya kalau seluruh tetesnya ada di badan — tetes terpotong terlihat rusak.
+    const lx = x - w / 2;
+    const ly = y - h / 2;
     const at = (ax: number, ay: number) => this.alphaAt((lx + ax * w) / c.width, (ly + ay * h) / c.height) > 140;
     if (!at(0, 0.5) || !at(1, 0.5) || !at(0.5, 0) || !at(0.5, 1)) return;
-    const u = Math.sqrt(rect.w * rect.h) * dpr;
-    for (const s of faceSpots(this.who))
-      if (Math.hypot(s.x * c.width - lx - w / 2, s.y * c.height - ly - h / 2) < s.r * u) return;
+    for (const f of faceSpots(this.who)) if (Math.hypot(f.x * c.width - x, f.y * c.height - y) < f.r * u) return;
     g.drawImage(this.drop, lx, ly, w, h);
   }
 
@@ -619,35 +670,21 @@ export class BathPainter {
     this.phase = 'finish';
     this.finishAge = 0;
     this.setHint(false);
-    this.hooks.onProgress(1);
+    this.report(1);
   }
 
   private sweep(dt: number): void {
     this.finishAge += this.reduced ? FINISH_MS : dt;
     const t = Math.min(1, this.finishAge / FINISH_MS);
     const edge = (this.box.x + this.box.w * t * 1.05) * this.rect.w;
-    for (const p of this.points) {
-      if (p.nx * this.rect.w > edge) continue;
-      const x = this.rect.x + p.nx * this.rect.w;
-      const y = this.rect.y + p.ny * this.rect.h;
-      if (!p.hit) this.stamp(x, y, 0.8);
-      // Busanya dirapatkan sampai tak ada celah: "penuh busa" itu hadiahnya.
-      if (this.stage === 'gosok') this.fill(x, y);
-    }
+    this.cover.clearRect(0, 0, edge * this.dpr, this.cover.canvas.height);
     if (!this.reduced && this.points.length && this.rnd() < 0.5) {
       const p = this.points[Math.floor(this.rnd() * this.points.length)]!;
       this.spawn('bintang', this.rect.x + edge, this.rect.y + p.ny * this.rect.h, 0, -12, this.r * 0.42, 0.6);
     }
     if (t < 1) return;
-    // Pinggir kuas yang lembut menyisakan bayangan tipis — habiskan.
-    const rest = this.stage === 'gosok' ? this.mud! : this.stage === 'siram' ? this.foam! : this.wet!;
-    rest[1].clearRect(0, 0, rest[0].width, rest[0].height);
-    if (this.stage === 'siram') {
-      this.growing = [];
-      this.density.clear();
-    }
+    this.put(this.cover, null);
     this.phase = 'idle';
-    this.dirty = true;
     this.hooks.onDone();
   }
 
@@ -696,7 +733,7 @@ export class BathPainter {
   private setHint(on: boolean): void {
     if (on === this.hinting) return;
     this.hinting = on;
-    this.dirty = true;
+    this.cover.canvas.classList.toggle('bb-canvas--pulse', on);
     this.hooks.onHint(on ? this.leftover() : null);
   }
 
@@ -738,7 +775,7 @@ export class BathPainter {
       if (moved) this.drain(p);
       // Pancuran yang ditahan tetap mengucur walau jarinya diam.
       if (this.stage === 'siram' && this.phase === 'main') {
-        if (!moved) this.work(p.x, p.y);
+        if (!moved) this.work(p.x, p.y, p.x, p.y);
         for (let i = 0; i < 2; i += 1)
           this.spawn('air', p.x + (this.rnd() - 0.5) * this.r * 1.5, p.y + 6, (this.rnd() - 0.5) * 40, 460, 2 + this.rnd() * 1.6, (this.r * 3) / 560);
       }
@@ -746,25 +783,14 @@ export class BathPainter {
     }
     if (tool) this.hooks.onTool(tool.x, tool.y, true);
 
+    // `finish()` bisa terjadi di tengah garis; goresannya tetap diselesaikan.
+    this.rub();
+    if (this.phase === 'main') this.report(Math.min(1, this.hits / Math.max(1, this.points.length * CLEAN_AT)));
     if (this.phase === 'finish') this.sweep(dt);
-
-    for (let i = this.growing.length - 1; i >= 0; i -= 1) {
-      const b = this.growing[i]!;
-      b.age += dt;
-      const want = this.reduced ? 3 : b.age > 120 ? 3 : b.age > 50 ? 2 : 1;
-      if (b.step < want) {
-        b.step = want;
-        this.bake(b, want === 3 ? 1 : want === 2 ? 0.75 : 0.45);
-      }
-      if (b.step >= 3) this.growing.splice(i, 1);
-    }
 
     if (this.fade) {
       this.fade.age += dt;
-      const t = Math.min(1, this.fade.age / this.fade.ms);
-      this.veil = 1 - t;
-      this.dirty = true;
-      if (t >= 1) {
+      if (this.fade.age >= this.fade.ms) {
         const { done } = this.fade;
         this.fade = null;
         this.clearAll();
@@ -779,30 +805,19 @@ export class BathPainter {
     }
     this.setHint(this.phase === 'main' && now - this.lastWork > IDLE_MS);
     this.tickBig(now, dt);
-    this.paint(now, dt);
+    this.paint(dt);
   };
 
-  private paint(now: number, dt: number): void {
+  /** Partikel saja — kalau tak ada yang hidup, tak ada yang digambar. */
+  private paint(dt: number): void {
     const alive = this.parts.some((p) => p.on);
-    if (!this.dirty && !alive && !(this.hinting && !this.reduced)) return;
-    this.dirty = alive; // satu gambar lagi sesudah partikel terakhir padam
-    const { ctx: g, dpr, rect } = this;
+    if (!alive && !this.sparked) return;
+    this.sparked = alive; // satu bersih-bersih lagi sesudah partikel terakhir
+    const { spark: g, sparkDpr } = this;
     g.setTransform(1, 0, 0, 1, 0, 0);
     g.clearRect(0, 0, g.canvas.width, g.canvas.height);
-    const ox = Math.round(rect.x * dpr);
-    const oy = Math.round(rect.y * dpr);
-    const pulse = this.hinting && !this.reduced ? 0.76 + 0.24 * Math.cos(now / 260) : 1;
-    const put = (l: [HTMLCanvasElement, Ctx] | null, a: number) => {
-      if (!l || a <= 0) return;
-      g.globalAlpha = a;
-      g.drawImage(l[0], ox, oy);
-    };
-    if (this.stage === 'gosok') put(this.mud, pulse);
-    if (this.stage !== 'gosok') put(this.wet, this.veil * (this.stage === 'handuk' ? pulse : 1));
-    if (this.stage !== 'handuk') put(this.foam, this.veil * (this.stage === 'siram' ? pulse : 1));
-    g.globalAlpha = 1;
     if (!alive) return;
-    g.setTransform(dpr, 0, 0, dpr, 0, 0);
+    g.setTransform(sparkDpr, 0, 0, sparkDpr, 0, 0);
     const s = dt / 1000;
     g.lineCap = 'round';
     for (const p of this.parts) {
@@ -843,8 +858,8 @@ export class BathPainter {
     this.big.on = false;
     this.big.next = Infinity;
     this.setHint(false);
-    this.ctx.setTransform(1, 0, 0, 1, 0, 0);
-    this.ctx.clearRect(0, 0, this.ctx.canvas.width, this.ctx.canvas.height);
+    this.spark.setTransform(1, 0, 0, 1, 0, 0);
+    this.spark.clearRect(0, 0, this.spark.canvas.width, this.spark.canvas.height);
     cancelAnimationFrame(this.raf);
     this.raf = 0;
   }

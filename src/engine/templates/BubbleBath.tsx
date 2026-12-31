@@ -73,7 +73,9 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
   const [ready, setReady] = useState(false);
   const stageRef = useRef<HTMLDivElement>(null);
   const bodyRef = useRef<HTMLDivElement>(null);
-  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const underRef = useRef<HTMLCanvasElement>(null);
+  const coverRef = useRef<HTMLCanvasElement>(null);
+  const sparkRef = useRef<HTMLCanvasElement>(null);
   const toolRef = useRef<HTMLDivElement>(null);
   const handRef = useRef<HTMLDivElement>(null);
   const bigRef = useRef<HTMLDivElement>(null);
@@ -92,7 +94,7 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
     const release = primeBathSounds();
     return () => {
       release();
-      bathLoop(null);
+      bathLoop(null, true);
       pending.forEach((id) => window.clearTimeout(id));
       pending.clear();
     };
@@ -152,14 +154,14 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
 
   /* Satu pelukis per teman. */
   useEffect(() => {
-    const canvas = canvasRef.current;
+    const [under, cover, spark] = [underRef.current, coverRef.current, sparkRef.current];
     const box = stageRef.current;
-    if (!canvas || !box) return;
+    if (!under || !cover || !spark || !box) return;
     let gone = false;
     const place = (el: HTMLElement | null, x: number, y: number) => {
       if (el) el.style.transform = `translate(${x.toFixed(1)}px, ${y.toFixed(1)}px)`;
     };
-    const p = new BathPainter(canvas, who, data.seed + friend * 7919, bigRef.current, reducedMotion(), hasDecor ? 32 : 16, {
+    const p = new BathPainter({ under, cover, spark }, who, data.seed + friend * 7919, bigRef.current, reducedMotion(), hasDecor ? 32 : 16, {
       onProgress: (v) => {
         const bar = barRef.current;
         if (!bar) return;
@@ -221,7 +223,7 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
       watch?.disconnect();
       p.destroy();
       painter.current = null;
-      bathLoop(null);
+      bathLoop(null, true);
     };
     // Satu pelukis per teman — tahapnya diganti efek di bawah.
   }, [who, friend, data.seed, hasDecor]);
@@ -361,7 +363,8 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
                 style={{ left: rect.x, top: rect.y, width: rect.w, height: rect.h }}
               />
             )}
-            <canvas ref={canvasRef} className="bb-canvas" />
+            <canvas ref={underRef} className="bb-canvas" />
+            <canvas ref={coverRef} className="bb-canvas" />
             {rect &&
               face &&
               (Object.keys(placed) as DecorId[]).map((id) => {
@@ -383,6 +386,7 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
               })}
           </div>
         </div>
+        <canvas ref={sparkRef} className="bb-spark" />
         <div ref={bigRef} className="bb-big">
           <BigBubble />
         </div>
@@ -432,9 +436,13 @@ export default function BubbleBath({ level, onCorrect, setRepeat }: TemplateProp
           </div>
         ) : (
           <div ref={barRef} className="bb-bar" role="progressbar" aria-label="Kemajuan mandi" aria-valuemin={0} aria-valuemax={100} aria-valuenow={0}>
-            <div className="bb-bar__fill" />
-            <div className="bb-bar__bubble">
-              <BigBubble />
+            <div className="bb-bar__track">
+              <div className="bb-bar__fill" />
+            </div>
+            <div className="bb-bar__slide">
+              <div className="bb-bar__bubble">
+                <BigBubble />
+              </div>
             </div>
           </div>
         )}

@@ -115,6 +115,9 @@ let loopEl: HTMLAudioElement | null = null;
 let popEl: HTMLAudioElement | null = null;
 let current: BathLoop | null = null;
 let live: AudioBufferSourceNode | null = null;
+let restTimer = 0;
+/** Jeda sependek ini tidak menghentikan pemutarnya, cuma membisukannya. */
+const REST_MS = 2500;
 
 const SILENT_WAV = 'data:audio/wav;base64,UklGRiQAAABXQVZFZm10IBAAAAABAAEAgD4AAAB9AAACABAAZGF0YQAAAAA=';
 
@@ -146,21 +149,33 @@ function playLive(c: Clip, loop: boolean): AudioBufferSourceNode | null {
   return src;
 }
 
-/** Bunyi berulang selagi jarinya bekerja; `null` = diam. */
-export function bathLoop(kind: BathLoop | null): void {
-  if (kind === current) return;
+/**
+ * Bunyi berulang selagi jarinya bekerja; `null` = diam.
+ *
+ * Jari anak berhenti-jalan terus, dan `play()`/`pause()` di HP bisa menahan
+ * layar beberapa puluh milidetik. Jadi jeda pendek cukup MEMBISUKAN; pemutarnya
+ * baru benar-benar dijeda sesudah lama diam (atau `stop`).
+ */
+export function bathLoop(kind: BathLoop | null, stop = false): void {
+  if (kind === current && !stop) return;
   current = kind;
+  window.clearTimeout(restTimer);
   if (live) {
     live.stop();
     live = null;
   }
+  if (!loopEl) return;
   if (!kind) {
-    loopEl?.pause();
+    loopEl.muted = true;
+    if (stop) loopEl.pause();
+    else restTimer = window.setTimeout(() => loopEl?.pause(), REST_MS);
     return;
   }
   const c = clip(kind);
-  if (!c || !loopEl) return;
+  if (!c) return;
   if (loopEl.src !== c.url) loopEl.src = c.url;
+  loopEl.muted = false;
+  if (!loopEl.paused) return;
   void loopEl.play().catch((e: unknown) => {
     // Dijeda sebelum sempat mulai (jari diangkat) bukan kegagalan.
     if ((e as DOMException | undefined)?.name === 'AbortError') return;

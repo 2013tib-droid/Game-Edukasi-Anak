@@ -92,6 +92,8 @@
 
 .bb-body {
   transform-origin: 50% 92%;
+  /* Lapis sendiri: goyang geli cukup memutar, tidak menggambar ulang. */
+  will-change: transform;
 }
 
 .bb-pic {
@@ -100,7 +102,28 @@
   pointer-events: none;
 }
 
+/* Letak & ukurannya ditulis pelukis (sama persis dengan gambarnya). */
 .bb-canvas {
+  position: absolute;
+  pointer-events: none;
+}
+
+.bb-canvas--gone {
+  opacity: 0;
+  transition: opacity 0.6s ease-in;
+}
+
+.bb-canvas--pulse {
+  animation: bb-pulse 0.8s ease-in-out infinite alternate;
+}
+
+@keyframes bb-pulse {
+  to {
+    opacity: 0.55;
+  }
+}
+
+.bb-spark {
   position: absolute;
   inset: 0;
   width: 100%;
@@ -199,6 +222,7 @@
 
 .bb-tool {
   z-index: 3;
+  will-change: transform;
   /* Menunggu di pojok kanan bawah sampai jari pertama menyentuh panggung. */
   left: calc(100% - 44px);
   top: calc(100% - 44px);
@@ -215,7 +239,6 @@
   width: var(--tw);
   left: calc(var(--tw) / -2);
   top: calc(var(--tw) * -0.42);
-  filter: drop-shadow(0 3px 3px rgba(60, 40, 10, 0.25));
   animation: bb-wait 1.1s ease-in-out infinite alternate;
 }
 
@@ -307,18 +330,32 @@
   box-shadow: 0 0 0 3px #8fcdef inset;
 }
 
-.bb-bar__fill {
+/* Digeser `transform`, bukan `width`/`left`: berubah tiap frame saat digosok,
+   dan menghitung ulang tata letak tiap frame ikut membuatnya tersendat. */
+.bb-bar__track {
   position: absolute;
   inset: 3px;
-  width: calc((100% - 34px) * var(--p) + 14px);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.bb-bar__fill {
+  position: absolute;
+  inset: 0;
   border-radius: 999px;
   background: linear-gradient(#a7e2ff, #58b9ee);
+  transform: translateX(calc((var(--p) - 1) * (100% - 16px)));
+}
+
+.bb-bar__slide {
+  position: absolute;
+  top: -8px;
+  left: 0;
+  width: calc(100% - 34px);
+  transform: translateX(calc(var(--p) * 100%));
 }
 
 .bb-bar__bubble {
-  position: absolute;
-  top: -8px;
-  left: calc((100% - 34px) * var(--p));
   width: 36px;
   height: 36px;
 }
@@ -511,6 +548,7 @@
   .bb-enter,
   .bb-body,
   .bb-tool__art,
+  .bb-canvas,
   .bb-hand .bb-hand__art,
   .bb-on {
     animation: none !important;
