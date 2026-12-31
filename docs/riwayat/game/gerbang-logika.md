@@ -12,6 +12,6 @@
   - **Salah = senyap, tanpa overlay sama sekali**; barisan berhenti di orang pertama yang diperlakukan salah dan isian anak tidak dihapus. Petunjuk 1 = arti kata penghubung + kotak yang perlu dilihat, petunjuk 2 = kartu/orangnya berdenyut.
   - **JEBAKAN:** (1) gerbang pertama di l8 cuma LAMPU, bukan pintu kedua: di "(A dan B) atau C" orang bisa masuk walau gerbang pertama merah. (2) Tanggapan (`gl-note`) menumpang di atas gambar pintu supaya tak menggeser kartu yang mau disentuh. (3) Kata `dan`/`atau` di narasi huruf kecil; huruf besar bisa dieja per huruf. (4) Uji: tombol berdenyut harus diklik dengan `force`.
   - Yang disentuh di bawah 64 px: kotak aturan 44–60 px, kartu pengunjung 58–74 px, baris tabel 35–42 px, karena 8 pengunjung + dua gerbang harus muat tanpa scroll.
-  - **76 baris narasi baru**, scope `gerbang-logika`, nol baris lama berubah → render #83.
+  - **76 baris narasi baru**, scope `gerbang-logika`, nol baris lama berubah → render #84.
   - Teruji headless (dev server, suara dipalsukan): ke-54 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, tiga kali salah dulu di tiap langkah; nol scroll, nol teks meluber, nol tumpang tindih, nol error console, semua kalimat yang diucapkan terdaftar. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar.**
   - Ikon masih emoji 🚪; prompt gambarnya di `docs/prompt-ikon-game.md`.

@@ -691,6 +691,21 @@ Roda hampir pasti diberi huruf oleh pembuat gambar: tolak hasil yang ada hurufny
 Jangan sampai mirip jam (tanpa jarum) atau kompas. Gagang kunci yang berlubang harus
 menumpang di atas roda, supaya lubangnya tidak menyisakan latar putih.
 
+## `irama-kembar` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu gong perunggu keemasan yang tergantung di gawangan kayu cokelat yang
+> kokoh, terlihat dari depan, dan di depannya satu kendang kayu yang rebah mendatar
+> dengan tali krem bersilang di badannya. Tepat di atas gawangan ada dua lampu bohlam
+> kecil yang menyala, satu biru dan satu jingga, menempel pada kayunya. Gong adalah
+> bagian paling besar. Tanpa huruf, tanpa angka, tanpa not musik. Hanya satu gong, satu
+> kendang, dan dua lampu, bentuk keseluruhannya hampir persegi. Warna utama kuning
+> perunggu, cokelat kayu, biru, dan jingga, tanpa ungu.
+
+Celah antara gong dan gawangan terkurung, jadi latarnya tetap putih di situ: sesudah
+`cut-item.py`, jalankan `cut-holes.py`. Lalu tambah `pic: 'irama-kembar',` di registry.
+
 ## `gerbang-logika` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
 
 GAYA SD 5-6, lalu:

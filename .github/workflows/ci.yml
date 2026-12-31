@@ -133,6 +133,12 @@ jobs:
       - name: Periksa soal sandi rahasia
         run: node scripts/check-cipher-levels.mjs
 
+      # Irama Kembar: KPK, FPB, faktor, dan pohon faktor dihitung ulang dengan
+      # mencacah satu per satu; tiap soal punya jebakan khasnya, dan ceritanya
+      # tidak menyebut caranya.
+      - name: Periksa soal irama kembar
+        run: node scripts/check-rhythm-levels.mjs
+
       # Racik Rasa: tiap soal punya tepat satu jawaban menurut hitungan
       # terpisah, pengecohnya tidak senilai, takaran bulat & muat di layar,
       # warna racikan senilai persis sama, dan narasi pendek tanpa angka.

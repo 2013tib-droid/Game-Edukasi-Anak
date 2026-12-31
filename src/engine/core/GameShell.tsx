@@ -94,6 +94,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'news-desk': lazy(() => import('@/engine/templates/NewsDesk')),
   'sea-chart': lazy(() => import('@/engine/templates/SeaChart')),
   'logic-gate': lazy(() => import('@/engine/templates/LogicGate')),
+  'rhythm-twin': lazy(() => import('@/engine/templates/RhythmTwin')),
   'discount-shop': lazy(() => import('@/engine/templates/DiscountShop')),
   'cipher-desk': lazy(() => import('@/engine/templates/CipherDesk')),
   'ratio-mix': lazy(() => import('@/engine/templates/RatioMix')),

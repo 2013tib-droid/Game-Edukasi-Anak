@@ -24,6 +24,7 @@ import type { RobotDepotData } from '@/engine/core/depot';
 import type { NewsDeskData } from '@/engine/core/newsDesk';
 import type { SeaChartData } from '@/engine/core/sea';
 import type { LogicGateData } from '@/engine/core/gate';
+import type { RhythmTwinData } from '@/engine/core/rhythm';
 import type { DiscountShopData } from '@/engine/core/discount';
 import type { CipherDeskData } from '@/engine/core/cipher';
 
@@ -69,6 +70,7 @@ export type TemplateId =
   | 'logic-gate' // aturan pintu museum: DAN, ATAU, BUKAN, tabel kebenaran, dua gerbang (Gerbang Logika)
   | 'discount-shop' // toko: gunting pita harga, isi struk, urutkan berat, untung-rugi (Toko Diskon)
   | 'cipher-desk' // ruang sandi: lampu biner, roda sandi geser, menebak kunci (Sandi Rahasia)
+  | 'rhythm-twin' // dua irama & dua pita: kelipatan, faktor, KPK, FPB, pohon faktor (Irama Kembar)
   | 'ratio-mix' // racik minuman: tuang, bandingkan, bagi menurut rasio (Racik Rasa)
   | 'pottery'; // bentuk tanah liat di roda putar dengan jari, warnai, bakar — tanpa salah (Bengkel Gerabah)
 
@@ -1646,6 +1648,8 @@ export interface LevelDataMap {
   'sea-chart': SeaChartData;
   /** Gerbang Logika — data & aturannya di `src/engine/core/gate.ts`. */
   'logic-gate': LogicGateData;
+  /** Irama Kembar — data & aturannya di `src/engine/core/rhythm.ts`. */
+  'rhythm-twin': RhythmTwinData;
   /** Toko Diskon — data & aturannya di `src/engine/core/discount.ts`. */
   'discount-shop': DiscountShopData;
   /** Sandi Rahasia — data & aturannya di `src/engine/core/cipher.ts`. */
