@@ -105,6 +105,7 @@ Aturan di `.claude/rules/` termuat otomatis saat file terkait dibuka dengan alat
 ## Konvensi & Perintah
 
 - Konten soal = config `.ts` typed di `src/games/<kelompok>/<id>.ts`, bukan hardcode di komponen. Ikon & daftar game di `src/games/registry.ts`.
+- 13 skill desain pihak ketiga (`.agents/skills`) disembunyikan lewat `skillOverrides` di `.claude/settings.json`; hanya jalan kalau pemilik memanggil `/nama-skill`.
 - `npm ci` dulu kalau `node_modules` kosong. `npm run dev` · `npm run build` · `npm run typecheck` · `npm run narasi`.
 - Folder: `src/engine/{core,ui,audio,templates}` · `src/games` · `src/portal` · `src/auth` · `src/data` · `functions` · `scripts` · `public/assets`. Engine tidak boleh mengimpor dari `@/auth`.
 - CI (`.github/workflows/ci.yml`) memeriksa build, isi level tiap game, dan narasi. **Kalau pemeriksa gagal, betulkan isinya, jangan longgarkan ambangnya.**
