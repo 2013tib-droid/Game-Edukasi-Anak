@@ -115,9 +115,13 @@ const mod = await load(
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
+    `\nexport { gateLines } from ${JSON.stringify(path.resolve('src/engine/core/gate.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
     `\nexport { cubeLines } from ${JSON.stringify(path.resolve('src/engine/core/cubes.ts').split(path.sep).join('/'))};` +
+    `\nexport { shopLines } from ${JSON.stringify(path.resolve('src/engine/core/discount.ts').split(path.sep).join('/'))};` +
+    `\nexport { cipherLines } from ${JSON.stringify(path.resolve('src/engine/core/cipher.ts').split(path.sep).join('/'))};` +
+    `\nexport { rhythmLines } from ${JSON.stringify(path.resolve('src/engine/core/rhythm.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -343,6 +347,11 @@ for (const config of mod.configs) {
       }
       continue;
     }
+    // cipher-desk (Sandi Rahasia): same idea as sea-chart below, cipherLines.
+    if ((level.template ?? config.template) === 'cipher-desk') {
+      for (const st of level.data.steps) for (const line of mod.cipherLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
     // sea-chart (Kapal Penjelajah): each typical mistake has its own sentence
     // (seaLines — the SAME sentences the template speaks). Later steps' lines
     // come through the `steps` loop above.
@@ -357,11 +366,33 @@ for (const config of mod.configs) {
       for (const st of level.data.steps) for (const line of mod.cubeLines(st.task)) add(line, config.id, voice);
       continue;
     }
+    // discount-shop (Toko Diskon): each typical mistake has its own sentence
+    // (shopLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'discount-shop') {
+      for (const st of level.data.steps) for (const line of mod.shopLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
+    // rhythm-twin (Irama Kembar): each typical mistake has its own sentence
+    // (rhythmLines — the SAME sentences the template speaks). Later steps'
+    // lines come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'rhythm-twin') {
+      for (const st of level.data.steps) for (const line of mod.rhythmLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
     // robot-depot (Robot Gudang): every way a program can fail is named aloud
     // (depotLines — the SAME sentences the template speaks). Later steps' lines
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'robot-depot') {
       for (const st of level.data.steps) for (const line of mod.depotLines(st)) add(line, config.id, voice);
+      continue;
+    }
+
+    // logic-gate (Gerbang Logika): every reply and the meaning of dan/atau/bukan
+    // (gateLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'logic-gate') {
+      for (const st of level.data.steps) for (const line of mod.gateLines(st)) add(line, config.id, voice);
       continue;
     }
 

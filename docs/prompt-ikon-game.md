@@ -655,3 +655,70 @@ GAYA SD 5-6, lalu:
 
 Jangan menggambar kompas: itu ikon Kurir Kompas. Tiangnya jangan membentuk lubang
 tertutup dengan tali (latar yang terkurung tetap putih).
+
+## `toko-diskon` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu:
+
+> Objek: satu label harga besar dari karton tebal warna kuning keemasan, berbentuk
+> persegi panjang dengan satu ujung meruncing, agak miring, dengan tali pendek berwarna
+> merah bata di ujung runcingnya. Di tengah label ada satu simbol persen (%) besar warna
+> merah bata. Di depan sudut kanan bawahnya ada satu gunting bergagang merah bata dengan
+> mata logam, tertutup dan bersandar pada label. Label adalah bagian paling besar. Selain
+> simbol persen, tanpa angka, tanpa huruf, tanpa mata uang. Hanya satu label dan satu
+> gunting, bentuk keseluruhannya hampir persegi. Warna utama kuning keemasan, merah bata,
+> dan hijau toska untuk tepi label, tanpa ungu.
+
+Jangan menggambar mesin kasir atau uang: itu ikon Toko Kembalian. Lubang tali dan lubang
+gagang gunting ditembus dengan `cut-holes.py`.
+Pasang: `cut-item.py <art> public/assets/games/toko-diskon.webp 320`, tempel di atas latar
+berwarna, lalu tambah `pic: 'toko-diskon',` di entri registry-nya.
+
+## `sandi-rahasia` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu roda sandi bundar yang tebal, terlihat dari depan, terdiri dari tiga
+> lingkaran bertumpuk: lingkaran luar krem hangat, lingkaran tengah biru kehijauan tua,
+> dan lingkaran dalam kuning madu. Di lingkaran luar dan tengah hanya ada garis-garis
+> pembagi yang polos dan rapi seperti irisan kue. Tepat di tengah lingkaran kuning ada
+> satu lubang kunci berwarna cokelat tua. Satu kunci logam jingga yang kokoh menempel
+> miring di bagian kanan bawah roda, seluruhnya menumpang di atas roda. Roda polos tanpa
+> huruf, tanpa angka, tanpa simbol. Hanya satu roda dan satu kunci, bentuk keseluruhannya
+> hampir persegi. Warna utama biru kehijauan, krem, dan kuning madu, tanpa ungu.
+
+Roda hampir pasti diberi huruf oleh pembuat gambar: tolak hasil yang ada hurufnya.
+Jangan sampai mirip jam (tanpa jarum) atau kompas. Gagang kunci yang berlubang harus
+menumpang di atas roda, supaya lubangnya tidak menyisakan latar putih.
+
+## `irama-kembar` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu baris ini, lalu EKOR PROMPT:
+
+> Objek: satu gong perunggu keemasan yang tergantung di gawangan kayu cokelat yang
+> kokoh, terlihat dari depan, dan di depannya satu kendang kayu yang rebah mendatar
+> dengan tali krem bersilang di badannya. Tepat di atas gawangan ada dua lampu bohlam
+> kecil yang menyala, satu biru dan satu jingga, menempel pada kayunya. Gong adalah
+> bagian paling besar. Tanpa huruf, tanpa angka, tanpa not musik. Hanya satu gong, satu
+> kendang, dan dua lampu, bentuk keseluruhannya hampir persegi. Warna utama kuning
+> perunggu, cokelat kayu, biru, dan jingga, tanpa ungu.
+
+Celah antara gong dan gawangan terkurung, jadi latarnya tetap putih di situ: sesudah
+`cut-item.py`, jalankan `cut-holes.py`. Lalu tambah `pic: 'irama-kembar',` di registry.
+
+## `gerbang-logika` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu:
+
+> Objek: satu pintu museum berdaun dua yang kokoh, terlihat dari depan. Kusennya batu
+> berwarna krem hangat dengan atap segitiga pendek. Kedua daun pintunya biru tua dengan
+> bingkai emas polos, sedikit terbuka sehingga ada cahaya kuning hangat di celahnya. Di
+> tengah atap segitiga ada satu lampu bulat hijau yang menyala. Di depan pintu, menempel
+> pada bagian bawah kusen, ada satu tiket emas polos berukuran besar. Pintu dan tiket
+> tanpa huruf, tanpa angka, tanpa simbol. Hanya satu pintu dan satu tiket, bentuk
+> keseluruhannya hampir persegi. Warna utama biru tua, krem, dan emas, tanpa ungu.
+
+Kusennya krem (bukan putih) supaya tepinya tidak ikut terpotong bersama latar. Jangan
+menggambar kabel atau bohlam: itu ikon Bengkel Listrik.
+Pasang: `cut-item.py <art> public/assets/games/gerbang-logika.webp 320`, tempel di atas
+latar berwarna, lalu tambah `pic: 'gerbang-logika',` di entri registry-nya.

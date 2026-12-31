@@ -761,6 +761,54 @@ const ALL_GAMES: GameMeta[] = [
     template: 'cube-city',
     load: () => import('@/games/sd3/kota-kubus'),
   },
+  {
+    // DAN, ATAU, BUKAN, tabel kebenaran, dua gerbang (template `logic-gate`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'gerbang-logika',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Gerbang Logika',
+    emoji: '🚪',
+    draft: true,
+    template: 'logic-gate',
+    load: () => import('@/games/sd3/gerbang-logika'),
+  },
+  {
+    // KPK & FPB lewat irama dan pita (template `rhythm-twin`, 2026-12-31).
+    // `draft` = hanya tampil di development.
+    id: 'irama-kembar',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Irama Kembar',
+    emoji: '🎶',
+    draft: true,
+    template: 'rhythm-twin',
+    load: () => import('@/games/sd3/irama-kembar'),
+  },
+  {
+    // Persen, harga bayar, desimal, untung & rugi (template `discount-shop`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'toko-diskon',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Toko Diskon',
+    emoji: '🏷️',
+    draft: true,
+    template: 'discount-shop',
+    load: () => import('@/games/sd3/toko-diskon'),
+  },
+  {
+    // Bilangan biner, sandi geser & memecahkan sandi (template `cipher-desk`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'sandi-rahasia',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Sandi Rahasia',
+    emoji: '🔐',
+    draft: true,
+    template: 'cipher-desk',
+    load: () => import('@/games/sd3/sandi-rahasia'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

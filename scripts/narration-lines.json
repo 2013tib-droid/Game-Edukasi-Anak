@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2635,
-  "chars": 113252,
+  "count": 3005,
+  "chars": 130615,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -6115,6 +6115,690 @@
       ]
     },
     {
+      "key": "7004aee55efc",
+      "text": "Ada baris yang belum tepat. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f696a9851cf2",
+      "text": "Ada yang masuk, padahal tidak boleh. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "53e052e9078d",
+      "text": "Ada yang tertahan, padahal boleh masuk. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "c4a74e481e30",
+      "text": "Anggota bebas masuk. Yang lain wajib membawa tiket dan helm.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f723269b4215",
+      "text": "Arti \"atau\": cukup salah satu. Punya dua-duanya juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9e6bc910eab8",
+      "text": "Arti \"bukan\": yang membawa barang itu tidak memenuhi syarat.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9b9389da6604",
+      "text": "Arti \"dan\": harus punya dua-duanya.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "12b0e05af543",
+      "text": "Aturan ini keliru. Sentuh orang yang membuktikannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "451f62d65816",
+      "text": "Baca aturan pintunya, lalu sentuh semua yang boleh masuk!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "67feef3312ee",
+      "text": "Banyak semut! Makanan tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "51b70e0f3e88",
+      "text": "Dilarang membawa makanan atau tas besar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "fa800c560731",
+      "text": "Dilarang membawa payung basah atau kamera.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "c417f90b50fb",
+      "text": "Gelang wajib. Selain itu, tunjukkan tiket atau kartu anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "8cd941120135",
+      "text": "Gerbang kedua memakai hasil gerbang pertama. Siapa boleh masuk?",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "2fa3223ddbe7",
+      "text": "Gua buatan: yang boleh masuk hanya pembawa senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a96ce2f5f599",
+      "text": "Harus punya tiket, tapi makanan tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "e06e296f3e62",
+      "text": "Hasilnya beda dari catatan kemarin. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "85b678f3a8ac",
+      "text": "Hasilnya beda dari tabelnya. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ff9cc54f653b",
+      "text": "Hitung gerbang pertama dulu, baru gerbang kedua.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "49bd5dddd588",
+      "text": "Ini catatan pintu kemarin. Cari aturan yang dipakai!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "6211d5191f1f",
+      "text": "Isi dulu semua baris tabelnya, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "922b33ee6e50",
+      "text": "Itu buktinya! Sekarang perbaiki aturannya.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1eae6f399620",
+      "text": "Kartu anggota saja belum cukup. Gelang juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "0ad4b3abca12",
+      "text": "Lantainya licin. Payung basah harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f81e8d6dea27",
+      "text": "Lengkapi tabelnya: kapan pintunya terbuka?",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4b3ea74d4d4d",
+      "text": "Lobi: gelang wajib, kartu anggota juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4fbf7fcc5a0c",
+      "text": "Lobi: kartu anggota wajib, tiket juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "dd3297d7dac2",
+      "text": "Lobi: pemakai gelang boleh masuk, pembawa kamera juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "94ee073360ab",
+      "text": "Lobi: pembawa helm boleh masuk, pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9fa0f2b175e4",
+      "text": "Lobi: pemilik tiket boleh masuk, pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f31483c59c28",
+      "text": "Lobi: tiket wajib, gelang juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "474b5a6f6567",
+      "text": "Lomba foto: kamera wajib dibawa, tiketnya juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "18af3b5c8059",
+      "text": "Lomba foto: yang boleh masuk hanya pembawa kamera.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "e218be503125",
+      "text": "Lukisannya tua. Kamera tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1b3fc363c9d6",
+      "text": "Makanan dilarang. Selain itu, tunjukkan gelang atau tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b42bcb5b3126",
+      "text": "Malam khusus: kartu anggota wajib, tiketnya juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a4c3ffbfbf06",
+      "text": "Masih ada kotak aturan yang kosong. Isi dulu, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b9214d81ef12",
+      "text": "Masuk gua: helm wajib, senter juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "32eec8bc7a1f",
+      "text": "Naik menara: tiket saja belum cukup, helm juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d04716afbe64",
+      "text": "Orang ini ternyata boleh masuk. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "000bad272575",
+      "text": "Orang ini ternyata tidak boleh masuk. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "cc7ffc30f9e6",
+      "text": "Pameran lukisan: yang boleh masuk hanya pemilik tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "da00ea96466c",
+      "text": "Pemakai gelang bebas masuk. Yang lain wajib membawa kamera dan tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ab8e1b927376",
+      "text": "Pemakai gelang boleh masuk, dan pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b9fabf02f00b",
+      "text": "Pemakai gelang boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "093570f4efda",
+      "text": "Pemakai gelang boleh masuk. Pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "996521a7ab5e",
+      "text": "Pembawa kamera boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "46c7a2cc281f",
+      "text": "Pembawa senter boleh masuk. Pembawa helm juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d51c95a1671b",
+      "text": "Pemilik tiket boleh masuk, dan pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "41413aa8bb70",
+      "text": "Ruang baca: yang boleh masuk hanya pemilik kartu anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1b783d49851d",
+      "text": "Ruang bintang harus gelap. Senter tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "03ced7f2ea62",
+      "text": "Ruang harta: anggota bebas masuk. Yang lain wajib helm dan gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4dd510e85878",
+      "text": "Ruang harta: gelang wajib, ditambah kamera atau tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ad365a0e0915",
+      "text": "Ruang harta: kartu anggota wajib, ditambah helm atau senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "20d0b0c4e688",
+      "text": "Ruang harta: pembawa helm bebas. Yang lain wajib tiket dan senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "63ce7545e5f4",
+      "text": "Ruang harta: pemilik tiket bebas. Yang lain wajib kamera dan senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "75b8af236347",
+      "text": "Ruang harta: senter wajib, ditambah tiket atau gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "8043a9d26fa6",
+      "text": "Ruang pameran: gelang wajib, makanan dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "5c85981ab1a6",
+      "text": "Ruang pameran: kamera dilarang, kecuali untuk pemilik tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b8201d872d15",
+      "text": "Ruang pameran: kartu anggota wajib, payung basah dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a53362cbd545",
+      "text": "Ruang pameran: makanan dilarang, kecuali untuk pemakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "565690246632",
+      "text": "Ruang pameran: payung basah dan makanan dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "868fed7933b7",
+      "text": "Ruang pameran: tas besar dilarang, kecuali untuk anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f63b9216c01d",
+      "text": "Ruang tambang gelap. Helm wajib, senter juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "45fafd7ce409",
+      "text": "Ruang tambang: yang boleh masuk hanya pembawa helm.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d9a7c62012bb",
+      "text": "Ruang topi kuno: helm harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "2375e7ee4f1f",
+      "text": "Ruangannya sempit. Tas besar harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "86d658177eb4",
+      "text": "Sekarang cari aturan yang hasilnya sama dengan tabel ini!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "040902b7e344",
+      "text": "Sentuh dulu orang yang boleh masuk, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "203abb509f17",
+      "text": "Taman dalam: yang boleh masuk hanya pemakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ac4c35ffa4e1",
+      "text": "Tanpa tas besar: bebas masuk. Yang lain wajib bawa helm dan gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9e3d01abc8e5",
+      "text": "Tiket saja belum cukup. Pengunjung juga wajib memakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "71d091141fb8",
+      "text": "Tiket wajib. Selain itu, bawa helm atau senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f9efca16d10b",
+      "text": "Untuk orang ini, pintunya sudah benar. Cari yang lain!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "697b502a270c",
+      "text": "Yang punya tiket boleh masuk. Pembawa helm juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "6f2df57165a7",
+      "text": "Yang punya tiket boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
       "key": "5b4ce1299d67",
       "text": "Ada delapan belas anak di lapangan, datang tujuh anak lagi. Berapa anak semuanya?",
       "scope": "hitung-hebat",
@@ -7768,6 +8452,1014 @@
       "voice": "gadis",
       "games": [
         "hutan-hewan"
+      ]
+    },
+    {
+      "key": "67e7a1cfb4d6",
+      "text": "Angklung tiap enam hari, tari tiap sembilan hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d1a40bf83390",
+      "text": "Bagi rata ke sebanyak mungkin kantong, tanpa sisa. Berapa kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4c3dd42cbeb8",
+      "text": "Belum ada yang pas di situ.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ad7bee5464fd",
+      "text": "Belum bersama. Baru sebagian yang pas.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "76595bc1133c",
+      "text": "Belum pas. Bagi rata ke semua kantong.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bd8f6d8a9b50",
+      "text": "Belum pas. Hitung maju dari hari ini.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7b5487cd3c00",
+      "text": "Benar bersama, tapi ada yang lebih awal.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "97faf737a080",
+      "text": "Benar, tapi ada yang lebih kecil.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c49b8e73732b",
+      "text": "Berapa apel di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e86480406998",
+      "text": "Berapa balon di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "913e2d90a381",
+      "text": "Berapa buku di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "6df88c0c184c",
+      "text": "Berapa FPB dari delapan belas dan tiga puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "11a9fa2698a5",
+      "text": "Berapa FPB dari dua puluh dan tiga puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d89f62190340",
+      "text": "Berapa FPB dari dua puluh delapan dan empat puluh dua?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4d9d9ee2c36f",
+      "text": "Berapa FPB dari dua puluh empat dan tiga puluh enam?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "5f45738428f5",
+      "text": "Berapa FPB dari enam belas dan empat puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "fac02f234ba0",
+      "text": "Berapa FPB dari lima belas dan dua puluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8f10521e729b",
+      "text": "Berapa jeruk di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "711670c8f678",
+      "text": "Berapa KPK dari delapan dan dua belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ae6b8e8449cd",
+      "text": "Berapa KPK dari empat dan empat belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0aca1acad1be",
+      "text": "Berapa KPK dari enam dan delapan?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "1030f0ca1507",
+      "text": "Berapa KPK dari enam dan sepuluh?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "23814a840958",
+      "text": "Berapa KPK dari sembilan dan dua belas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e8525b2e183d",
+      "text": "Berapa KPK dari sembilan dan enam?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "6013a2967673",
+      "text": "Berapa mangga di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "901d25d16f0e",
+      "text": "Berapa pensil di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "fd18d820fc0d",
+      "text": "Berapa roti di tiap kantong?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "5a67c1eb6ef0",
+      "text": "Bilangan itu belum ada di dua deret.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4f5951163311",
+      "text": "Biru tiap delapan ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e863a1bd3187",
+      "text": "Biru tiap dua ketuk, jingga tiap lima. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "a822ce2d6825",
+      "text": "Biru tiap empat ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "787dc26f8607",
+      "text": "Biru tiap empat ketuk, jingga tiap sepuluh. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e839f39868fc",
+      "text": "Biru tiap enam ketuk, jingga tiap delapan. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e0461c6b9c02",
+      "text": "Biru tiap enam ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2253ce6a04af",
+      "text": "Biru tiap enam ketuk, jingga tiap sembilan. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "284bebcb6e4f",
+      "text": "Biru tiap lima ketuk, jingga tiap dua. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "26feed742fdd",
+      "text": "Biru tiap sembilan ketuk, jingga tiap enam. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4675017b8dc9",
+      "text": "Biru tiap sepuluh ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bcf0b312785f",
+      "text": "Biru tiap tiga ketuk, jingga tiap empat. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f5a9e992ffed",
+      "text": "Biru tiap tiga ketuk, jingga tiap lima. Kapan pertama kali bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "3a1f0e245e64",
+      "text": "Buku dan pensil dibagi rata ke kotak. Paling banyak berapa kotak?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "87ec33a06df0",
+      "text": "Cari KPK: bilangan terkecil yang ada di dua deret.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c1636dd5fa6c",
+      "text": "Di ketukan ini ada bunyi yang belum ditandai.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "757f7e1f8ced",
+      "text": "Di ketukan ini alat musiknya diam.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "93383aa282f1",
+      "text": "Drama tiap delapan hari, musik tiap tiga hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "14b24af7b2f2",
+      "text": "Drama tiap empat hari, silat tiap enam hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "697bb6038401",
+      "text": "Dua bus baru saja berangkat bersama. Kapan berangkat bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "983a0b6698c5",
+      "text": "Dua jenis bunga dibagi rata ke vas. Paling banyak berapa vas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "de25169e01e4",
+      "text": "Dua lampu baru saja berkedip bersama. Kapan berkedip bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2a2cd215bdf1",
+      "text": "Dua papan dipotong sama panjang. Paling panjang berapa potongannya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f344bb8384e0",
+      "text": "Dua pelari mulai dari garis yang sama. Kapan bertemu di garis itu lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c5a6642e597e",
+      "text": "Dua roda mulai berputar bersama. Kapan di posisi awal bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "632af9370edb",
+      "text": "Gelas dan sedotan harus sama banyak. Paling sedikit berapa buah?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "27710a3e0b45",
+      "text": "Gong berbunyi tiap delapan ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8229bd7a90ba",
+      "text": "Gong berbunyi tiap empat ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7892c0bd3cd9",
+      "text": "Gong berbunyi tiap enam ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "1c0bba6d2256",
+      "text": "Gong berbunyi tiap lima ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "be8f61a228d1",
+      "text": "Gong berbunyi tiap tiga ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f0be0c1524be",
+      "text": "Gong berbunyi tiap tujuh ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8078c6954f53",
+      "text": "Hari ini tanggal dua. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0fe9040c3af3",
+      "text": "Hari ini tanggal enam. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "56429e06e2ad",
+      "text": "Hari ini tanggal lima. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "77a788d76199",
+      "text": "Hari ini tanggal sembilan. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d454224d1133",
+      "text": "Hari ini tanggal tiga. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "144f279858b5",
+      "text": "Hari ini tanggal tujuh. Tanggal berapa latihan bersama lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7615a5979c8e",
+      "text": "Isi dua jeriken dituang ke botol sama besar. Paling besar berapa liter?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e3021898e178",
+      "text": "Itu bukan bilangan prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "d729607351a4",
+      "text": "Itu FPB. Yang dicari KPK.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "45918f464b24",
+      "text": "Itu KPK. Yang dicari FPB.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "7ee31f087e82",
+      "text": "Kendang berbunyi tiap empat ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "44cacf42f367",
+      "text": "Kendang berbunyi tiap enam ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c9321dc3aa47",
+      "text": "Kendang berbunyi tiap lima ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "23b6118da710",
+      "text": "Kendang berbunyi tiap tiga ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "24ac983b36b1",
+      "text": "Kendang berbunyi tiap tujuh ketuk. Tandai semua ketukannya!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "64eebe973cf5",
+      "text": "Kertas ini dibagi jadi persegi sama besar. Paling besar berapa sisinya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f5a2c1946063",
+      "text": "Lihat faktor prima yang sama di keduanya. Berapa FPB-nya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ef5fad6d772b",
+      "text": "Masih ada panjang lain yang pas.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "043bb1a66750",
+      "text": "Masih ada sisanya.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e64174dae5f6",
+      "text": "Musik tiap empat hari, drama tiap sepuluh hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "400e9f52834f",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari delapan belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f9b4b1503c0c",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2899d3190abb",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua puluh empat!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "cb8671729a97",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari dua puluh!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "0d7f1d6dc0c5",
+      "text": "Panjang yang pas namanya faktor. Cari semua faktor dari enam belas!",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "597c1e1ef349",
+      "text": "Pas, tapi masih bisa lebih besar.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "766e6ebbb6f3",
+      "text": "Pas, tapi masih bisa lebih panjang.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "226b5f0fc6fa",
+      "text": "Pecah delapan belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c653dc188cfd",
+      "text": "Pecah dua belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2f37fb7f82e3",
+      "text": "Pecah dua puluh dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "636489f55205",
+      "text": "Pecah dua puluh empat dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "87f0929e8095",
+      "text": "Pecah enam belas dengan bilangan prima, sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "07cb220ae0ad",
+      "text": "Piket kelas dan piket taman hari ini bersamaan. Kapan bersamaan lagi?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ce0b59f73e0b",
+      "text": "Pita delapan meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "acfbe2e29d8c",
+      "text": "Pita dua belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "2661b731dd99",
+      "text": "Pita empat belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "62a502dbd4bb",
+      "text": "Pita enam meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "caad77ef29c3",
+      "text": "Pita lima belas meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "4b0d6941efd7",
+      "text": "Pita sepuluh meter dipotong sama panjang. Mana saja yang pas?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "03902bbbdb8a",
+      "text": "Potong dua pita sama panjang, sepanjang mungkin, tanpa sisa.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "34106f335458",
+      "text": "Sekarang pecah delapan belas sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "cf0937372131",
+      "text": "Sekarang pecah dua puluh empat sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "545dd12bfa53",
+      "text": "Sekarang pecah dua puluh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ac79610c58d5",
+      "text": "Sekarang pecah dua puluh tujuh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "e646e6b97304",
+      "text": "Sekarang pecah tiga puluh enam sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "da8cce1c54fb",
+      "text": "Sekarang pecah tiga puluh sampai semuanya prima.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "c54c6c4189ef",
+      "text": "Sekarang, berapa KPK-nya?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "827ad3fe8308",
+      "text": "Silat tiap tiga hari, tari tiap tujuh hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "ed2444f9064a",
+      "text": "Siswa dibagi rata ke beberapa regu. Paling banyak berapa regu?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "b68921765ca8",
+      "text": "Tari tiap enam hari, musik tiap delapan hari. Berapa hari lagi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "f9399a12ce37",
+      "text": "Terakhir, tiga alat musik. Kapan pertama kali berbunyi bersama?",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "8dd0a5685ce0",
+      "text": "Terlalu besar, tidak muat.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
+      ]
+    },
+    {
+      "key": "bf3825662b4d",
+      "text": "Tidak habis dibagi bilangan itu.",
+      "scope": "irama-kembar",
+      "voice": "gadis",
+      "games": [
+        "irama-kembar"
       ]
     },
     {
@@ -12862,6 +14554,438 @@
       "voice": "gadis",
       "games": [
         "kode-warna"
+      ]
+    },
+    {
+      "key": "de3fd8b504ae",
+      "text": "Ada bagian yang terhitung dua kali.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4316a906b602",
+      "text": "Ada kubus yang belum terhitung. Coba putar gedungnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "3b888568ce1d",
+      "text": "Angka di denah itu tinggi gedungnya. Ayo bangun!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1c17f4474e2c",
+      "text": "Bangun gedung yang cocok dengan ketiga gambar ini.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "22bd91b0136f",
+      "text": "Bangun menara kota dari tiga gambar arsiteknya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "68302678621c",
+      "text": "Belum pas. Ada enam sisi yang dicat.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "73a500883d14",
+      "text": "Belum pas. Coba bayangkan gedungnya dipotong dua.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "f65a2d61e7a8",
+      "text": "Belum sama. Putar gedungnya ke sisi itu.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "87edb3b2c28b",
+      "text": "Belum tertutup rapat. Masih ada yang bolong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "ed04caf6fb53",
+      "text": "Berapa meter kubik volume menaramu?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "552482f92793",
+      "text": "Berapa meter kubik volume seluruh gedung ini?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "a2dbc93f3e0c",
+      "text": "Berapa meter persegi yang dicat di balok ini? Semua sisi, ya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e2eaa6e57ef0",
+      "text": "Cat semua sisinya, juga yang bawah. Berapa meter persegi?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "984ad425c9ff",
+      "text": "Dua sisinya bertumpuk, jadi ada yang bolong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "08213946ec16",
+      "text": "Gedung ini sudah jadi. Berapa meter kubik volumenya?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1b0791d7c42b",
+      "text": "Gedungnya menghadap ke arah lain. Lihat tulisan depan.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "22fc9e25666a",
+      "text": "Gedungnya tidak penuh. Ada bagian yang kosong.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4e6e8ac72137",
+      "text": "Itu baru dijumlahkan. Volume itu isi seluruh gedung.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "25029bc7a006",
+      "text": "Itu baru satu lantai.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "7f7fe8e32a5b",
+      "text": "Itu volumenya. Yang dicat cuma bagian luarnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "04e092beeca3",
+      "text": "Kebanyakan. Satu kubus dihitung satu kali saja.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "b6b959498bde",
+      "text": "Kiri dan kanannya terbalik. Coba lihat lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "fecd0eeb6270",
+      "text": "Lihat gedung ini dari depan, lalu warnai yang tampak.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "17f84067ab7a",
+      "text": "Luas sisi ini belum pas. Hitung petaknya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "b85d9cb4d8fc",
+      "text": "Pilih sisi terakhir supaya jadi balok tertutup.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "eb5b3ac3c48b",
+      "text": "Potong gedung ini jadi dua balok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "9804a92c85f1",
+      "text": "Potongannya sudah benar. Jumlahkan sekali lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "48414256be4f",
+      "text": "Putar gedungnya, lalu tulis berapa kubusnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "56cc3e070f62",
+      "text": "Satu gedung lagi. Cocokkan ketiga gambarnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "18b7f63997fb",
+      "text": "Satu kubus isinya satu meter kubik. Isi sampai penuh!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e309fba674a7",
+      "text": "Sekarang bangun denah yang lebih besar ini.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "48fe920a0336",
+      "text": "Sekarang tulis volumenya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "58d660c9341c",
+      "text": "Sekarang warnai tampak sampingnya, dari kanan.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "5d7e19a08a3c",
+      "text": "Semua sisi balok ini mau dicat, juga yang bawah. Buka dulu!",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "4ba457b73b55",
+      "text": "Sisi bawahnya belum ikut dicat.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "fe4b8bcecc1f",
+      "text": "Tampak atasnya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "0ba82525a4f0",
+      "text": "Tampak depannya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "a130fc225a9c",
+      "text": "Tampak sampingnya belum cocok.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "e3619cb506d6",
+      "text": "Tempel satu petak lagi supaya bisa dilipat jadi kubus.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "6c818086bdcf",
+      "text": "Terakhir, warnai tampak atasnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "30e8533046a0",
+      "text": "Tiap sisi punya kembaran di seberangnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "c16953a81fd3",
+      "text": "Tingginya belum sama dengan denah.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "af7121c6419f",
+      "text": "Tulis luas satu sisi tiap warna, lalu luas semuanya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "1fe661b734b2",
+      "text": "Tulis volume tiap potongan, lalu jumlahnya.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "49f71afb7fc7",
+      "text": "Volume potongan ini belum pas. Hitung lagi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "49b9dc8de789",
+      "text": "Volumenya belum pas. Hitung isi satu lantai dulu.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "d22f6007eae4",
+      "text": "Yang di belakang tertutup. Cukup warnai yang paling tinggi.",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
+      ]
+    },
+    {
+      "key": "06c8006520f3",
+      "text": "Yang ini lebih ramai. Berapa kubusnya?",
+      "scope": "kota-kubus",
+      "voice": "gadis",
+      "games": [
+        "kota-kubus"
       ]
     },
     {
@@ -17995,6 +20119,528 @@
       ]
     },
     {
+      "key": "a5fd92aa10ca",
+      "text": "Arti kata ini sudah ketahuan. Cari kuncinya di roda.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e8f13aa17e92",
+      "text": "Baca sandi ini. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "08ef149a33c7",
+      "text": "Baca sandi ini. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "ac82d073a7d0",
+      "text": "Baca sandi ini. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "60025f524b2a",
+      "text": "Baca sandi ini. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "75e0fb370199",
+      "text": "Belum cocok. Hitung lagi nilai lampunya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "120e2b72bff4",
+      "text": "Belum cocok. Jumlahkan nilai lampu yang menyala.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "023387e8d069",
+      "text": "Belum pas. Pasangan hurufnya belum bertemu di roda.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "c15f8b1adb32",
+      "text": "Belum terbaca. Pertemukan A dengan huruf tersering.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b7c994003b83",
+      "text": "Buka brankasnya! Nyalakan lampu sesuai isi pesan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "549e2de75587",
+      "text": "Deretan lampu ini berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7d5dbd1d0331",
+      "text": "Hampir! Hitung lagi lampu paling kanan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1021360ea060",
+      "text": "Hampir! Huruf awalnya jangan ikut dihitung.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "d9a4af691424",
+      "text": "Huruf A paling sering muncul dalam bahasa kita. Cari kuncinya!",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "fa122e15841b",
+      "text": "Huruf yang goyang belum cocok.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "a9061ec01f23",
+      "text": "Itu banyaknya lampu. Jumlahkan nilainya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "78786ccae1b9",
+      "text": "Itu deretan lampunya. Jumlahkan nilai yang menyala.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "96916097c17c",
+      "text": "Itu huruf pertama. Cari yang paling sering muncul.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "da81519167eb",
+      "text": "Jumlahkan nilai lampu yang menyala. Berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "c9a9a14020b6",
+      "text": "Kuncinya berganti di tiap huruf. Tulis sandinya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b89e6a1a7de9",
+      "text": "Kuncinya berganti. Putar lagi roda di tiap huruf.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "40e02c52fc32",
+      "text": "Kuncinya ketemu! Sekarang baca kata ini.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "cdc820fc907b",
+      "text": "Lampu ini mengirim huruf. Baca satu per satu!",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "820b76c2650a",
+      "text": "Lampu ini menyimpan kunci sandinya. Berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "6bc749a67ad6",
+      "text": "Lampunya kelebihan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1516d81b816b",
+      "text": "Lampunya masih kurang.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3519a26d0bb9",
+      "text": "Nyalakan lampu sampai jumlahnya delapan belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3d48c33410ab",
+      "text": "Nyalakan lampu sampai jumlahnya dua belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "624af414700a",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "a520d42b16b5",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "8a30f47845d6",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "9ea036977ffc",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "4e4d9aab75b1",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh satu.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e4983f3a1264",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e4e89188ac48",
+      "text": "Nyalakan lampu sampai jumlahnya sebelas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "8f1c68d4eef2",
+      "text": "Nyalakan lampu sampai jumlahnya sembilan belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "f0204650d343",
+      "text": "Nyalakan lampu sampai jumlahnya sembilan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b2c594ab37e5",
+      "text": "Nyalakan lampu sampai jumlahnya tiga belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "05fea707b3b5",
+      "text": "Pakai kunci itu untuk membaca pesannya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "4439aa40ba3e",
+      "text": "Pesan baru, kunci baru. Huruf apa yang tersering?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7cb2523df8ae",
+      "text": "Satu kata lagi. Kuncinya dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "fe978ed6acce",
+      "text": "Satu kata lagi. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1b0568da579a",
+      "text": "Satu kata lagi. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "2e3eeb15f575",
+      "text": "Satu kata lagi. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b2019f73a9ce",
+      "text": "Satu sandi lagi. Kuncinya delapan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "6b8736c4026e",
+      "text": "Satu sandi lagi. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "013249bc53e5",
+      "text": "Satu sandi lagi. Kuncinya sembilan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3360dde7274a",
+      "text": "Satu sandi lagi. Kuncinya tujuh.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "f13d0d9e4bb3",
+      "text": "Sekarang baca sandi yang kuncinya berganti.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "956ecc19088b",
+      "text": "Terbalik. Dari lingkaran dalam ke lingkaran luar.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7c0ed06aae8b",
+      "text": "Terbalik. Dari lingkaran luar ke lingkaran dalam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "178ccb0c2765",
+      "text": "Terbalik. Huruf asli ada di lingkaran luar.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "366dbb5237a1",
+      "text": "Terbalik. Lampu bernilai satu ada di kanan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "22621d024714",
+      "text": "Tulis kata ini jadi sandi. Kuncinya dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "dd1d62fdf6bc",
+      "text": "Tulis kata ini jadi sandi. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "47b9c745b376",
+      "text": "Tulis kata ini jadi sandi. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "30922521e78a",
+      "text": "Tulis kata ini jadi sandi. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3f1fd8079f1c",
+      "text": "Tulis kata ini jadi sandi. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
       "key": "c191fd7db675",
       "text": "Bagus! Sekarang warnai motif selendangnya supaya simetris!",
       "scope": "sanggar-warna",
@@ -21439,6 +24085,690 @@
       "voice": "gadis",
       "games": [
         "timbangan-seimbang"
+      ]
+    },
+    {
+      "key": "8f8ab71c3610",
+      "text": "Belum pas. Coba hitung lagi pelan-pelan.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "9a058fbec4a4",
+      "text": "Berapa harga alpukat yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1aca734a4f84",
+      "text": "Berapa harga anggur yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "63987a5832bc",
+      "text": "Berapa harga apel yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3170be89de71",
+      "text": "Berapa harga jeruk yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cb1948893517",
+      "text": "Berapa harga mangga yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1f2c164af1c9",
+      "text": "Berapa harga pir yang ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a37834bdf92a",
+      "text": "Berapa ruginya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "444c706fab7c",
+      "text": "Berapa rupiah potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "86563c610ab9",
+      "text": "Berapa untung tokomu hari ini?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b9b06f278f49",
+      "text": "Berapa untungnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c5813c00f9fa",
+      "text": "Delapan buku laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "2a1c00e3d64e",
+      "text": "Delapan susu laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d2cc6e277018",
+      "text": "Diskonnya seperempat harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a96548a6c628",
+      "text": "Diskonnya seperlima harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7a115ec9f27d",
+      "text": "Diskonnya sepersepuluh harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ee98faef0213",
+      "text": "Diskonnya setengah harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "e5ff7cca80c2",
+      "text": "Diskonnya tiga per empat harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "a8030b8414d4",
+      "text": "Diskonnya tiga per lima harga. Geser guntingnya!",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f74f26283ae7",
+      "text": "Dua belas balon laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "259bd8b4d996",
+      "text": "Empat topi laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3b105023a674",
+      "text": "Harga awalnya harus lebih mahal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d3ef648168e5",
+      "text": "Harga bola ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "082059639f1b",
+      "text": "Harga boneka ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7d79eac48c13",
+      "text": "Harga payung ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "fa9e9b3a5738",
+      "text": "Harga sepatu ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "bf61e72e257f",
+      "text": "Harga tas ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8ade657cef3e",
+      "text": "Harga topi ini didiskon. Berapa potongannya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7c9f90f1a1e7",
+      "text": "Harganya turun. Berapa persen diskonnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "48d20c001364",
+      "text": "Hitung dulu harga bayar di Toko A.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "74583d4ecd35",
+      "text": "Ini harga sesudah diskon. Berapa harga awalnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3ec22d6bc41b",
+      "text": "Itu baru satu barang yang laku.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "0ec2905850b8",
+      "text": "Itu harga satu kilogram.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c67124fd9513",
+      "text": "Itu hasil jualnya. Cari selisihnya dengan modal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b3df20194d03",
+      "text": "Itu potongannya. Berapa yang harus dibayar?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d64d8bb55ff5",
+      "text": "Itu yang dibayar. Yang dicari potongannya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "9486757a6ee8",
+      "text": "Jadi terlalu murah. Potong lebih sedikit.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cf104970ea2f",
+      "text": "Jadi, berapa yang harus dibayar?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ed81b5a3aa6f",
+      "text": "Jadi, untung atau rugi?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "89e96d81409c",
+      "text": "Kalau yang ini, berapa harga awalnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ded75872d7bf",
+      "text": "Kalau yang ini, berapa persen?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b5c22e585b43",
+      "text": "Kok potongannya lebih besar dari harganya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f09d160bcc7a",
+      "text": "Laku dua bola! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8a3945d55dc0",
+      "text": "Laku dua boneka! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3b1e656ff8a6",
+      "text": "Laku empat topi! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1f68374dc5f5",
+      "text": "Laku lima buku! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "7dd00eae6448",
+      "text": "Laku lima kursi! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4a1e9ecc535e",
+      "text": "Laku tiga payung! Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "85ec20e9f544",
+      "text": "Masih ada yang lebih ringan dari itu.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ed1077bfa250",
+      "text": "Masih terlalu mahal. Potong lebih banyak.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "732f05be8db0",
+      "text": "Modalnya dihitung untuk semua barang yang laku.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4a946b46f0ab",
+      "text": "Pasang diskon dua puluh lima persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "d99ab7b34d82",
+      "text": "Pasang diskon dua puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "524de82f6d94",
+      "text": "Pasang diskon empat puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "b9fc1418050e",
+      "text": "Pasang diskon sepuluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f75576a3eca9",
+      "text": "Pasang diskon terbesar yang masih untung.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "93ac5e2e6991",
+      "text": "Pasang diskon tiga puluh persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "6f51ff177586",
+      "text": "Pasang diskon tujuh puluh lima persen.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "82b33195ee72",
+      "text": "Persen itu bagian dari harga, bukan ribuan rupiah.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "c93473f74162",
+      "text": "Persennya dihitung dari harga awal, bukan harga sekarang.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "ad592a320c5f",
+      "text": "Potongannya kurang besar. Geser lagi.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "111f414505d6",
+      "text": "Potongannya terlalu besar. Geser balik.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "4b8bd41f561d",
+      "text": "Sekarang harga bayar di Toko B.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "0ec41b0c3ab6",
+      "text": "Sekarang potong dua per lima harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "748ea69ef208",
+      "text": "Sekarang potong seperempat harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cb094c44d85a",
+      "text": "Sekarang potong seperlima harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "8c718d3cbccb",
+      "text": "Sekarang potong setengah harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "cf4ac682cd76",
+      "text": "Sekarang potong tiga per empat harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "76393b539f50",
+      "text": "Sekarang potong tiga per sepuluh harganya.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "430cbe965040",
+      "text": "Sembilan roti laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "277530c38d24",
+      "text": "Sentuh berurutan, dari yang paling ringan.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "522575887db4",
+      "text": "Sepuluh pensil laku semua. Berapa hasil jualnya?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "f6a399f7a6da",
+      "text": "Sesudah diskon, harganya harus turun.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3dabb02eb44c",
+      "text": "Toko mana yang lebih murah?",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "1ff65f6458ea",
+      "text": "Untung, tapi diskonnya masih bisa lebih besar.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
+      ]
+    },
+    {
+      "key": "3f606126be01",
+      "text": "Wah, rugi! Harga jualnya di bawah modal.",
+      "scope": "toko-diskon",
+      "voice": "gadis",
+      "games": [
+        "toko-diskon"
       ]
     },
     {

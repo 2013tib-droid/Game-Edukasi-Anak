@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 10 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), game 8 (Toko Diskon), game 9 (Irama Kembar), game 15 (Gerbang Logika), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 6 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -62,12 +62,14 @@ Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D.
 | Bilangan belum diketahui | ya, empat operasi sampai **1.000**; huruf & persamaan linear = **Fase D** | Kotak Misteri: huruf jadi "Tantangan" |
 | Desimal | membandingkan & mengurutkan, **satu** angka di belakang koma | Toko Diskon |
 | Persen | disebut di **Fase B**, tidak diulang di Fase C | Toko Diskon |
+| Diskon, untung-rugi | **tidak disebut** di SD (Fase C cuma "masalah yang berkaitan dengan uang"; Fase D "literasi finansial") | Toko Diskon: penerapan/pengayaan |
 | Koordinat | "peta yang menggunakan sistem berpetak"; bidang Kartesius = **Fase D** | Kapal Penjelajah: empat kuadran = pengayaan |
 | Bilangan negatif | tidak disebut; bilangan bulat = **Fase D** | Kapal Penjelajah |
 | Volume | tidak disebut; satuan baku di Fase B, rumus & luas permukaan bangun ruang di **Fase D** | Kota Kubus |
 | Jaring-jaring | "mengkonstruksi dan mengurai" kubus & balok; kata jaring-jaring baru di **Fase D** | Kota Kubus |
 | Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
 | Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
+| Faktorisasi prima, KPK tiga bilangan | tidak disebut | Irama Kembar: "Tantangan" (l9 dan langkah akhir l10) |
 
 **Bahasa Indonesia (dibaca 2026-12-31):** Fase C hanya "menganalisis informasi serta
 nilai-nilai" dalam teks, plus kosakata denotatif & konotatif di Menulis. Ide pokok &
@@ -200,8 +202,8 @@ penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`)
 | # | Game | Mapel | Materi | Yang dilakukan anak |
 |---|---|---|---|---|
 | 7 | **Kota Kubus** | Matematika | volume, jaring-jaring, luas permukaan | menumpuk kubus satuan jadi gedung, melipat jaring-jaring yang benar jadi kubus |
-| 8 | **Toko Diskon** | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
-| 9 | **Irama Kembar** | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
+| 8 | **Toko Diskon** ✅ dibuat 2026-12-31 (`docs/riwayat/game/toko-diskon.md`) | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
+| 9 | **Irama Kembar** ✅ dibuat 2026-12-31 (`docs/riwayat/game/irama-kembar.md`) | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
 | 10 | **Laboratorium Peluang** | Matematika | peluang, rata-rata, diagram | merancang roda putar, menebak, memutar 50 kali, membandingkan |
 | 11 | **Penjaga Ekosistem** | IPAS | jaring-jaring makanan | menyambung siapa makan siapa, lalu melihat akibatnya kalau satu hilang |
 | 12 | **Misi Dalam Tubuh** | IPAS | napas, cerna, darah | mengantar oksigen dan sari makanan ke otot yang sedang berlari |
@@ -217,7 +219,7 @@ Pemilik: *"koding dan logika tambah 2 game lagi, yang setara SMP atau SMA boleh,
 kan kaitannya dengan logic."* Keduanya mulai dari nol; yang naik kelas adalah
 puncaknya.
 
-**15. Gerbang Logika**
+**15. Gerbang Logika** ✅ dibuat 2026-12-31 (`docs/riwayat/game/gerbang-logika.md`), template baru `logic-gate`
 - Slot: satu syarat → DAN ("punya tiket DAN tinggi cukup") → ATAU → BUKAN →
   gabungan dua aturan → aturan salah yang harus diperbaiki → tabel kebenaran →
   dua gerbang bertingkat → misi: mengatur seluruh pintu museum.
@@ -228,7 +230,8 @@ puncaknya.
   syarat dan orang. Jangan digambar sebagai rangkaian kabel.
 - Engine: template baru. Biaya sedang.
 
-**16. Sandi Rahasia**
+**16. Sandi Rahasia** ✅ dibuat 2026-12-31 (`docs/riwayat/game/sandi-rahasia.md`), 9 slot: sandi
+geser dipecah jadi menulis & membaca, ditambah kunci berganti 1-2-3.
 - Slot: lampu biner jadi angka → angka jadi lampu → angka jadi huruf → sandi
   geser dengan roda → mencari besar geserannya → menebak dari huruf yang paling
   sering muncul → misi: pesan berlapis (biner lalu geser).
@@ -238,11 +241,18 @@ puncaknya.
 - Engine: template baru. Biaya sedang.
 
 **Dasar tingkatnya:** logika Boolean & data biner disebut di kurikulum Inggris
-KS3, usia 11–14 (🟡, dari situs non-pemerintah). Pelajaran sandi geser micro:bit
+KS3, usia 11–14 (✅, dokumen gov.uk dibaca 2026-12-31). Pelajaran sandi geser micro:bit
 ditujukan untuk 11–14 tahun ✅, dan kartu biner CS Unplugged malah untuk 8–10
 tahun ✅. Label "SMA" untuk tabel kebenaran & gerbang bertingkat itu penilaian
-sendiri 🟡; CP Informatika SMP/SMA yang terbaca tidak menyebut topiknya satu per
-satu.
+sendiri 🟡. **Koreksi (BSKAP 046/2025 dibaca):** CP Koding & KA dan Informatika
+SMP/SMA tidak menyebutnya; aljabar Boolean, gerbang logika & tabel kebenaran ada di
+CP **SMK** Teknik Elektronika Fase E. California 6-8.AP.12 menyebut AND, OR, NOT ✅.
+
+**Koreksi sesudah dokumen resmi dibaca (2026-12-31):** biner = Inggris Computing KS3 ✅
+dan California 6-8.DA.7 ✅ (setara SMP); sandi sudah ada di California kelas 3–5
+(3-5.NI.6) ✅, ganti huruf di kelas 6–8 (6-8.NI.6) ✅. CP Fase C TIDAK menyebut
+keduanya = pengayaan. "Gerbang logika" & "sistem bilangan" di BSKAP 046/2025 hanya
+ditemukan di CP SMK (Dasar-Dasar Teknik Elektronika). KS3 juga menyebut AND, OR, NOT ✅.
 
 **Kalau dipasarkan**, sebut "tantangan logika tingkat lanjut", bukan "materi
 SMA", sampai CP resminya dicek.
@@ -289,7 +299,7 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 ## 7. Sumber
 
 **Dokumen resmi yang harus dibuka sebelum produksi:**
-- [Silabus Matematika SD Singapura 2021 (MOE)](https://www.moe.gov.sg/-/media/files/primary/2021-primary-mathematics-syllabus-p1-to-p6-updated-dec-2024.pdf)
+- [Silabus Matematika SD Singapura 2021, versi Oktober 2025 (MOE)](https://www.moe.gov.sg/api/media/92bff26d-b2b4-4535-b868-b8415c744b91/2021-Primary-Mathematics-Syllabus-P1-to-P6-Updated-October-2025.pdf) (alamat lama versi Desember 2024 sudah 404)
 - [Cambridge Primary Mathematics 0096](https://cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/mathematics/) · [Cambridge Primary Science 0097](https://cambridgeinternational.org/programmes-and-qualifications/cambridge-primary/curriculum/science/)
 - [Kurikulum Inggris SD (gov.uk)](https://assets.publishing.service.gov.uk/media/5a81a9abe5274a2e8ab55319/PRIMARY_national_curriculum.pdf)
 - [Common Core kelas 5](https://ospi.k12.wa.us/sites/default/files/2022-12/mathstandards_grade5.pdf) · [kelas 6](https://ospi.k12.wa.us/sites/default/files/2022-12/mathstandards_grade6.pdf)
