@@ -371,7 +371,7 @@ export interface TracingData {
   glyph: string;
   /**
    * Berapa kali glyph yang sama ditulis dalam SATU level (bawaan 1). Menulis
-   * ulang itu cara menghafal bentuk huruf; tiga bulatan di atas panggung
+   * ulang itu cara menghafal bentuk huruf; bulatan di atas panggung
    * menunjukkan sudah ulangan ke berapa. Bintang tetap per level, bukan per
    * ulangan — jadi menaikkan angka ini memperpanjang sesi, pertimbangkan
    * `sessionLevels`-nya.

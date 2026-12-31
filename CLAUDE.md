@@ -162,7 +162,7 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
 
 ## Status Pengerjaan
 
-- **Tulis Angka: tiap angka ditulis 2 kali, bukan 3** (2026-12-31, pemilik dari tangkapan layar di HP: *"2x aja jangan 3x kelamaan"*). `repeat: 2` di `tulis-angka.ts`, jadi satu sesi 5 angka × 2 = 10 tulisan (dulu 15). Bintang, id level & narasi tidak berubah. Tulis Huruf masih 3 kali. Teruji headless 360×640. **Belum ter-deploy ke produksi.**
+- **Tulis Angka & Tulis Huruf: tiap angka/huruf ditulis 2 kali, bukan 3** (2026-12-31, pemilik dari tangkapan layar di HP: *"2x aja jangan 3x kelamaan"*). `repeat: 2` di `tulis-angka.ts` & `tulis-huruf.ts` (yang kedua disetujui pemilik di hari yang sama), jadi satu sesi 5 × 2 = 10 tulisan (dulu 15). Bintang, id level & narasi tidak berubah. Teruji headless 360×640, keduanya satu sesi penuh. **Belum ter-deploy ke produksi.**
 
 - **Statistik layar gembok + narasinya** (2026-12-31, permintaan pemilik: *"kerjain statistik gembok sama narasinya"*). **Belum ter-deploy ke produksi.**
   - **`countLock(step, group)` di `src/portal/stats.ts`** mengirim `gembok_lihat_<kelompok>` (layar tampil) → `gembok_ortu_<kelompok>` (gerbang lolos) → `gembok_beli_<kelompok>` ("Beli Sekarang" diketuk) lewat `catatStat`. Per KELOMPOK, bukan per game; sekali per browser per hari per tahap; tanpa id/cookie. Kelompok baru yang dijual wajib ditambah di `ALLOWED_EVENTS` functions.
@@ -532,7 +532,7 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
 - **Tahap 1 referensi "Peta Galaksi" SELESAI: tracing dapat NOMOR GORESAN + ULANGI 3×** (2026-10-04, `docs/rencana-referensi-galaksi.md`). Berlaku untuk Tulis Angka (TK) & Tulis Huruf (demo gratis SD):
   - **Nomor di titik mulai goresan yang belum giliran** (`.trace-num`, SVG di `Tracing.tsx`). Goresan yang sedang ditulis TAK bernomor (pensil yang menandainya), dan nomor yang titik mulainya < 1,2× lebar jalan dari pensil DISEMBUNYIKAN — B/D/P/4 memulai goresan ke-2 di titik yang sama, dan "2" di bawah pensil terbaca "mulai di sini dengan goresan 2". Kalau dua goresan berikutnya bertitik mulai sama ("14"), nomor yang LEBIH KECIL digambar di atas.
   - **`TracingData.repeat`** (bawaan 1): glyph yang sama ditulis N kali dalam satu level, bulatan `.trace-round` "1 2 3" di atas panggung, jeda 1,1 dtk dengan glyph utuh bertinta + `sfx('correct')` + kalimat **"Bagus! Tulis sekali lagi!"** (scope `engine`, `ENGINE_LINES` di `extract-narration.mjs` — WAJIB sama dengan `AGAIN_LINE` di Tracing.tsx). `onCorrect` baru dipanggil di ulangan terakhir; bintang tetap per level. Efek "arm" goresan WAJIB ikut bergantung pada `round`: glyph satu goresan ("1") tetap di index 0 antar ulangan.
-  - Kedua game `repeat: 3`, **`sessionLevels` 7 → 5**. **Tulis Angka jadi `repeat: 2` sejak 2026-12-31**; Tulis Huruf tetap 3. Nol id level berubah.
+  - Kedua game `repeat: 3`, **`sessionLevels` 7 → 5**. **Keduanya jadi `repeat: 2` sejak 2026-12-31.** Nol id level berubah.
   - 1 baris narasi baru (1.191 → 1.192, nol baris lain berubah/pindah scope) → render #24 `only: engine`. Sampai render jalan, kalimat itu jatuh ke suara HP.
   - Teruji headless Chromium (build `VITE_LOCK_MODE=buka`, seret mouse CDP mengikuti `getPointAtLength` jalurnya): sesi penuh sampai "Selamat!" di 320×568 (Tulis Angka) & 360×640 (Tulis Huruf), plus 740×360 & 820×1180 — keluar jalur di ulangan 2 → overlay "coba lagi" dan tetap di ulangan 2, nomor muncul lagi tiap ulangan, nol scroll, nol error console. **BELUM diuji di HP asli.**
 
