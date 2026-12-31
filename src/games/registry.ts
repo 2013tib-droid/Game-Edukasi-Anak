@@ -674,6 +674,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'pottery',
     load: () => import('@/games/sd2/bengkel-gerabah'),
   },
+  // --- SD Kelas 5 & 6 (sd3): belum dijual, semuanya `draft` ---
+  {
+    id: 'racik-rasa',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Racik Rasa',
+    // Ikon seni belum ada (docs/prompt-ikon-game.md).
+    emoji: '🥤',
+    draft: true,
+    template: 'ratio-mix',
+    load: () => import('@/games/sd3/racik-rasa'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

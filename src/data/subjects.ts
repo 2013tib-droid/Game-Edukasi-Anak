@@ -22,7 +22,8 @@ export type SubjectId =
   | 'ipas'
   | 'pancasila'
   | 'seni-rupa'
-  | 'bahasa-inggris';
+  | 'bahasa-inggris'
+  | 'koding-logika';
 
 export interface SubjectStyle {
   title: string;
@@ -94,6 +95,14 @@ export const SUBJECT_STYLE: Record<SubjectId, SubjectStyle> = {
     pic: 'bahasa-inggris',
     look: { cover: '#33598f', ink: '#27467a', pattern: 'bintang', doodles: ['a', 'b', 'c', '?'] },
   },
+  // Khusus `sd3` (keputusan pemilik 2026-12-31): Koding & Kecerdasan Artifisial
+  // mapel pilihan mulai kelas 5. Belum ada seni ikonnya (docs/prompt-ikon-mapel.md).
+  'koding-logika': {
+    title: 'Koding & Logika',
+    tag: 'Susun & pecahkan',
+    deco: '🤖',
+    look: { cover: '#1f8f8a', ink: '#14655f', pattern: 'kotak', doodles: ['{', '→', '}', '?'] },
+  },
 };
 
 export interface GroupSubject {
@@ -118,6 +127,7 @@ export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>
     { id: 'pancasila', description: 'Makna sila, hak & kewajiban, budaya daerah.' },
     { id: 'seni-rupa', description: 'Gambar ruang, motif nusantara, warna & kolase.' },
     { id: 'bahasa-inggris', description: 'Daily activities, time, places, jobs & sentences.' },
+    { id: 'koding-logika', description: 'Urutan, percabangan, perulangan, sandi & teka-teki logika.' },
   ],
 };
 

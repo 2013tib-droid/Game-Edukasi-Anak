@@ -101,6 +101,12 @@ jobs:
       - name: Periksa soal wajah perasaan
         run: node scripts/check-face-levels.mjs
 
+      # Racik Rasa: tiap soal punya tepat satu jawaban menurut hitungan
+      # terpisah, pengecohnya tidak senilai, takaran bulat & muat di layar,
+      # warna racikan senilai persis sama, dan narasi pendek tanpa angka.
+      - name: Periksa soal racik rasa
+        run: node scripts/check-ratio-levels.mjs
+
       # Timbangan Seimbang: tiap varian punya susunan baki yang benar, bilangan
       # & jumlah sisi ≤ 30, "?" terisi tepat satu balok, kartu kalimat
       # matematika tak kembar, dan baki muat sebaris di HP 320 px.

@@ -17,6 +17,7 @@ import type { CompassMapData } from '@/engine/core/compass';
 import type { BubbleBathData } from '@/engine/core/bath';
 import type { CatchFallData } from '@/engine/core/catchFall';
 import type { PotteryData } from '@/engine/core/pottery';
+import type { RatioMixData } from '@/engine/core/ratio';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -52,6 +53,7 @@ export type TemplateId =
   | 'bubble-bath' // mandikan hewan: gosok → siram → handuk → hias, tanpa salah (Mandi Busa)
   | 'catch-fall' // geser keranjang, tangkap buah yang jatuh — tanpa kalah (Tangkap Buah)
   | 'compass-map' // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
+  | 'ratio-mix' // racik minuman: tuang, bandingkan, bagi menurut rasio (Racik Rasa)
   | 'pottery'; // bentuk tanah liat di roda putar dengan jari, warnai, bakar — tanpa salah (Bengkel Gerabah)
 
 /* ---------- Per-template level payloads ---------- */
@@ -1614,6 +1616,8 @@ export interface LevelDataMap {
   'catch-fall': CatchFallData;
   /** Bengkel Gerabah — data & aturannya di `src/engine/core/pottery.ts`. */
   pottery: PotteryData;
+  /** Racik Rasa — data & aturannya di `src/engine/core/ratio.ts`. */
+  'ratio-mix': RatioMixData;
 }
 
 /* ---------- Game config ---------- */

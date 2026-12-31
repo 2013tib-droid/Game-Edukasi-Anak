@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2359,
-  "chars": 99675,
+  "count": 2407,
+  "chars": 102216,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -15202,6 +15202,438 @@
       "voice": "gadis",
       "games": [
         "puzzle-gambar"
+      ]
+    },
+    {
+      "key": "b1e57996355f",
+      "text": "Berapa liter susu semuanya?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "31919c2e9efd",
+      "text": "Delapan belas takar es melon, satu banding lima. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "950510ef735d",
+      "text": "Dua puluh satu takar es jeruk, tiga banding empat. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "1fcfa5baca20",
+      "text": "Dua puluh takar es cocopandan, satu banding empat. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "4b3cab188cfa",
+      "text": "Dua puluh takar es jeruk, dua banding tiga. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "0fd697baa16a",
+      "text": "Empat belas takar es jeruk, dua banding lima. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "0e628680c412",
+      "text": "Enam belas takar es melon, satu banding tiga. Geser batasnya!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "47d26f9b855c",
+      "text": "Hmm, kurang manis.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "2a69035eec29",
+      "text": "Hmm, terlalu manis.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "6ccd0deb2f9d",
+      "text": "Ini kurang manis. Betulkan jadi dua banding lima!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "cc7638054769",
+      "text": "Ini kurang manis. Betulkan jadi satu banding empat!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "dcdbbd744ad5",
+      "text": "Ini kurang manis. Betulkan jadi satu banding tiga!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "76504a01aef6",
+      "text": "Ini terlalu manis. Betulkan jadi dua banding tiga!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "228f53821c0a",
+      "text": "Ini terlalu manis. Betulkan jadi satu banding empat!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "37189436ee78",
+      "text": "Ini terlalu manis. Betulkan jadi satu banding tiga!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "5d4cd9654b9e",
+      "text": "Lihat takarannya. Berapa rasio air terhadap sirup?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "d84080dbabe9",
+      "text": "Lihat takarannya. Berapa rasio sirup terhadap air?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "202ac9a67445",
+      "text": "Racik es cocopandan. Sirup dan airnya dua banding lima.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "e71b53ded922",
+      "text": "Racik es cocopandan. Sirup dan airnya satu banding empat.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "ea4477da499a",
+      "text": "Racik es jeruk. Sirup dan airnya dua banding tiga.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "4a3eae64726a",
+      "text": "Racik es jeruk. Sirup dan airnya satu banding tiga.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "cc7f347930f6",
+      "text": "Racik es melon. Sirup dan airnya tiga banding empat.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "1f00c1480d18",
+      "text": "Racik es melon. Sirup dan airnya tiga banding lima.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "986554fdce17",
+      "text": "Rasanya pas, tapi belum cukup untuk semua gelas.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "cde45088074a",
+      "text": "Rasanya pas, tapi terlalu banyak.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "aecf1fa4795c",
+      "text": "Satu gelas perlu dua sirup, lima air. Buat dua gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "f9b688714d1c",
+      "text": "Satu gelas perlu dua sirup, satu susu, empat air. Buat dua gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "8d7457004cff",
+      "text": "Satu gelas perlu dua sirup, tiga air. Buat tiga gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "db488dc18465",
+      "text": "Satu gelas perlu dua sirup, tiga susu, empat air. Buat dua gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "653d66f7c1b4",
+      "text": "Satu gelas perlu satu sirup, dua susu, dua air. Buat tiga gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "59c2ff84c2d8",
+      "text": "Satu gelas perlu satu sirup, dua susu, tiga air. Buat dua gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "5a87146b12cb",
+      "text": "Satu gelas perlu satu sirup, empat air. Buat tiga gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "36c7958f54f3",
+      "text": "Satu gelas perlu satu sirup, lima air. Buat tiga gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "3da8e523887e",
+      "text": "Satu gelas perlu satu sirup, satu susu, dua air. Buat empat gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "2d39be744f92",
+      "text": "Satu gelas perlu satu sirup, satu susu, tiga air. Buat tiga gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "5d71d1679f08",
+      "text": "Satu gelas perlu satu sirup, tiga air. Buat empat gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "86931bd61ae7",
+      "text": "Satu gelas perlu tiga sirup, empat air. Buat dua gelas!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "f9740966261f",
+      "text": "Satu takar sirup dicampur berapa takar air?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "5c297aea3091",
+      "text": "Satu teko perlu dua per lima liter susu. Tuang untuk dua teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "a74c60f9a59c",
+      "text": "Satu teko perlu seperempat liter susu. Tuang untuk tiga teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "78f8d72bd8ee",
+      "text": "Satu teko perlu seperenam liter susu. Tuang untuk lima teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "34e6edba4e53",
+      "text": "Satu teko perlu seperlima liter susu. Tuang untuk empat teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "9e9c38ea426a",
+      "text": "Satu teko perlu sepertiga liter susu. Tuang untuk dua teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "a4804b54199f",
+      "text": "Satu teko perlu tiga per sepuluh liter susu. Tuang untuk tiga teko!",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "d42ff3640b1f",
+      "text": "Sekarang bandingkan. Teko mana yang lebih manis?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "bc80cc101092",
+      "text": "Sekarang bandingkan. Teko mana yang lebih tawar?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "f9cc6845b1a4",
+      "text": "Takarannya belum sesuai resep.",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
+      ]
+    },
+    {
+      "key": "1b7cca2e7d81",
+      "text": "Teko mana yang rasanya sama dengan contoh?",
+      "scope": "racik-rasa",
+      "voice": "gadis",
+      "games": [
+        "racik-rasa"
       ]
     },
     {

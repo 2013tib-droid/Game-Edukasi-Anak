@@ -1,0 +1,848 @@
+/*
+ * Template `ratio-mix` (Racik Rasa). Hanya diunduh bersama chunk template-nya.
+ *
+ * Kelompok SD 5–6: tampilannya sengaja lebih tenang & "bengkel" (kertas nota,
+ * hijau laut) daripada dunia TK/SD awal, tanpa hewan. TANPA UNGU.
+ *
+ * Tinggi: panggung (`.rr-stage`) mengambil SISA layar lewat flex, tekonya
+ * mengikuti tinggi panggung — jadi tidak ada angka `vh` yang perlu ditebak.
+ */
+
+.rr-wrap {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  color: #24393f;
+}
+
+.rr-prompt {
+  font-size: 19px;
+  line-height: 1.28;
+  margin: 2px 0 6px;
+}
+
+.rr-area {
+  min-height: 0;
+  gap: 10px;
+  justify-content: center;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+
+/* ---------- panggung ---------- */
+
+.rr-stage {
+  --jug: min(43vw, clamp(104px, calc(100dvh - 420px), 250px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(8px, 3vw, 24px);
+  padding: 10px;
+  border-radius: 20px;
+  background: linear-gradient(#e4f1f0 0 78%, #c79a63 78% 82%, #e0b983 82%);
+}
+
+.rr-side {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rr-jugbox {
+  flex: 0 0 auto;
+}
+
+.rr-jug {
+  display: block;
+  flex: 0 0 auto;
+  height: var(--jug);
+  width: calc(var(--jug) * 108 / 122);
+}
+
+.rr-liquid {
+  transition:
+    transform 0.32s ease-out,
+    fill 0.32s linear;
+}
+
+.rr-stream {
+  opacity: 0;
+  animation: rr-stream 0.36s ease-out;
+}
+
+@keyframes rr-stream {
+  0%,
+  70% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+  }
+}
+
+/* ---------- nota pesanan ---------- */
+
+.rr-nota {
+  position: relative;
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 260px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  padding: 12px 8px 10px;
+  background: #fffdf6;
+  box-shadow: 0 3px 0 rgba(36, 57, 63, 0.16);
+  border-top: 6px solid #2a8c94;
+  border-radius: 4px 4px 10px 10px;
+}
+
+.rr-nota__name {
+  font-size: 17px;
+  font-weight: 800;
+  text-align: center;
+  line-height: 1.15;
+}
+
+.rr-nota__name::first-letter {
+  text-transform: uppercase;
+}
+
+.rr-nota__ratio {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.rr-nota__part {
+  display: flex;
+  align-items: flex-start;
+}
+
+.rr-nota__cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 38px;
+}
+
+.rr-nota__cell b {
+  font-size: 30px;
+  line-height: 1;
+}
+
+.rr-nota__cell small,
+.rr-bottle__txt small {
+  font-size: 15px;
+  font-weight: 700;
+}
+
+.rr-nota .rr-colon {
+  font-size: 26px;
+  line-height: 1.05;
+}
+
+.rr-colon {
+  font-weight: 800;
+  font-size: 26px;
+  color: #5b757c;
+}
+
+.rr-nota__total {
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.rr-nota__total b {
+  font-size: 22px;
+}
+
+.rr-glasses {
+  display: flex;
+  gap: 5px;
+}
+
+.rr-glass {
+  width: 24px;
+  height: 31px;
+  overflow: visible;
+}
+
+.rr-tip {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 9px;
+  background: #ffe9a8;
+  font-size: 16px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+  animation: rr-pop 0.3s ease-out;
+}
+
+.rr-tip__line {
+  display: block;
+  white-space: nowrap;
+}
+
+.rr-tip--frac {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 18px;
+}
+
+@keyframes rr-pop {
+  from {
+    scale: 0.6;
+    opacity: 0;
+  }
+}
+
+.rr-pips {
+  position: absolute;
+  top: -12px;
+  left: 50%;
+  translate: -50% 0;
+  display: flex;
+  gap: 5px;
+  padding: 3px 6px;
+  border-radius: 9px;
+  background: #2a8c94;
+}
+
+.rr-pip {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+}
+
+.rr-pip--now {
+  background: #fff;
+}
+
+.rr-pip--done {
+  background: #ffd257;
+}
+
+/* ---------- baris rasa ---------- */
+
+.rr-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 28px;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.2;
+  text-align: center;
+  color: #9a4b00;
+}
+
+.rr-line--ok {
+  color: #1b7a3a;
+}
+
+/* ---------- tombol tuang ---------- */
+
+.rr-bottles {
+  display: flex;
+  gap: 4px;
+}
+
+.rr-bottles__cell {
+  flex: 1 1 0;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.rr-bottle {
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 84px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 6px;
+  border: 3px solid #b9d3d6;
+  border-radius: 18px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.rr-bottle:active {
+  background: #eef8f8;
+}
+
+.rr-bottle__svg {
+  flex: 0 0 auto;
+  width: 46px;
+  height: 58px;
+}
+
+.rr-bottle__txt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 40px;
+}
+
+.rr-bottle__txt b {
+  font-size: 30px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tiga bahan: botol di atas angkanya supaya muat di HP 320 px. */
+.rr-bottles:has(> :nth-child(3)) .rr-bottle {
+  flex-direction: column;
+  gap: 2px;
+}
+
+.rr-bottles:has(> :nth-child(3)) .rr-bottle__svg {
+  width: 32px;
+  height: 40px;
+}
+
+.rr-bottles:has(> :nth-child(3)) .rr-bottle__txt {
+  flex-direction: row;
+  align-items: baseline;
+  gap: 4px;
+}
+
+.rr-bottles:has(> :nth-child(3)) .rr-bottle__txt b {
+  font-size: 24px;
+}
+
+.rr-bottle--milk {
+  align-self: center;
+  flex: none;
+  padding: 8px 22px;
+}
+
+.rr-bottle__txt--row {
+  flex-direction: row;
+  gap: 8px;
+  font-size: 22px;
+  font-weight: 800;
+}
+
+.rr-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.rr-btn {
+  min-height: 64px;
+  border: none;
+  border-radius: 18px;
+  font: inherit;
+  font-size: 22px;
+  font-weight: 800;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.rr-btn--undo {
+  flex: 0 0 72px;
+  background: #dbe9ea;
+  color: #24393f;
+  font-size: 28px;
+}
+
+.rr-btn--go {
+  flex: 1;
+  background: #1f7f87;
+  color: #fff;
+  box-shadow: 0 4px 0 #145b61;
+  touch-action: manipulation;
+}
+
+.rr-btn:disabled {
+  opacity: 0.45;
+}
+
+/* ---------- kartu jawaban ---------- */
+
+.rr-cards {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.rr-card {
+  min-width: 0;
+  min-height: 84px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 8px 4px;
+  border: 3px solid #b9d3d6;
+  border-radius: 18px;
+  background: #fff;
+  color: inherit;
+  font: inherit;
+  touch-action: manipulation;
+}
+
+.rr-card__ratio {
+  font-size: 28px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.rr-card__frac {
+  font-size: 28px;
+}
+
+.rr-card--right {
+  border-color: #2f9e44;
+  background: #e8f7ea;
+}
+
+.rr-card--same {
+  min-height: 64px;
+  font-size: 21px;
+  font-weight: 800;
+}
+
+.rr-card--big {
+  flex: 1 1 0;
+  max-width: 230px;
+}
+
+.rr-jug--side {
+  --jug: min(36vw, clamp(96px, calc(100dvh - 430px), 230px));
+}
+
+.rr-jug--card {
+  --jug: clamp(72px, calc((100dvh - 430px) * 0.6), 150px);
+}
+
+/* Tiga teko sebaris: ikut lebar kartunya, bukan cuma tinggi layar. */
+.rr-cards--jugs .rr-jug--card {
+  --jug: min(23vw, clamp(72px, calc((100dvh - 430px) * 0.6), 150px));
+}
+
+.rr-out {
+  opacity: 0.3;
+}
+
+.rr-amounts {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 16px;
+  font-weight: 700;
+}
+
+.rr-amounts__row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  white-space: nowrap;
+}
+
+.rr-amounts__row b {
+  min-width: 1.15em;
+  font-size: 21px;
+  line-height: 1.1;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.rr-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1.5px solid #2f4a52;
+}
+
+.rr-sample {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.rr-sample__tag {
+  padding: 1px 10px;
+  border-radius: 8px;
+  background: #1f7f87;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.rr-sample__info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 12px;
+  border-radius: 14px;
+  background: #fffdf6;
+}
+
+.rr-unit {
+  font-size: 24px;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/* ---------- takar di soal baca ---------- */
+
+.rr-takars {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 10px;
+  border-radius: 14px;
+  background: #fffdf6;
+}
+
+.rr-takars__name {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.rr-takars__cups {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  justify-content: start;
+  gap: 3px;
+}
+
+.rr-takar {
+  width: clamp(21px, 6.6vw, 34px);
+  height: clamp(21px, 6.6vw, 34px);
+}
+
+/* ---------- teko susu ---------- */
+
+.rr-tekos {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.rr-tekos__row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+  max-width: 156px;
+}
+
+.rr-teko {
+  width: 46px;
+  height: 54px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2.5px solid #7fa3ab;
+  border-radius: 8px 8px 14px 14px;
+  background: #fff;
+  font-size: 17px;
+  opacity: 0.55;
+}
+
+.rr-teko--on {
+  opacity: 1;
+  background: #fff3d6;
+  border-color: #2a8c94;
+}
+
+/* ---------- geser batas ---------- */
+
+.rr-split {
+  padding: 0 14px;
+}
+
+.rr-split__nums {
+  display: flex;
+  justify-content: space-between;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.rr-split__nums b {
+  font-size: 26px;
+  font-variant-numeric: tabular-nums;
+}
+
+.rr-bar {
+  position: relative;
+  display: flex;
+  height: 64px;
+  padding: 10px 0;
+  touch-action: none;
+  cursor: ew-resize;
+}
+
+.rr-bar__cell {
+  flex: 1 1 0;
+  border: 1px solid rgba(255, 255, 255, 0.85);
+}
+
+.rr-bar__cell--group {
+  border-left: 3px solid #24393f;
+}
+
+.rr-bar__grip {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 26px;
+  margin-left: -13px;
+  border-radius: 13px;
+  background: #fff;
+  border: 4px solid #24393f;
+}
+
+.rr-bar__ghost {
+  position: absolute;
+  top: 2px;
+  bottom: 2px;
+  width: 0;
+  margin-left: -2px;
+  border-left: 5px dashed #ffb703;
+  z-index: 1;
+}
+
+/* ---------- petunjuk & goyang ---------- */
+
+.rr-glow {
+  border-color: #ffb703;
+  animation: rr-glow 1s ease-in-out infinite;
+}
+
+@keyframes rr-glow {
+  50% {
+    box-shadow: 0 0 0 7px rgba(255, 183, 3, 0.45);
+  }
+}
+
+.rr-shake {
+  animation: rr-shake 0.4s;
+}
+
+@keyframes rr-shake {
+  25% {
+    translate: -5px 0;
+  }
+  75% {
+    translate: 5px 0;
+  }
+}
+
+/* ---------- HP terkecil (320×568) ---------- */
+
+@media (max-width: 340px) {
+  .rr-cards--jugs {
+    gap: 6px;
+  }
+
+  .rr-cards--jugs .rr-amounts__row {
+    gap: 3px;
+    font-size: 15px;
+  }
+}
+
+@media (max-height: 600px) and (max-aspect-ratio: 1/1) {
+  .rr-prompt {
+    font-size: 18px;
+    line-height: 1.22;
+    margin-bottom: 4px;
+  }
+
+  .rr-area,
+  .rr-side {
+    gap: 6px;
+  }
+
+  .rr-stage {
+    padding: 7px;
+  }
+
+  .rr-nota {
+    gap: 3px;
+    padding: 9px 6px 7px;
+  }
+
+  .rr-line {
+    min-height: 22px;
+  }
+
+  .rr-split__nums b {
+    font-size: 22px;
+    line-height: 1;
+  }
+
+  .rr-bar {
+    height: 54px;
+    padding: 7px 0;
+  }
+}
+
+/* ---------- HP miring: panggung kiri, tombol kanan ---------- */
+
+@media (min-aspect-ratio: 4/3) and (max-height: 520px) {
+  .rr-prompt {
+    font-size: 18px;
+    margin: 0 0 4px;
+  }
+
+  .rr-area {
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .rr-stage,
+  .rr-side {
+    flex: 1 1 0;
+    min-width: 0;
+  }
+
+  .rr-stage {
+    --jug: clamp(96px, calc(100dvh - 210px), 220px);
+  }
+
+  .rr-jug--side {
+    --jug: clamp(90px, calc(100dvh - 240px), 180px);
+  }
+
+  .rr-jug--card,
+  .rr-cards--jugs .rr-jug--card {
+    --jug: clamp(64px, calc(100dvh - 280px), 110px);
+  }
+}
+
+@media (min-width: 700px) and (min-height: 700px) {
+  .rr-prompt {
+    font-size: 24px;
+  }
+
+  .rr-area,
+  .rr-side {
+    gap: 20px;
+  }
+
+  .rr-stage {
+    --jug: 330px;
+    padding: 22px;
+  }
+
+  .rr-jug--side {
+    --jug: 280px;
+  }
+
+  .rr-jug--card,
+  .rr-cards--jugs .rr-jug--card {
+    --jug: 190px;
+  }
+
+  .rr-nota {
+    max-width: 320px;
+    gap: 10px;
+    padding: 24px 14px 20px;
+  }
+
+  .rr-nota__name,
+  .rr-line,
+  .rr-tip,
+  .rr-nota__total,
+  .rr-split__nums,
+  .rr-takars__name,
+  .rr-amounts {
+    font-size: 22px;
+  }
+
+  .rr-nota__cell {
+    min-width: 58px;
+  }
+
+  .rr-nota__cell b,
+  .rr-bottle__txt b,
+  .rr-card__ratio,
+  .rr-card__frac,
+  .rr-split__nums b,
+  .rr-bottles:has(> :nth-child(3)) .rr-bottle__txt b {
+    font-size: 40px;
+  }
+
+  .rr-nota__cell small,
+  .rr-bottle__txt small {
+    font-size: 19px;
+  }
+
+  .rr-glass {
+    width: 36px;
+    height: 46px;
+  }
+
+  .rr-amounts__row b {
+    font-size: 29px;
+  }
+
+  .rr-takar {
+    width: 44px;
+    height: 44px;
+  }
+
+  .rr-card,
+  .rr-bottle {
+    min-height: 120px;
+  }
+
+  .rr-btn,
+  .rr-card--same {
+    min-height: 80px;
+    font-size: 27px;
+  }
+
+  .rr-bar {
+    height: 84px;
+  }
+
+  .rr-tekos__row {
+    max-width: 230px;
+  }
+
+  .rr-teko {
+    width: 66px;
+    height: 78px;
+    font-size: 23px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rr-liquid {
+    transition: none;
+  }
+
+  .rr-stream,
+  .rr-tip,
+  .rr-glow,
+  .rr-shake {
+    animation: none;
+  }
+
+  .rr-glow {
+    box-shadow: 0 0 0 5px rgba(255, 183, 3, 0.55);
+  }
+}

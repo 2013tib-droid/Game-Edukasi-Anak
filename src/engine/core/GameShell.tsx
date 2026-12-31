@@ -88,6 +88,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'balance-scale': lazy(() => import('@/engine/templates/BalanceScale')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
   pottery: lazy(() => import('@/engine/templates/Pottery')),
+  'ratio-mix': lazy(() => import('@/engine/templates/RatioMix')),
   'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),
   'catch-fall': lazy(() => import('@/engine/templates/CatchFall')),
 };

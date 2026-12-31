@@ -72,7 +72,7 @@ const ENGINE_LINES = [
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 const gameFiles = [];
-for (const group of ['tk', 'sd1', 'sd2']) {
+for (const group of ['tk', 'sd1', 'sd2', 'sd3']) {
   for (const file of readdirSync(`src/games/${group}`)) {
     // letters.ts is a shared helper module, not a game config.
     if (file.endsWith('.ts') && file !== 'letters.ts') gameFiles.push(`src/games/${group}/${file}`);
@@ -113,6 +113,7 @@ const mod = await load(
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
+    `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
@@ -301,6 +302,19 @@ for (const config of mod.configs) {
       continue;
     }
 
+    // ratio-mix (Racik Rasa): serving a drink that isn't right yet says how it
+    // tastes (RATIO_LINES — the SAME object the template uses). Later steps'
+    // lines and the follow-up question come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'ratio-mix') {
+      const L = mod.RATIO_LINES;
+      for (const st of level.data.steps) {
+        const t = st.task;
+        if (t.kind === 'split' || (t.kind === 'pour' && t.recipe.susu === undefined)) for (const l of [L.sweet, L.weak]) add(l, config.id, voice);
+        if (t.kind === 'pour' && t.recipe.susu !== undefined) add(L.off, config.id, voice);
+        if (t.kind === 'pour' && t.goal === 'gelas') for (const l of [L.few, L.many]) add(l, config.id, voice);
+      }
+      continue;
+    }
     // bubble-bath (Mandi Busa): every later stage, and the second friend, is
     // announced by the template (bathLines — the SAME sentences it speaks).
     if ((level.template ?? config.template) === 'bubble-bath') {
