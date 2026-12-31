@@ -749,6 +749,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'sea-chart',
     load: () => import('@/games/sd3/kapal-penjelajah'),
   },
+  {
+    // Bilangan biner, sandi geser & memecahkan sandi (template `cipher-desk`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'sandi-rahasia',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Sandi Rahasia',
+    emoji: '🔐',
+    draft: true,
+    template: 'cipher-desk',
+    load: () => import('@/games/sd3/sandi-rahasia'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

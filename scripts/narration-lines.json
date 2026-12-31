@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2635,
-  "chars": 113252,
+  "count": 2693,
+  "chars": 115621,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -17992,6 +17992,528 @@
       "voice": "gadis",
       "games": [
         "sahabat-bumi"
+      ]
+    },
+    {
+      "key": "a5fd92aa10ca",
+      "text": "Arti kata ini sudah ketahuan. Cari kuncinya di roda.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e8f13aa17e92",
+      "text": "Baca sandi ini. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "08ef149a33c7",
+      "text": "Baca sandi ini. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "ac82d073a7d0",
+      "text": "Baca sandi ini. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "60025f524b2a",
+      "text": "Baca sandi ini. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "75e0fb370199",
+      "text": "Belum cocok. Hitung lagi nilai lampunya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "120e2b72bff4",
+      "text": "Belum cocok. Jumlahkan nilai lampu yang menyala.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "023387e8d069",
+      "text": "Belum pas. Pasangan hurufnya belum bertemu di roda.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "c15f8b1adb32",
+      "text": "Belum terbaca. Pertemukan A dengan huruf tersering.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b7c994003b83",
+      "text": "Buka brankasnya! Nyalakan lampu sesuai isi pesan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "549e2de75587",
+      "text": "Deretan lampu ini berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7d5dbd1d0331",
+      "text": "Hampir! Hitung lagi lampu paling kanan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1021360ea060",
+      "text": "Hampir! Huruf awalnya jangan ikut dihitung.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "d9a4af691424",
+      "text": "Huruf A paling sering muncul dalam bahasa kita. Cari kuncinya!",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "fa122e15841b",
+      "text": "Huruf yang goyang belum cocok.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "a9061ec01f23",
+      "text": "Itu banyaknya lampu. Jumlahkan nilainya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "78786ccae1b9",
+      "text": "Itu deretan lampunya. Jumlahkan nilai yang menyala.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "96916097c17c",
+      "text": "Itu huruf pertama. Cari yang paling sering muncul.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "da81519167eb",
+      "text": "Jumlahkan nilai lampu yang menyala. Berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "c9a9a14020b6",
+      "text": "Kuncinya berganti di tiap huruf. Tulis sandinya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b89e6a1a7de9",
+      "text": "Kuncinya berganti. Putar lagi roda di tiap huruf.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "40e02c52fc32",
+      "text": "Kuncinya ketemu! Sekarang baca kata ini.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "cdc820fc907b",
+      "text": "Lampu ini mengirim huruf. Baca satu per satu!",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "820b76c2650a",
+      "text": "Lampu ini menyimpan kunci sandinya. Berapa?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "6bc749a67ad6",
+      "text": "Lampunya kelebihan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1516d81b816b",
+      "text": "Lampunya masih kurang.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3519a26d0bb9",
+      "text": "Nyalakan lampu sampai jumlahnya delapan belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3d48c33410ab",
+      "text": "Nyalakan lampu sampai jumlahnya dua belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "624af414700a",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "a520d42b16b5",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "8a30f47845d6",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "9ea036977ffc",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "4e4d9aab75b1",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh satu.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e4983f3a1264",
+      "text": "Nyalakan lampu sampai jumlahnya dua puluh.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "e4e89188ac48",
+      "text": "Nyalakan lampu sampai jumlahnya sebelas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "8f1c68d4eef2",
+      "text": "Nyalakan lampu sampai jumlahnya sembilan belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "f0204650d343",
+      "text": "Nyalakan lampu sampai jumlahnya sembilan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b2c594ab37e5",
+      "text": "Nyalakan lampu sampai jumlahnya tiga belas.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "05fea707b3b5",
+      "text": "Pakai kunci itu untuk membaca pesannya.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "4439aa40ba3e",
+      "text": "Pesan baru, kunci baru. Huruf apa yang tersering?",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7cb2523df8ae",
+      "text": "Satu kata lagi. Kuncinya dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "fe978ed6acce",
+      "text": "Satu kata lagi. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "1b0568da579a",
+      "text": "Satu kata lagi. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "2e3eeb15f575",
+      "text": "Satu kata lagi. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "b2019f73a9ce",
+      "text": "Satu sandi lagi. Kuncinya delapan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "6b8736c4026e",
+      "text": "Satu sandi lagi. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "013249bc53e5",
+      "text": "Satu sandi lagi. Kuncinya sembilan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3360dde7274a",
+      "text": "Satu sandi lagi. Kuncinya tujuh.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "f13d0d9e4bb3",
+      "text": "Sekarang baca sandi yang kuncinya berganti.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "956ecc19088b",
+      "text": "Terbalik. Dari lingkaran dalam ke lingkaran luar.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "7c0ed06aae8b",
+      "text": "Terbalik. Dari lingkaran luar ke lingkaran dalam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "178ccb0c2765",
+      "text": "Terbalik. Huruf asli ada di lingkaran luar.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "366dbb5237a1",
+      "text": "Terbalik. Lampu bernilai satu ada di kanan.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "22621d024714",
+      "text": "Tulis kata ini jadi sandi. Kuncinya dua.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "dd1d62fdf6bc",
+      "text": "Tulis kata ini jadi sandi. Kuncinya empat.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "47b9c745b376",
+      "text": "Tulis kata ini jadi sandi. Kuncinya enam.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "30922521e78a",
+      "text": "Tulis kata ini jadi sandi. Kuncinya lima.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
+      ]
+    },
+    {
+      "key": "3f1fd8079f1c",
+      "text": "Tulis kata ini jadi sandi. Kuncinya tiga.",
+      "scope": "sandi-rahasia",
+      "voice": "gadis",
+      "games": [
+        "sandi-rahasia"
       ]
     },
     {

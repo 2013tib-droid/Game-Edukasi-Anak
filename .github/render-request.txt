@@ -1,8 +1,12 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #81 — game baru Sandi Rahasia, SD Kelas 5 & 6 (58 baris baru, semuanya
+scope sandi-rahasia; nol baris lama berubah atau pindah scope).
+only: sandi-rahasia
+
 render #80 — game baru Kapal Penjelajah, SD Kelas 5 & 6 (72 baris baru, semuanya
 scope kapal-penjelajah; nol baris lama berubah atau pindah scope).
-only: kapal-penjelajah
+(perintah only milik #80 dihapus)
 
 render #79 — game baru Meja Redaksi, SD Kelas 5 & 6 (35 baris baru, semuanya
 scope meja-redaksi; nol baris lama berubah atau pindah scope).

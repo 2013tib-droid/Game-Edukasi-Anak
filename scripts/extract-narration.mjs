@@ -117,6 +117,7 @@ const mod = await load(
     `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
+    `\nexport { cipherLines } from ${JSON.stringify(path.resolve('src/engine/core/cipher.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -340,6 +341,11 @@ for (const config of mod.configs) {
         if (t.kind === 'pour' && t.recipe.susu !== undefined) add(L.off, config.id, voice);
         if (t.kind === 'pour' && t.goal === 'gelas') for (const l of [L.few, L.many]) add(l, config.id, voice);
       }
+      continue;
+    }
+    // cipher-desk (Sandi Rahasia): same idea as sea-chart below, cipherLines.
+    if ((level.template ?? config.template) === 'cipher-desk') {
+      for (const st of level.data.steps) for (const line of mod.cipherLines(st.task)) add(line, config.id, voice);
       continue;
     }
     // sea-chart (Kapal Penjelajah): each typical mistake has its own sentence
