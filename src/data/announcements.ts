@@ -66,6 +66,22 @@ export function announcementsFor(owned: readonly string[]): Announcement[] {
  * only for entries that would frustrate someone who has not bought it.
  */
 export const announcements: Announcement[] = [
+  // Mandi Busa (TK), Tangkap Buah (SD 1-2), Bengkel Gerabah (SD 3-4).
+  {
+    id: 'a-2026-12-31-tiga-game-santai',
+    date: '2026-12-31',
+    tag: 'baru',
+    title: '3 game santai baru untuk semua jenjang!',
+    body:
+      'Untuk istirahat di sela belajar: tanpa soal, tanpa batas waktu, dan ' +
+      'tidak bisa kalah.\n\n' +
+      'Playgroup dan TK — Mandi Busa: gosok hewan yang belepotan lumpur ' +
+      'sampai penuh busa, siram, keringkan, lalu dandani.\n\n' +
+      'SD Kelas 1 & 2 — Tangkap Buah: geser keranjang untuk menangkap buah ' +
+      'yang jatuh, lalu sambut hujan buahnya!\n\n' +
+      'SD Kelas 3 & 4 — Bengkel Gerabah: bentuk tanah liat jadi pot, beri ' +
+      'warna dan motif, lalu bakar di tungku.',
+  },
   // Taman Labirin (TK) + Labirin Hujan (SD 1-2), live since the 2026-11-21 deploy.
   {
     id: 'a-2026-11-21-labirin',
