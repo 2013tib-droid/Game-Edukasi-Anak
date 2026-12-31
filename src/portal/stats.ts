@@ -9,13 +9,16 @@
  * ATURAN YANG MENGIKAT:
  *
  * 1. **`countVisit` JANGAN PERNAH dipanggil dari area anak** (`/portal`,
- *    `/kelompok/*`, `/game/*`); pemakainya cuma `LandingPage`. SATU-SATUNYA
- *    pengecualian adalah `countFreePlay` di bawah (keputusan pemilik
- *    2026-11-04: ingin tahu berapa yang berminat pada game gratis): hanya
- *    untuk game di `FREE_GAME_IDS`, hanya dua angka (dibuka / ditamatkan),
- *    sekali per browser per hari per game, dan Kebijakan Privasi
- *    menyebutnya. Jangan tambah penghitung lain di area anak tanpa
- *    keputusan pemilik + ubah halaman privasi di commit yang sama.
+ *    `/kelompok/*`, `/game/*`); pemakainya cuma `LandingPage`. Pengecualian
+ *    cuma DUA, dan keduanya disebut di Kebijakan Privasi:
+ *    - `countFreePlay` (keputusan pemilik 2026-11-04): hanya game di
+ *      `FREE_GAME_IDS`, dua angka (dibuka / ditamatkan).
+ *    - `countLock` (keputusan pemilik 2026-12-31): layar gembok, tiga angka
+ *      per KELOMPOK (terlihat / gerbang orang tua dilewati / "Beli" diketuk),
+ *      tanpa menyebut game mana.
+ *    Keduanya sekali per browser per hari. Jangan tambah penghitung lain di
+ *    area anak tanpa keputusan pemilik + ubah halaman privasi di commit yang
+ *    sama.
  * 2. **Nol cookie, nol pengenal pengunjung.** Tidak ada id yang dibuat, dan
  *    tidak ada apa pun tentang perangkat yang dikirim.
  * 3. **Tidak boleh pernah terasa.** `sendBeacon` menyerahkan pengiriman ke
@@ -31,7 +34,8 @@
  * (justru kasus `landing_main_click`). `fetch` biasa akan dibatalkan di situ.
  */
 import { FUNCTIONS_REGION } from '@/auth/firebase';
-import { FREE_GAME_IDS } from '@/data/access';
+import { FREE_GAME_IDS, TEST_TOGGLE_ALLOWED } from '@/data/access';
+import type { SaleGroup } from '@/data/purchase';
 
 const projectId = import.meta.env.VITE_FIREBASE_PROJECT_ID as string | undefined;
 
@@ -45,7 +49,12 @@ export type StatEvent =
   | 'landing_buy_sd2'
   /** Game gratis dibuka / ditamatkan — hanya lewat `countFreePlay`. */
   | `main_${string}`
-  | `tamat_${string}`;
+  | `tamat_${string}`
+  /** Corong layar gembok — hanya lewat `countLock`. */
+  | `gembok_${LockStep}_${SaleGroup}`;
+
+/** Tahap layar gembok: terlihat → gerbang orang tua lolos → "Beli" diketuk. */
+export type LockStep = 'lihat' | 'ortu' | 'beli';
 
 /**
  * Satu kali per browser per hari, per peristiwa.
@@ -99,4 +108,23 @@ export function countVisit(event: StatEvent): void {
 export function countFreePlay(gameId: string, what: 'main' | 'tamat'): void {
   if (!FREE_GAME_IDS.includes(gameId)) return;
   countVisit(`${what}_${gameId}`);
+}
+
+/**
+ * Corong layar gembok: `gembok_lihat_<kelompok>` → `gembok_ortu_<kelompok>` →
+ * `gembok_beli_<kelompok>`. Gunanya menjawab "calon pembeli berhenti di
+ * mana". Sekali per browser per hari per tahap, tanpa pengenal apa pun.
+ *
+ * Yang perlu diingat saat membaca angkanya: pembeli lama yang sedang tidak
+ * masuk akun juga melihat layar gembok, jadi `lihat` bukan murni calon
+ * pembeli.
+ *
+ * Build penguji TIDAK dihitung: ia memakai project Firebase produksi, dan
+ * pemilik yang mencoba layar ini akan mengotori angka yang masih kecil.
+ *
+ * Namanya juga harus ada di `ALLOWED_EVENTS` functions.
+ */
+export function countLock(step: LockStep, group: SaleGroup): void {
+  if (TEST_TOGGLE_ALLOWED) return;
+  countVisit(`gembok_${step}_${group}`);
 }

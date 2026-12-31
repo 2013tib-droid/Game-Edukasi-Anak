@@ -19,6 +19,7 @@ import LegalPage from '@/portal/LegalPage';
  *   - hitungan percobaan gagal ... functions/src/index.ts (redeem_attempts)
  *   - penghitung kunjungan ....... functions/src/index.ts (catatStat)
  *   - hitungan game gratis ....... src/portal/stats.ts (countFreePlay) → catatStat
+ *   - hitungan layar gembok ..... src/portal/stats.ts (countLock) → catatStat
  *   - statistik gabungan bintang . functions/scripts/statistik-game.mjs (dibaca pemilik, angka saja)
  *   - pesanan dari Mayar ......... functions/src/index.ts (mayarWebhook, koleksi orders)
  *   - pesanan dicocokkan ke akun .. functions/src/index.ts (myPaidOrders, claimPaidOrder)
@@ -27,7 +28,7 @@ import LegalPage from '@/portal/LegalPage';
  */
 export default function PrivacyPage() {
   return (
-    <LegalPage title="Kebijakan Privasi" updated="4 November 2026">
+    <LegalPage title="Kebijakan Privasi" updated="31 Desember 2026">
       <div className="legal-summary">
         <h2>Ringkasnya</h2>
         <ul>
@@ -154,9 +155,12 @@ export default function PrivacyPage() {
           siapa pun. Supaya satu orang tidak terhitung berulang kali, browser Anda menyimpan{' '}
           <strong>tanggal hari ini</strong> saja sebagai penanda — sebuah tanggal, bukan nomor
           pengenal, dan penanda itu tidak pernah dikirim ke mana pun.{' '}
-          Di area anak, satu-satunya penghitung adalah <strong>dua angka untuk game
-          gratis</strong>: berapa kali game gratis dibuka dan berapa kali ditamatkan hari ini —
-          dengan aturan yang sama (tanpa id, tanpa cookie, sekali per browser per hari). Game
+          Di area anak hanya ada dua penghitung, dengan aturan yang sama (tanpa id, tanpa
+          cookie, sekali per browser per hari). Pertama, <strong>game gratis</strong>: berapa
+          kali dibuka dan berapa kali ditamatkan. Kedua, <strong>layar terkunci</strong> pada
+          game yang belum dibeli: berapa kali layar itu tampil, berapa kali orang tua melewati
+          soal penjaganya, dan berapa kali tombol “Beli” diketuk. Yang dicatat hanya paketnya
+          (misalnya “SD Kelas 1 &amp; 2”), bukan game yang diketuk anak. Permainan di dalam game
           berbayar tidak dihitung dengan cara ini.
         </li>
       </ul>
@@ -178,7 +182,7 @@ export default function PrivacyPage() {
         <li>
           <strong>Kepentingan yang sah, terbatas:</strong> hitungan percobaan kode gagal (menahan
           penyalahgunaan) dan penghitung kunjungan berupa angka jumlah (mengetahui apakah
-          halaman jualannya dan game gratisnya berguna).
+          halaman jualan, game gratis, dan layar terkuncinya berguna).
         </li>
         <li>
           <strong>Kenyamanan Anda:</strong> bintang hasil bermain dicadangkan supaya kemajuan
@@ -281,8 +285,8 @@ export default function PrivacyPage() {
         tua/wali</strong> dan hanya orang dewasa yang boleh mendaftar. Kami tidak meminta anak
         memasukkan data apa pun — anak hanya mengetuk gambar dan mendengar suara. Area anak
         sengaja tidak punya link keluar, tidak punya pembelian di dalamnya, dan tidak punya
-        penghitung apa pun selain dua angka jumlah untuk game gratis (dibuka / ditamatkan,
-        tanpa pengenal apa pun).
+        penghitung apa pun selain angka jumlah untuk game gratis dan layar terkunci yang
+        dijelaskan di bagian 2, tanpa pengenal apa pun.
       </p>
       <p>
         Kalau Anda merasa ada data anak yang masuk ke sistem kami secara tidak sengaja (misalnya

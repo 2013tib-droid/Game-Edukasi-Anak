@@ -7,7 +7,7 @@ import type { GameConfig, GameLevel, LevelSlot } from '@/engine/core/types';
  * Tiap huruf = satu slot berisi dua varian: HURUF BESAR dan huruf kecil.
  * Engine mengacak variannya tiap main, jadi satu huruf tidak selalu muncul
  * dalam bentuk yang sama. `sessionLevels: 5` membuat satu sesi hanya
- * menuliskan 5 huruf acak, masing-masing 3 kali (`repeat`) — 26 huruf sekali
+ * menuliskan 5 huruf acak, masing-masing 2 kali (`repeat`) — 26 huruf sekali
  * duduk terlalu panjang untuk anak, dan menulis ulang itu cara menghafal bentuk.
  *
  * Id slot `hA`–`hZ` (bukan `l1`–`l26`) supaya tidak bentrok dengan bintang
@@ -28,7 +28,7 @@ function level(letter: string, lower: boolean): GameLevel<'tracing'> {
     narration: lower
       ? `Tulis huruf kecil ${letter.toLowerCase()}.`
       : `Tulis huruf besar ${letter}.`,
-    data: { glyph: lower ? letter.toLowerCase() : letter, repeat: 3 },
+    data: { glyph: lower ? letter.toLowerCase() : letter, repeat: 2 },
   };
 }
 
