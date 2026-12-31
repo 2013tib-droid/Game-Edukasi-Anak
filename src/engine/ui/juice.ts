@@ -103,6 +103,10 @@ const POP_SELECTOR = [
   '.kp-slot',
   '.kp-card',
   '.kp-go',
+  '.kk-key',
+  '.kk-go',
+  '.kk-tool',
+  '.kk-cut',
 ].join(',');
 
 function reducedMotion(): boolean {

@@ -749,6 +749,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'sea-chart',
     load: () => import('@/games/sd3/kapal-penjelajah'),
   },
+  {
+    // Kubus satuan, tiga tampak, volume & jaring-jaring (template `cube-city`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'kota-kubus',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Kota Kubus',
+    emoji: '🏙️',
+    draft: true,
+    template: 'cube-city',
+    load: () => import('@/games/sd3/kota-kubus'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */
