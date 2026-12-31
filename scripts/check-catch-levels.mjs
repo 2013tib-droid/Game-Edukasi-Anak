@@ -109,13 +109,15 @@ const small = m.layoutFor(320, 390);
 if (small.basketPx < 92 || small.fruitPx < 54) fail('ukuran', `keranjang ${small.basketPx} px, buah ${small.fruitPx} px di HP 320×568`);
 
 let checked = 0;
+if (m.config.levels.length !== 1) fail('isi', `${m.config.levels.length} level (harus satu kali main)`);
 for (const slot of m.config.levels) {
   slot.forEach((lv, k) => {
     const d = lv.data;
     const id = `${lv.id} varian ${k + 1}`;
     checked += 1;
     if (/\d/.test(lv.narration) || lv.narration.length > 70) fail(id, 'narasi berangka / terlalu panjang');
-    if (d.target < 8 || d.target > 14) fail(id, `target ${d.target} di luar 8–14`);
+    // Keputusan pemilik 2026-12-31: sekali main, sedikit buah.
+    if (d.target > 8) fail(id, `target ${d.target} buah (paling banyak 8)`);
     if (d.fallMs < 2200 || d.fallMs > 3200) fail(id, `lama jatuh ${d.fallMs} ms`);
     if (new Set(d.fruits).size !== d.fruits.length) fail(id, 'buah kembar');
     if (d.wanted) {

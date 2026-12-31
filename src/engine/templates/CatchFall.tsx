@@ -447,7 +447,7 @@ export default function CatchFall({ level, onCorrect }: TemplateProps<'catch-fal
           )}
           <span>{level.narration}</span>
         </p>
-        <div className="tb-progress" role="img" aria-label={`Isi keranjang: ${caught.length} dari ${data.target} buah`} data-caught={caught.length} data-target={data.target}>
+        <div className="tb-progress" role="img" aria-label={`Isi keranjang: ${Math.min(caught.length, data.target)} dari ${data.target} buah`} data-caught={caught.length} data-target={data.target}>
           {Array.from({ length: data.target }, (_, i) => {
             const item = caught[i];
             return (
