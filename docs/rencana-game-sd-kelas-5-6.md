@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 11 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 10 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -69,7 +69,12 @@ Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D.
 | Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
 | Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
 
-IPAS, Bahasa Indonesia, Pancasila, dan Bahasa Inggris **belum** dicocokkan. Berkas
+**Bahasa Indonesia (dibaca 2026-12-31):** Fase C hanya "menganalisis informasi serta
+nilai-nilai" dalam teks, plus kosakata denotatif & konotatif di Menulis. Ide pokok &
+ide pendukung = Fase B. Menilai kredibilitas dengan sumber lain dan pendapat pro/kontra
+= **Fase D** → di Meja Redaksi jadi pengayaan. Fakta vs pendapat tidak disebut.
+
+IPAS, Pancasila, dan Bahasa Inggris **belum** dicocokkan. Berkas
 CP-nya: `bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf`
 (terbuka dari environment "Game-Edukasi-Anak").
 
@@ -178,11 +183,11 @@ koordinat maupun bilangan negatif, jadi jangan menyebut Singapura untuk game ini
 Inggris: Year 4 (kuadran pertama), Year 5–6 (negatif), Year 6 (empat kuadran, cermin).
 California: 5.G.1–2, 6.NS.5, 6.NS.6, 6.NS.8.
 
-**5. Meja Redaksi** · Bahasa Indonesia · menafsirkan & menilai bacaan
+**5. Meja Redaksi** ✅ dibuat 2026-12-31 (`docs/riwayat/game/meja-redaksi.md`) · Bahasa Indonesia · menafsirkan & menilai bacaan
 Anak jadi editor koran sekolah: memilih judul yang sesuai isi, menandai kalimat
 yang cuma pendapat, menemukan dua sumber yang bertentangan, dan memutuskan mana
 yang layak terbit. Misi: menerbitkan satu halaman koran.
-*Engine:* perluasan `read-find`. Biaya sedang, suaranya banyak.
+*Engine:* template baru `news-desk` (bukan perluasan `read-find`). Isi beritanya tidak dibacakan.
 
 **6. Robot Gudang** ✅ dibuat 2026-12-31 (`docs/riwayat/game/robot-gudang.md`) · Koding & logika · percabangan, perulangan, variabel
 Robot memindahkan peti: "KALAU petinya merah → kiri", "ULANGI sampai kosong",

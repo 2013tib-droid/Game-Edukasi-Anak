@@ -107,6 +107,11 @@ jobs:
       - name: Periksa soal robot gudang
         run: node scripts/check-depot-levels.mjs
 
+      # Meja Redaksi: tiap soal punya tepat satu jawaban, panjang judul tidak
+      # membocorkan jawabannya, jebakannya ada, dan teksnya muat di HP kecil.
+      - name: Periksa soal meja redaksi
+        run: node scripts/check-news-levels.mjs
+
       # Kapal Penjelajah: titik, cermin, dan titik belok dihitung ulang dengan
       # menjelajah petanya; narasinya dibaca ulang jadi langkah dan harus sampai.
       - name: Periksa soal kapal penjelajah

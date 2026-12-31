@@ -21,6 +21,7 @@ import type { PotteryData } from '@/engine/core/pottery';
 import type { WireLabData } from '@/engine/core/circuit';
 import type { RatioMixData } from '@/engine/core/ratio';
 import type { RobotDepotData } from '@/engine/core/depot';
+import type { NewsDeskData } from '@/engine/core/newsDesk';
 import type { SeaChartData } from '@/engine/core/sea';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
@@ -60,6 +61,7 @@ export type TemplateId =
   | 'catch-fall' // geser keranjang, tangkap buah yang jatuh — tanpa kalah (Tangkap Buah)
   | 'compass-map' // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
   | 'robot-depot' // program robot: ulangi, kalau, hitung; satu program untuk tiga kiriman (Robot Gudang)
+  | 'news-desk' // editor koran: judul, fakta/pendapat, bukti, sumber (Meja Redaksi)
   | 'sea-chart' // peta laut berpetak: taruh kapal, tulis titik, cermin, titik belok, kedalaman (Kapal Penjelajah)
   | 'ratio-mix' // racik minuman: tuang, bandingkan, bagi menurut rasio (Racik Rasa)
   | 'pottery'; // bentuk tanah liat di roda putar dengan jari, warnai, bakar — tanpa salah (Bengkel Gerabah)
@@ -1632,6 +1634,8 @@ export interface LevelDataMap {
   'ratio-mix': RatioMixData;
   /** Robot Gudang — data & aturannya di `src/engine/core/depot.ts`. */
   'robot-depot': RobotDepotData;
+  /** Meja Redaksi — data & aturannya di `src/engine/core/newsDesk.ts`. */
+  'news-desk': NewsDeskData;
   /** Kapal Penjelajah — data & aturannya di `src/engine/core/sea.ts`. */
   'sea-chart': SeaChartData;
 }

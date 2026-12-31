@@ -10,6 +10,6 @@
   - **Salah = senyap**, dan kalimatnya menyebut salahnya: tertukar, tanda, petak awal ikut dihitung, garis cermin yang salah, terlalu dalam, kena karang. Kekecualian: kartu jarak l5 (overlay). Petunjuk 1 mewarnai angka mendatar biru & tegak jingga di mana pun; petunjuk 2 satu langkah.
   - **JEBAKAN:** (1) petunjuk di kotak baru membuat peta mengecil sampai 168 px di HP 320 → titiknya ditulis DI petanya (`PtTag`), dan kotak kalimat selalu setinggi dua baris. (2) Dua pasang isian l8 (`kp-write--2`) paling gampang meluber: ukurannya diatur sendiri di ≤ 400, ≤ 350, tablet, dan HP miring. (3) Di HP miring baris pertama grid harus `minmax(min-content, 1fr)`, kalau tidak kalimatnya naik ke tombol 🔊. (4) Uji: tombol yang berdenyut di tepi terbaca "meluber", padahal cuma animasinya.
   - Tinggi tombol angka 46–50 px di HP (sembilan angka dalam dua baris), di bawah 64 px, supaya petanya tetap terbaca tanpa scroll.
-  - **72 baris narasi baru**, scope `kapal-penjelajah`, nol baris lama berubah → render #79.
+  - **72 baris narasi baru**, scope `kapal-penjelajah`, nol baris lama berubah → render #80.
   - Teruji headless (dev server, suara dipalsukan): ke-54 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, tiga kali salah dulu di tiap langkah dan kalimat salahnya dicocokkan; nol scroll, nol elemen keluar layar, nol error console. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar.**
   - Ikon masih emoji 🚢; prompt gambarnya di `docs/prompt-ikon-game.md`.

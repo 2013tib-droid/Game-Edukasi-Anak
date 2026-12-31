@@ -115,6 +115,7 @@ const mod = await load(
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
+    `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
@@ -353,6 +354,14 @@ for (const config of mod.configs) {
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'robot-depot') {
       for (const st of level.data.steps) for (const line of mod.depotLines(st)) add(line, config.id, voice);
+      continue;
+    }
+
+    // news-desk (Meja Redaksi): the reader's reply to every wrong pick and the
+    // second half of a step (newsLines — the SAME sentences the template
+    // speaks). The articles themselves are read by the child, not aloud.
+    if ((level.template ?? config.template) === 'news-desk') {
+      for (const st of level.data.steps) for (const line of mod.newsLines(st)) add(line, config.id, voice);
       continue;
     }
 
