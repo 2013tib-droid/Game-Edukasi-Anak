@@ -610,12 +610,15 @@ Lubang gagangnya ditembus `cut-holes.py` (latar terkurung tetap putih kalau tida
 
 ## `robot-gudang` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
 
-Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+GAYA SD 5-6, tapi kalimat "tanpa wajah, tanpa mata, …" DIGANTI (robot tetap punya lampu mata):
+"BUKAN kawaii: tanpa mulut, tanpa pipi merona, tanpa mata besar berkilau, bukan boneka." Lalu:
 
-> Satu robot gudang kecil yang gemuk dan imut, kepala hijau kebiruan dengan layar
-> mata gelap dan dua mata bulat kuning, satu antena berujung bola jingga, badan
-> putih keabu-abuan. Kedua tangannya mengangkat satu peti kayu merah polos di
-> depan dada. Petinya tanpa tulisan, tanpa angka, tanpa simbol. Hanya satu robot
-> dan satu peti, bentuknya hampir persegi. Tanpa ungu.
+> Objek: satu robot gudang yang kokoh dan proporsional, seperti mesin pekerja sungguhan,
+> terlihat dari depan. Kepalanya kotak bersudut tumpul berwarna hijau kebiruan, dengan
+> satu layar gelap berisi dua lampu bulat kuning kecil yang polos sebagai mata. Satu
+> antena pendek berujung bola jingga. Badannya putih keabu-abuan dengan sambungan logam
+> yang tegas. Kedua lengannya memegang rapat satu peti kayu merah polos di depan dada.
+> Hanya satu robot dan satu peti, bentuk keseluruhannya hampir persegi. Warna utama
+> hijau kebiruan, putih keabu-abuan, dan merah, tanpa ungu.
 
 Pasang ke `public/assets/games/robot-gudang.webp`, lalu isi `pic: 'robot-gudang'` di registry.
