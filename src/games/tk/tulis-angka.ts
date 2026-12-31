@@ -28,7 +28,7 @@ const NAMES = [
 const levels: LevelSlot<'tracing'>[] = NAMES.map((name, i) => ({
   id: `l${i + 1}`,
   narration: `Tulis angka ${name} dengan jarimu!`,
-  data: { glyph: String(i + 1), repeat: 3 },
+  data: { glyph: String(i + 1), repeat: 2 },
 }));
 
 const config: GameConfig<'tracing'> = {
@@ -38,7 +38,8 @@ const config: GameConfig<'tracing'> = {
   emoji: '✏️',
   template: 'tracing',
   // 20 angka di kolam soal; tiap sesi main mengambil 5 angka acak, dan tiap
-  // angka ditulis 3 kali (`repeat`) — 15 tulisan, dulu 7 angka × 1.
+  // angka ditulis 2 kali (`repeat`) — 10 tulisan. Dulu 3 kali; pemilik
+  // 2026-12-31: kelamaan.
   sessionLevels: 5,
   levels,
 };

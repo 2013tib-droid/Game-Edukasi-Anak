@@ -10,7 +10,7 @@ import {
   type BathWho,
   type MudBlob,
 } from '@/engine/core/bath';
-import { seeded } from '@/engine/core/collage';
+import { seeded } from '@/engine/core/random';
 
 /**
  * PELUKIS MANDI BUSA — semua yang bergerak di panggung, di luar React.

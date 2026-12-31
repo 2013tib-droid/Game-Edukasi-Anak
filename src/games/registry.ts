@@ -425,6 +425,17 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd1/timbangan-seimbang'),
   },
   {
+    // Jeda menyegarkan: geser keranjang, tangkap buah yang jatuh. Tak bisa
+    // kalah — template `catch-fall` (2026-12-31). Seni ikon belum ada
+    // (prompt: akhir docs/prompt-ikon-game.md).
+    id: 'tangkap-buah',
+    group: 'sd1',
+    title: 'Tangkap Buah',
+    emoji: '🧺',
+    template: 'catch-fall',
+    load: () => import('@/games/sd1/tangkap-buah'),
+  },
+  {
     // Sengaja PALING BAWAH di daftar SD (permintaan pemilik 2026-09-03): ia
     // kartu terakhir yang dilihat anak, bukan yang kedua. Urutan kartu portal
     // = urutan array ini (`GroupPage` tidak menyortir apa pun).

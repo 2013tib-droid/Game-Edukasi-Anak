@@ -9,6 +9,7 @@ import { gamesForGroup, playCount, type GameMeta } from '@/games/registry';
 import GameIcon from '@/engine/ui/GameIcon';
 import { speak, stopSpeaking } from '@/engine/audio/sound';
 import ParentGate from '@/portal/ParentGate';
+import { countLock } from '@/portal/stats';
 import './lock-screen.css';
 
 /**
@@ -99,6 +100,10 @@ export default function LockScreen({
     return () => stopSpeaking();
   }, [meta.id]);
 
+  useEffect(() => {
+    if (isSaleGroup(meta.group)) countLock('lihat', meta.group);
+  }, [meta.group]);
+
   if (stage === 'orang-tua') {
     return <ParentPanel meta={meta} onClose={() => setStage('anak')} />;
   }
@@ -127,7 +132,13 @@ export default function LockScreen({
       </button>
       {back}
       {stage === 'gerbang' && (
-        <ParentGate onPass={() => setStage('orang-tua')} onCancel={() => setStage('anak')} />
+        <ParentGate
+          onPass={() => {
+            if (isSaleGroup(meta.group)) countLock('ortu', meta.group);
+            setStage('orang-tua');
+          }}
+          onCancel={() => setStage('anak')}
+        />
       )}
     </div>
   );
@@ -137,7 +148,8 @@ function ParentPanel({ meta, onClose }: { meta: GameMeta; onClose: () => void })
   const group = groupsData.groups.find((g) => g.id === meta.group);
   const groupTitle = group?.title ?? '';
   const price = group && 'priceLabel' in group ? group.priceLabel : null;
-  const url = isSaleGroup(meta.group) ? buyUrl(meta.group) : null;
+  const saleGroup = isSaleGroup(meta.group) ? meta.group : null;
+  const url = saleGroup ? buyUrl(saleGroup) : null;
   const wa = whatsappUrl();
   const count = playCount(gamesForGroup(meta.group));
   const tiles = samples(meta);
@@ -170,8 +182,14 @@ function ParentPanel({ meta, onClose }: { meta: GameMeta; onClose: () => void })
         </div>
       )}
 
-      {url && (
-        <a className="btn btn--primary lock-shop__buy" href={url} target="_blank" rel="noopener noreferrer">
+      {url && saleGroup && (
+        <a
+          className="btn btn--primary lock-shop__buy"
+          href={url}
+          target="_blank"
+          rel="noopener noreferrer"
+          onClick={() => countLock('beli', saleGroup)}
+        >
           Beli Sekarang
         </a>
       )}

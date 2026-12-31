@@ -498,6 +498,24 @@ BLOK GAYA).
 - Pasang: `scripts/cut-item.py <art> public/assets/games/kurir-kompas.webp 320`, tempel di
   atas latar berwarna, lalu tambah `pic: 'kurir-kompas',` di entri registry-nya.
 
+## Ikon "Tangkap Buah" (`catch-fall`) — 2026-12-31
+
+`tangkap-buah` (SD Kelas 1 & 2, 🧺 cadangan) belum punya seni. Pakai BLOK GAYA + EKOR
+PROMPT di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda" di BLOK
+GAYA).
+
+| id file | Baris prompt |
+|---|---|
+| `tangkap-buah` | Buatkan: sebuah keranjang rotan bulat berwajah imut (mata bulat, senyum kecil) di badan depannya, anyaman cokelat madu, berisi apel merah, jeruk, dan pisang yang menyembul di atas bibirnya. Satu apel merah kecil melayang tepat di atas keranjang dengan dua garis lengkung pendek di atasnya (sedang jatuh). Garis luar cokelat tebal, warna cerah hangat. Keranjangnya TANPA gagang. Tanpa hewan, tanpa orang, tanpa pohon, tanpa tulisan, tanpa angka, tanpa emoji. Tinggi dan lebar gambarnya kira-kira sama. |
+
+- **Keranjang berwajah, buahnya menyembul** — ikon Pasar Buah sudah semangka, jadi buah
+  sendirian akan tertukar.
+- **Tanpa gagang**: gagang melengkung mengurung latar (pelajaran 4), dan keranjang di
+  dalam game juga tanpa gagang.
+- Apel yang jatuh harus DEKAT keranjang; kalau terlalu jauh, keranjangnya mengecil di kartu.
+- Pasang: `scripts/cut-item.py <art> public/assets/games/tangkap-buah.webp 320`, tempel di
+  atas latar berwarna, lalu tambah `pic: 'tangkap-buah',` di entri registry-nya.
+
 ## Ikon "Mandi Busa" (`bubble-bath`) — 2026-12-31
 
 `mandi-busa` (Playgroup & TK, 🫧 cadangan) belum punya seni. Pakai BLOK GAYA + EKOR PROMPT

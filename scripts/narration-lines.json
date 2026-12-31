@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2332,
-  "chars": 98785,
+  "count": 2348,
+  "chars": 99268,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -18451,6 +18451,150 @@
       "voice": "gadis",
       "games": [
         "tangga-membaca"
+      ]
+    },
+    {
+      "key": "44487a09a34c",
+      "text": "Ada buah emas! Tangkap!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "f866305bd59a",
+      "text": "Ada kupu-kupu! Ketuk, nanti keranjangmu melebar!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1526b5b49e72",
+      "text": "Anginnya bertiup! Tangkap buahnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "984a38467374",
+      "text": "Geser keranjangmu, tangkap buahnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "c827dd934716",
+      "text": "Pesta panen! Penuhi keranjangnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "f49837230e2e",
+      "text": "Tangkap apel dan pisang saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "98126859ac7f",
+      "text": "Tangkap apel saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "768a1f91f848",
+      "text": "Tangkap ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1c26a091c321",
+      "text": "Tangkap jeruk dan anggur saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "16c2cfcdae03",
+      "text": "Tangkap jeruk saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "5d2411102f2b",
+      "text": "Tangkap lemon dan apel saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1c430e62352c",
+      "text": "Tangkap mangga dan ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "ce73c6ba8434",
+      "text": "Tangkap mangga saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "9e56d4532bcb",
+      "text": "Tangkap pisang dan ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "779de49b6b8d",
+      "text": "Tangkap pisang saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "14640872d663",
+      "text": "Tunggu buah yang berkilau, lalu tangkap!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
       ]
     },
     {

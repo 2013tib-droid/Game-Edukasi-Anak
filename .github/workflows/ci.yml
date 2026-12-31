@@ -118,6 +118,12 @@ jobs:
       - name: Periksa level mandi busa
         run: node scripts/check-bath-levels.mjs
 
+      # Tangkap Buah: pemain tiruan (cepat, lambat, diam) memainkan SEMUA
+      # varian di beberapa ukuran layar — tiap level pasti tamat, tiap buah
+      # terjangkau, pesanan >= 60%, dan tak ada buah mirip satu layar.
+      - name: Periksa soal tangkap buah
+        run: node scripts/check-catch-levels.mjs
+
       # Sinkron bintang ke Firestore harus MENGGABUNG (maksimum per level),
       # tidak menimpa. Kalau ini jadi penulisan biasa, anak yang main di
       # tablet lalu di HP kehilangan bintang tabletnya — dan itu cuma

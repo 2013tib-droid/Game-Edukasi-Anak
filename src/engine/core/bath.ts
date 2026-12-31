@@ -1,4 +1,4 @@
-import { seeded } from '@/engine/core/collage';
+import { seeded } from '@/engine/core/random';
 import type { SceneId } from '@/engine/core/types';
 
 /**

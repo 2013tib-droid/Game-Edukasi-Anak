@@ -15,6 +15,7 @@ import type { FaceFeelData } from '@/engine/core/feelings';
 import type { BalanceScaleData } from '@/engine/core/balance';
 import type { CompassMapData } from '@/engine/core/compass';
 import type { BubbleBathData } from '@/engine/core/bath';
+import type { CatchFallData } from '@/engine/core/catchFall';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -48,6 +49,7 @@ export type TemplateId =
   | 'face-feel' // kenali, bentuk & tolong perasaan lewat wajah anak ayam (Wajah Perasaan)
   | 'balance-scale' // taruh balok di timbangan dua lengan sampai seimbang — makna "=" (Timbangan Seimbang)
   | 'bubble-bath' // mandikan hewan: gosok → siram → handuk → hias, tanpa salah (Mandi Busa)
+  | 'catch-fall' // geser keranjang, tangkap buah yang jatuh — tanpa kalah (Tangkap Buah)
   | 'compass-map'; // peta kota bermawar angin: antar paket menurut arah mata angin, peta bisa diputar (Kurir Kompas)
 
 /* ---------- Per-template level payloads ---------- */
@@ -373,7 +375,7 @@ export interface TracingData {
   glyph: string;
   /**
    * Berapa kali glyph yang sama ditulis dalam SATU level (bawaan 1). Menulis
-   * ulang itu cara menghafal bentuk huruf; tiga bulatan di atas panggung
+   * ulang itu cara menghafal bentuk huruf; bulatan di atas panggung
    * menunjukkan sudah ulangan ke berapa. Bintang tetap per level, bukan per
    * ulangan — jadi menaikkan angka ini memperpanjang sesi, pertimbangkan
    * `sessionLevels`-nya.
@@ -1606,6 +1608,8 @@ export interface LevelDataMap {
   'compass-map': CompassMapData;
   /** Mandi Busa — data & aturannya di `src/engine/core/bath.ts`. */
   'bubble-bath': BubbleBathData;
+  /** Tangkap Buah — data & aturannya di `src/engine/core/catchFall.ts`. */
+  'catch-fall': CatchFallData;
 }
 
 /* ---------- Game config ---------- */

@@ -111,6 +111,7 @@ const mod = await load(
     `\nexport { COMPASS_LINES } from ${JSON.stringify(path.resolve('src/engine/core/compass.ts').split(path.sep).join('/'))};` +
     `\nexport { bathLines } from ${JSON.stringify(path.resolve('src/engine/core/bath.ts').split(path.sep).join('/'))};` +
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
+    `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
@@ -303,6 +304,15 @@ for (const config of mod.configs) {
       add(mod.MAZE_LINES.deadEnd, config.id, voice);
       if (level.data.pickups?.length) add(mod.MAZE_LINES.missing, config.id, voice);
       if (level.data.puddles?.length) add(mod.MAZE_LINES.puddle, config.id, voice);
+      continue;
+    }
+
+    // catch-fall (Tangkap Buah): the first golden fruit and the first
+    // butterfly of a level are announced (CATCH_LINES — the SAME object the
+    // template uses).
+    if ((level.template ?? config.template) === 'catch-fall') {
+      if (level.data.gold) add(mod.CATCH_LINES.gold, config.id, voice);
+      if (level.data.butterfly) add(mod.CATCH_LINES.butterfly, config.id, voice);
       continue;
     }
 

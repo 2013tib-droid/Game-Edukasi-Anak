@@ -88,6 +88,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'balance-scale': lazy(() => import('@/engine/templates/BalanceScale')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
   'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),
+  'catch-fall': lazy(() => import('@/engine/templates/CatchFall')),
 };
 
 /** Shortest time the "Hebat! Kamu benar!" overlay stays up, in ms. */
