@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), game 8 (Toko Diskon), game 9 (Irama Kembar), game 15 (Gerbang Logika), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 6 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), game 7 (Kota Kubus), game 8 (Toko Diskon), game 9 (Irama Kembar), game 15 (Gerbang Logika), dan game 16 (Sandi Rahasia) sudah dibuat, masih `draft`.** 5 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -66,6 +66,7 @@ Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D.
 | Koordinat | "peta yang menggunakan sistem berpetak"; bidang Kartesius = **Fase D** | Kapal Penjelajah: empat kuadran = pengayaan |
 | Bilangan negatif | tidak disebut; bilangan bulat = **Fase D** | Kapal Penjelajah |
 | Volume | tidak disebut; satuan baku di Fase B, rumus & luas permukaan bangun ruang di **Fase D** | Kota Kubus |
+| Tampak depan, atas, samping | ya: "mengenali visualisasi spasial" | Kota Kubus l1–l4 (belum ada di rencana awal) |
 | Jaring-jaring | "mengkonstruksi dan mengurai" kubus & balok; kata jaring-jaring baru di **Fase D** | Kota Kubus |
 | Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
 | Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
@@ -201,7 +202,7 @@ penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`)
 
 | # | Game | Mapel | Materi | Yang dilakukan anak |
 |---|---|---|---|---|
-| 7 | **Kota Kubus** | Matematika | volume, jaring-jaring, luas permukaan | menumpuk kubus satuan jadi gedung, melipat jaring-jaring yang benar jadi kubus |
+| 7 | **Kota Kubus** ✅ dibuat 2026-12-31 (`docs/riwayat/game/kota-kubus.md`) | Matematika | kubus satuan, tiga tampak, volume, jaring-jaring, luas permukaan | menumpuk kubus satuan jadi gedung, melipat jaring-jaring yang benar jadi kubus |
 | 8 | **Toko Diskon** ✅ dibuat 2026-12-31 (`docs/riwayat/game/toko-diskon.md`) | Matematika | persen, desimal, untung-rugi | memasang harga & diskon, melihat laba akhir hari |
 | 9 | **Irama Kembar** ✅ dibuat 2026-12-31 (`docs/riwayat/game/irama-kembar.md`) | Matematika | KPK & FPB | dua lampu berkedip tiap 4 dan 6 ketuk; kapan menyala bersama? Potong pita sama panjang untuk FPB |
 | 10 | **Laboratorium Peluang** | Matematika | peluang, rata-rata, diagram | merancang roda putar, menebak, memutar 50 kali, membandingkan |
@@ -212,6 +213,10 @@ penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`)
 
 | 15 | **Gerbang Logika** | Koding & logika | DAN, ATAU, BUKAN, tabel kebenaran (setara SMP, puncaknya SMA) | memasang aturan supaya pintu terbuka hanya untuk orang yang tepat |
 | 16 | **Sandi Rahasia** | Koding & logika | bilangan biner, sandi geser, memecahkan sandi (setara SMP) | menyalakan lampu 16-8-4-2-1 jadi angka & huruf, memutar roda sandi untuk membaca pesan |
+
+**Koreksi sumber Kota Kubus (2026-12-31):** silabus Singapura memuat jaring-jaring (P4) dan
+volume (P5–P6), tapi **luas permukaan TIDAK ada**. California: 5.MD.3–5 & 6.G.4. Inggris:
+Year 5–6. Kode Cambridge 5Gg.05 & 6Gg.04 di bagian 2 tidak terverifikasi dari dokumen resmi.
 
 #### Dua game logika setara SMP/SMA (permintaan pemilik 2026-12-31)
 
