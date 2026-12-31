@@ -608,7 +608,7 @@ di atas TIDAK dipakai; ini prompt utuh yang menghasilkan gambarnya, + EKOR PROMP
 
 Lubang gagangnya ditembus `cut-holes.py` (latar terkurung tetap putih kalau tidak).
 
-## `robot-gudang` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+## `robot-gudang` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 
 GAYA SD 5-6, tapi kalimat "tanpa wajah, tanpa mata, …" DIGANTI (robot tetap punya lampu mata):
 "BUKAN kawaii: tanpa mulut, tanpa pipi merona, tanpa mata besar berkilau, bukan boneka." Lalu:
@@ -621,4 +621,4 @@ GAYA SD 5-6, tapi kalimat "tanpa wajah, tanpa mata, …" DIGANTI (robot tetap pu
 > Hanya satu robot dan satu peti, bentuk keseluruhannya hampir persegi. Warna utama
 > hijau kebiruan, putih keabu-abuan, dan merah, tanpa ungu.
 
-Pasang ke `public/assets/games/robot-gudang.webp`, lalu isi `pic: 'robot-gudang'` di registry.
+Dua celah antara lengan dan badan ditembus `cut-holes.py`.

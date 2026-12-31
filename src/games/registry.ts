@@ -712,12 +712,13 @@ const ALL_GAMES: GameMeta[] = [
   },
   {
     // Perulangan, percabangan, variabel (template `robot-depot`, 2026-12-31).
-    // Mapelnya sendiri juga masih `draft` (subjects.ts). Ikon seni belum ada.
+    // Mapelnya sendiri juga masih `draft` (subjects.ts).
     id: 'robot-gudang',
     group: 'sd3',
     subject: 'koding-logika',
     title: 'Robot Gudang',
     emoji: '🏭',
+    pic: 'robot-gudang',
     draft: true,
     template: 'robot-depot',
     load: () => import('@/games/sd3/robot-gudang'),
