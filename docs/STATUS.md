@@ -9,7 +9,7 @@
 |---|---|---|
 | Situs (Deploy web) | 2026-12-31, run 52895031942 (#59) | `d63afff` |
 | Backend (Deploy backend) | 2026-12-31, run 52888734690 (#22) | `47c3e94` (functions & rules belum berubah lagi sejak itu) |
-| Narasi | 2.380/2.380 baris punya rekaman | render #75 |
+| Narasi | 2.430/2.430 baris punya rekaman | render #76 |
 
 - Dijual: `tk`, `sd1`, `sd2`. `sd3` cuma "Segera hadir".
 - Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 2 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡), ikon seninya belum ada.
