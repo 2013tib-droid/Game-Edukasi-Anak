@@ -750,6 +750,18 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd3/kapal-penjelajah'),
   },
   {
+    // DAN, ATAU, BUKAN, tabel kebenaran, dua gerbang (template `logic-gate`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'gerbang-logika',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Gerbang Logika',
+    emoji: '🚪',
+    draft: true,
+    template: 'logic-gate',
+    load: () => import('@/games/sd3/gerbang-logika'),
+  },
+  {
     // KPK & FPB lewat irama dan pita (template `rhythm-twin`, 2026-12-31).
     // `draft` = hanya tampil di development.
     id: 'irama-kembar',

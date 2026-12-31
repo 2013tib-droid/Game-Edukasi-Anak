@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2881,
-  "chars": 124480,
+  "count": 2957,
+  "chars": 128514,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -6112,6 +6112,690 @@
       "voice": "gadis",
       "games": [
         "engine"
+      ]
+    },
+    {
+      "key": "7004aee55efc",
+      "text": "Ada baris yang belum tepat. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f696a9851cf2",
+      "text": "Ada yang masuk, padahal tidak boleh. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "53e052e9078d",
+      "text": "Ada yang tertahan, padahal boleh masuk. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "c4a74e481e30",
+      "text": "Anggota bebas masuk. Yang lain wajib membawa tiket dan helm.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f723269b4215",
+      "text": "Arti \"atau\": cukup salah satu. Punya dua-duanya juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9e6bc910eab8",
+      "text": "Arti \"bukan\": yang membawa barang itu tidak memenuhi syarat.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9b9389da6604",
+      "text": "Arti \"dan\": harus punya dua-duanya.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "12b0e05af543",
+      "text": "Aturan ini keliru. Sentuh orang yang membuktikannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "451f62d65816",
+      "text": "Baca aturan pintunya, lalu sentuh semua yang boleh masuk!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "67feef3312ee",
+      "text": "Banyak semut! Makanan tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "51b70e0f3e88",
+      "text": "Dilarang membawa makanan atau tas besar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "fa800c560731",
+      "text": "Dilarang membawa payung basah atau kamera.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "c417f90b50fb",
+      "text": "Gelang wajib. Selain itu, tunjukkan tiket atau kartu anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "8cd941120135",
+      "text": "Gerbang kedua memakai hasil gerbang pertama. Siapa boleh masuk?",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "2fa3223ddbe7",
+      "text": "Gua buatan: yang boleh masuk hanya pembawa senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a96ce2f5f599",
+      "text": "Harus punya tiket, tapi makanan tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "e06e296f3e62",
+      "text": "Hasilnya beda dari catatan kemarin. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "85b678f3a8ac",
+      "text": "Hasilnya beda dari tabelnya. Ubah aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ff9cc54f653b",
+      "text": "Hitung gerbang pertama dulu, baru gerbang kedua.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "49bd5dddd588",
+      "text": "Ini catatan pintu kemarin. Cari aturan yang dipakai!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "6211d5191f1f",
+      "text": "Isi dulu semua baris tabelnya, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "922b33ee6e50",
+      "text": "Itu buktinya! Sekarang perbaiki aturannya.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1eae6f399620",
+      "text": "Kartu anggota saja belum cukup. Gelang juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "0ad4b3abca12",
+      "text": "Lantainya licin. Payung basah harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f81e8d6dea27",
+      "text": "Lengkapi tabelnya: kapan pintunya terbuka?",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4b3ea74d4d4d",
+      "text": "Lobi: gelang wajib, kartu anggota juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4fbf7fcc5a0c",
+      "text": "Lobi: kartu anggota wajib, tiket juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "dd3297d7dac2",
+      "text": "Lobi: pemakai gelang boleh masuk, pembawa kamera juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "94ee073360ab",
+      "text": "Lobi: pembawa helm boleh masuk, pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9fa0f2b175e4",
+      "text": "Lobi: pemilik tiket boleh masuk, pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f31483c59c28",
+      "text": "Lobi: tiket wajib, gelang juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "474b5a6f6567",
+      "text": "Lomba foto: kamera wajib dibawa, tiketnya juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "18af3b5c8059",
+      "text": "Lomba foto: yang boleh masuk hanya pembawa kamera.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "e218be503125",
+      "text": "Lukisannya tua. Kamera tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1b3fc363c9d6",
+      "text": "Makanan dilarang. Selain itu, tunjukkan gelang atau tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b42bcb5b3126",
+      "text": "Malam khusus: kartu anggota wajib, tiketnya juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a4c3ffbfbf06",
+      "text": "Masih ada kotak aturan yang kosong. Isi dulu, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b9214d81ef12",
+      "text": "Masuk gua: helm wajib, senter juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "32eec8bc7a1f",
+      "text": "Naik menara: tiket saja belum cukup, helm juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d04716afbe64",
+      "text": "Orang ini ternyata boleh masuk. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "000bad272575",
+      "text": "Orang ini ternyata tidak boleh masuk. Baca lagi aturannya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "cc7ffc30f9e6",
+      "text": "Pameran lukisan: yang boleh masuk hanya pemilik tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "da00ea96466c",
+      "text": "Pemakai gelang bebas masuk. Yang lain wajib membawa kamera dan tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ab8e1b927376",
+      "text": "Pemakai gelang boleh masuk, dan pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b9fabf02f00b",
+      "text": "Pemakai gelang boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "093570f4efda",
+      "text": "Pemakai gelang boleh masuk. Pemilik tiket juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "996521a7ab5e",
+      "text": "Pembawa kamera boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "46c7a2cc281f",
+      "text": "Pembawa senter boleh masuk. Pembawa helm juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d51c95a1671b",
+      "text": "Pemilik tiket boleh masuk, dan pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "41413aa8bb70",
+      "text": "Ruang baca: yang boleh masuk hanya pemilik kartu anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "1b783d49851d",
+      "text": "Ruang bintang harus gelap. Senter tidak boleh masuk.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "03ced7f2ea62",
+      "text": "Ruang harta: anggota bebas masuk. Yang lain wajib helm dan gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "4dd510e85878",
+      "text": "Ruang harta: gelang wajib, ditambah kamera atau tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ad365a0e0915",
+      "text": "Ruang harta: kartu anggota wajib, ditambah helm atau senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "20d0b0c4e688",
+      "text": "Ruang harta: pembawa helm bebas. Yang lain wajib tiket dan senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "63ce7545e5f4",
+      "text": "Ruang harta: pemilik tiket bebas. Yang lain wajib kamera dan senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "75b8af236347",
+      "text": "Ruang harta: senter wajib, ditambah tiket atau gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "8043a9d26fa6",
+      "text": "Ruang pameran: gelang wajib, makanan dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "5c85981ab1a6",
+      "text": "Ruang pameran: kamera dilarang, kecuali untuk pemilik tiket.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "b8201d872d15",
+      "text": "Ruang pameran: kartu anggota wajib, payung basah dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "a53362cbd545",
+      "text": "Ruang pameran: makanan dilarang, kecuali untuk pemakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "565690246632",
+      "text": "Ruang pameran: payung basah dan makanan dilarang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "868fed7933b7",
+      "text": "Ruang pameran: tas besar dilarang, kecuali untuk anggota.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f63b9216c01d",
+      "text": "Ruang tambang gelap. Helm wajib, senter juga wajib.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "45fafd7ce409",
+      "text": "Ruang tambang: yang boleh masuk hanya pembawa helm.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "d9a7c62012bb",
+      "text": "Ruang topi kuno: helm harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "2375e7ee4f1f",
+      "text": "Ruangannya sempit. Tas besar harus ditinggal di luar.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "86d658177eb4",
+      "text": "Sekarang cari aturan yang hasilnya sama dengan tabel ini!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "040902b7e344",
+      "text": "Sentuh dulu orang yang boleh masuk, ya!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "203abb509f17",
+      "text": "Taman dalam: yang boleh masuk hanya pemakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "ac4c35ffa4e1",
+      "text": "Tanpa tas besar: bebas masuk. Yang lain wajib bawa helm dan gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "9e3d01abc8e5",
+      "text": "Tiket saja belum cukup. Pengunjung juga wajib memakai gelang.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "71d091141fb8",
+      "text": "Tiket wajib. Selain itu, bawa helm atau senter.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "f9efca16d10b",
+      "text": "Untuk orang ini, pintunya sudah benar. Cari yang lain!",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "697b502a270c",
+      "text": "Yang punya tiket boleh masuk. Pembawa helm juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
+      ]
+    },
+    {
+      "key": "6f2df57165a7",
+      "text": "Yang punya tiket boleh masuk. Pemilik kartu anggota juga boleh.",
+      "scope": "gerbang-logika",
+      "voice": "gadis",
+      "games": [
+        "gerbang-logika"
       ]
     },
     {

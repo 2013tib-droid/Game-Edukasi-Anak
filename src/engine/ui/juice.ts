@@ -61,6 +61,8 @@ const POP_SELECTOR = [
   '.nd-row',
   '.nd-source',
   '.nd-word',
+  '.gl-visitor',
+  '.gl-card',
   '.td-key',
   '.td-card',
   '.td-go',
