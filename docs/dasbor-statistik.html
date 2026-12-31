@@ -139,6 +139,11 @@ code { font-size: 13px; background: var(--chip); padding: 1px 6px; border-radius
         <div class="funnel" id="funnel"></div>
         <p class="small muted" style="margin:0">Landing & coba gratis tidak tercatat per kelompok. Aktivasi bisa melebihi bayar: kode yang dibeli bulan lalu, atau kode uji, ditukar bulan ini.</p>
       </section>
+      <section class="card" aria-labelledby="h-gembok">
+        <div class="card-head"><h2 id="h-gembok">Layar gembok</h2><span class="small muted">browser per hari</span></div>
+        <div class="tablewrap"><table id="lockTable"></table></div>
+        <p class="small muted" style="margin:0">Persen dari tahap sebelumnya. Pembeli lama yang sedang tidak masuk akun ikut terhitung di "Terlihat". Angka "Klik beli" di corong dan per kelompok sudah termasuk klik dari sini.</p>
+      </section>
       <section class="card" aria-labelledby="h-kel">
         <h2 id="h-kel">Per kelompok</h2>
         <div class="tablewrap"><table id="groupsTable"></table></div>
@@ -230,10 +235,10 @@ function derive(s) {
   const e = s.peristiwa, g = (k) => e[k] ?? 0;
   const per = {};
   for (const k of Object.keys(GROUPS)) {
-    per[k] = { beli: g('landing_buy_' + k), bayar: g('mayar_paid_' + k), aktif: g('redeem_ok_' + k) };
+    per[k] = { beli: g('landing_buy_' + k) + g('gembok_beli_' + k), lihat: g('gembok_lihat_' + k), ortu: g('gembok_ortu_' + k), beliGembok: g('gembok_beli_' + k), bayar: g('mayar_paid_' + k), aktif: g('redeem_ok_' + k) };
     per[k].pendapatan = per[k].bayar * (prices[k] || 0);
   }
-  const beli = Object.keys(e).filter((k) => k.startsWith('landing_buy_')).reduce((a, k) => a + e[k], 0);
+  const beli = Object.keys(e).filter((k) => /^(landing_buy|gembok_beli)_/.test(k)).reduce((a, k) => a + e[k], 0);
   const bayarGrup = Object.values(per).reduce((a, x) => a + x.bayar, 0);
   return {
     view: g('landing_view'), coba: g('landing_main_click'), beli, bayar: g('mayar_paid'), aktif: g('redeem_ok'),
@@ -289,6 +294,9 @@ function render() {
   if (d.bayarLain) gRows.push(`<tr class="sub"><td class="g g-lain">Tanpa kelompok</td><td class="r">—</td><td class="r num">${fmt(d.bayarLain)}</td><td class="r">—</td><td class="r muted">tidak dihitung</td></tr>`);
   gRows.push(`<tr><td><strong>Total</strong></td><td class="r num"><strong>${fmt(d.beli)}</strong></td><td class="r num"><strong>${fmt(d.bayar)}</strong></td><td class="r num"><strong>${fmt(d.aktif)}</strong></td><td class="r num"><strong>${rp(d.pendapatan)}</strong></td></tr>`);
   $('#groupsTable').innerHTML = `<thead><tr><th>Kelompok</th><th class="r">Klik beli</th><th class="r">Bayar</th><th class="r">Aktif</th><th class="r">Pendapatan</th></tr></thead><tbody>${gRows.join('')}</tbody>`;
+  const lock = Object.entries(GROUPS).map(([k, name]) => [name, d.per[k], k]);
+  $('#lockTable').innerHTML = `<thead><tr><th>Kelompok</th><th class="r">Terlihat</th><th class="r">Lolos gerbang</th><th class="r">Klik beli</th></tr></thead><tbody>${lock.map(([name, x, k]) =>
+    `<tr><td class="g g-${k}">${name}</td><td class="r num">${fmt(x.lihat)}</td><td class="r num">${fmt(x.ortu)}<span class="muted small"> · ${pct(x.ortu, x.lihat)}</span></td><td class="r num">${fmt(x.beliGembok)}<span class="muted small"> · ${pct(x.beliGembok, x.ortu)}</span></td></tr>`).join('')}</tbody>`;
   if (!$('#prices').dataset.done) {
     $('#prices').innerHTML = '<span class="small muted">Harga per kelompok:</span>' + Object.entries(GROUPS).map(([k, n]) => `<label for="price-${k}">${k.toUpperCase()} <input type="number" id="price-${k}" data-g="${k}" min="0" step="1000" value="${prices[k]}"></label>`).join('');
     $('#prices').dataset.done = '1';
