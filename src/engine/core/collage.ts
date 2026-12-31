@@ -9,6 +9,7 @@
  * (matahari di atas langit), dan engine hanya menghitung bagian yang benar-
  * benar terlihat saat menilai sudah tertutup atau belum.
  */
+import { seeded } from '@/engine/core/random';
 import type { PaintColor } from '@/engine/core/paint';
 import { PAINT_HEX, paintName } from '@/engine/core/paint';
 
@@ -344,17 +345,8 @@ export const MONTAGE: Record<MontageScene, MontagePiece[]> = {
 
 /* ---------- acak tetap ---------- */
 
-/** Bilangan acak 0..1 yang SELALU sama untuk benih yang sama (mulberry32). */
-export function seeded(seed: number): () => number {
-  let a = seed >>> 0;
-  return () => {
-    a = (a + 0x6d2b79f5) >>> 0;
-    let t = a;
-    t = Math.imul(t ^ (t >>> 15), t | 1);
-    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
-    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-  };
-}
+// Pengacak acak-tetap dipindah ke `random.ts` (dipakai juga `catchFall.ts`).
+export { seeded };
 
 /** Sobekan kertas: poligon bergerigi di sekitar (0,0) berjari-jari ±r. */
 export function tornPath(r: number, seed: number): string {

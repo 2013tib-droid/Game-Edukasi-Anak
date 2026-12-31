@@ -1,4 +1,7 @@
 /**
+ * Nada pendek yang WAJIB terdengar: percobaan Lab Cahaya & Bunyi, dan sejak
+ * 2026-12-31 bunyi tangkapan Tangkap Buah (`tangkap` · `boing` · `kerlip`).
+ *
  * Nada percobaan (Lab Cahaya & Bunyi): gelas yang diketuk, karet yang dipetik,
  * gendang yang dipukul. Di game itu BUNYI-nya adalah isi pelajarannya — anak
  * mendengar sendiri bahwa gelas berisi banyak air bernada rendah — jadi nadanya
@@ -15,7 +18,15 @@
 import { audioContext } from './sound';
 import { wavBlob } from './tune';
 
-export type ToneKind = 'gelas' | 'karet' | 'gendang';
+export type ToneKind =
+  | 'gelas'
+  | 'karet'
+  | 'gendang'
+  // Tangkap Buah: buah masuk keranjang ("tok" kayu bernada), buah yang
+  // bukan pesanan memantul ("boing"), dan buah emas / kupu-kupu (kerlip naik).
+  | 'tangkap'
+  | 'boing'
+  | 'kerlip';
 
 export interface ToneSpec {
   kind: ToneKind;
@@ -26,7 +37,7 @@ export interface ToneSpec {
 
 const RATE = 44100;
 
-const DUR: Record<ToneKind, number> = { gelas: 1.5, karet: 1.1, gendang: 0.7 };
+const DUR: Record<ToneKind, number> = { gelas: 1.5, karet: 1.1, gendang: 0.7, tangkap: 0.45, boing: 0.5, kerlip: 0.9 };
 
 const key = (s: ToneSpec) => `${s.kind}:${Math.round(s.hz)}:${Math.round((s.gain ?? 1) * 10)}`;
 
@@ -40,18 +51,19 @@ function schedule(ac: BaseAudioContext, s: ToneSpec): { stop: () => void } {
   const nodes: AudioScheduledSourceNode[] = [];
   const dur = DUR[s.kind] * (0.55 + 0.45 * g);
 
-  const osc = (type: OscillatorType, hz: number, peak: number, decay: number, from?: number) => {
+  const osc = (type: OscillatorType, hz: number, peak: number, decay: number, from?: number, at = 0) => {
+    const t0 = now + at;
     const o = ac.createOscillator();
     const env = ac.createGain();
     o.type = type;
-    o.frequency.setValueAtTime(from ?? hz, now);
-    if (from) o.frequency.exponentialRampToValueAtTime(hz, now + 0.08);
-    env.gain.setValueAtTime(0.0001, now);
-    env.gain.exponentialRampToValueAtTime(peak, now + 0.006);
-    env.gain.exponentialRampToValueAtTime(0.0001, now + decay);
+    o.frequency.setValueAtTime(from ?? hz, t0);
+    if (from) o.frequency.exponentialRampToValueAtTime(hz, t0 + (s.kind === 'boing' ? 0.2 : 0.08));
+    env.gain.setValueAtTime(0.0001, t0);
+    env.gain.exponentialRampToValueAtTime(peak, t0 + 0.006);
+    env.gain.exponentialRampToValueAtTime(0.0001, t0 + decay);
     o.connect(env).connect(out);
-    o.start(now);
-    o.stop(now + decay + 0.05);
+    o.start(t0);
+    o.stop(t0 + decay + 0.05);
     nodes.push(o);
     return o;
   };
@@ -65,6 +77,18 @@ function schedule(ac: BaseAudioContext, s: ToneSpec): { stop: () => void } {
     // Karet: segitiga + sedikit nada atas, padam sedang. Lembut di speaker HP.
     osc('triangle', s.hz, 0.34, dur);
     osc('sine', s.hz * 2, 0.08, dur * 0.6);
+  } else if (s.kind === 'tangkap') {
+    // Tangkapan: marimba kecil — bulat, pendek, ramah di speaker HP.
+    osc('sine', s.hz, 0.36, dur);
+    osc('sine', s.hz * 3.9, 0.06, 0.07);
+    osc('triangle', s.hz * 0.5, 0.1, dur * 0.5);
+  } else if (s.kind === 'boing') {
+    // Boing: nada yang meluncur naik — lucu, bukan bunyi salah.
+    osc('triangle', s.hz * 2.1, 0.26, dur * 0.8, s.hz);
+    osc('sine', s.hz * 1.05, 0.16, dur * 0.6, s.hz * 0.6);
+  } else if (s.kind === 'kerlip') {
+    // Kerlip: tiga nada naik beruntun.
+    [1, 1.25, 1.5, 2].forEach((k, i) => osc('sine', s.hz * k, 0.2, 0.42, undefined, i * 0.09));
   } else {
     // Gendang: nada turun cepat + desis pukulan.
     osc('sine', s.hz, 0.5, dur, s.hz * 1.9);
