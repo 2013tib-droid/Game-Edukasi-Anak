@@ -1,8 +1,12 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #79 — game baru Kapal Penjelajah, SD Kelas 5 & 6 (72 baris baru, semuanya
+scope kapal-penjelajah; nol baris lama berubah atau pindah scope).
+only: kapal-penjelajah
+
 render #78 — game baru Robot Gudang, SD Kelas 5 & 6 (50 baris baru, semuanya
 scope robot-gudang; nol baris lama berubah atau pindah scope).
-only: robot-gudang
+(perintah only milik #78 dihapus)
 
 render #77 — game baru Racik Rasa, SD Kelas 5 & 6 (48 baris baru, semuanya
 scope racik-rasa; nol baris lama berubah atau pindah scope).

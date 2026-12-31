@@ -107,6 +107,11 @@ jobs:
       - name: Periksa soal robot gudang
         run: node scripts/check-depot-levels.mjs
 
+      # Kapal Penjelajah: titik, cermin, dan titik belok dihitung ulang dengan
+      # menjelajah petanya; narasinya dibaca ulang jadi langkah dan harus sampai.
+      - name: Periksa soal kapal penjelajah
+        run: node scripts/check-sea-levels.mjs
+
       # Racik Rasa: tiap soal punya tepat satu jawaban menurut hitungan
       # terpisah, pengecohnya tidak senilai, takaran bulat & muat di layar,
       # warna racikan senilai persis sama, dan narasi pendek tanpa angka.

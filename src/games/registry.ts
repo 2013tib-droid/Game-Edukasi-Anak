@@ -725,6 +725,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'robot-depot',
     load: () => import('@/games/sd3/robot-gudang'),
   },
+  {
+    // Peta berpetak, titik koordinat & bilangan negatif (template `sea-chart`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'kapal-penjelajah',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Kapal Penjelajah',
+    emoji: '🚢',
+    draft: true,
+    template: 'sea-chart',
+    load: () => import('@/games/sd3/kapal-penjelajah'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */
