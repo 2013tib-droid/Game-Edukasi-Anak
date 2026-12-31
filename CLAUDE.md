@@ -162,9 +162,9 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
 
 ## Status Pengerjaan
 
-- **Tulis Angka & Tulis Huruf: tiap angka/huruf ditulis 2 kali, bukan 3** (2026-12-31, pemilik dari tangkapan layar di HP: *"2x aja jangan 3x kelamaan"*). `repeat: 2` di `tulis-angka.ts` & `tulis-huruf.ts` (yang kedua disetujui pemilik di hari yang sama), jadi satu sesi 5 × 2 = 10 tulisan (dulu 15). Bintang, id level & narasi tidak berubah. Teruji headless 360×640, keduanya satu sesi penuh. **Belum ter-deploy ke produksi.**
+- **Tulis Angka & Tulis Huruf: tiap angka/huruf ditulis 2 kali, bukan 3** (2026-12-31, pemilik dari tangkapan layar di HP: *"2x aja jangan 3x kelamaan"*). `repeat: 2` di `tulis-angka.ts` & `tulis-huruf.ts` (yang kedua disetujui pemilik di hari yang sama), jadi satu sesi 5 × 2 = 10 tulisan (dulu 15). Bintang, id level & narasi tidak berubah. Teruji headless 360×640, keduanya satu sesi penuh. **SUDAH TER-DEPLOY 2026-12-31** (backend run 52888734690, lalu web run 52889035522, dari commit `main` `47c3e94`; Tangkap Buah yang masuk `main` sesudahnya TIDAK ikut).
 
-- **Statistik layar gembok + narasinya** (2026-12-31, permintaan pemilik: *"kerjain statistik gembok sama narasinya"*). **Belum ter-deploy ke produksi.**
+- **Statistik layar gembok + narasinya** (2026-12-31, permintaan pemilik: *"kerjain statistik gembok sama narasinya"*). **SUDAH TER-DEPLOY 2026-12-31** (backend run 52888734690, lalu web run 52889035522, dari commit `main` `47c3e94`; Tangkap Buah yang masuk `main` sesudahnya TIDAK ikut).
   - **`countLock(step, group)` di `src/portal/stats.ts`** mengirim `gembok_lihat_<kelompok>` (layar tampil) → `gembok_ortu_<kelompok>` (gerbang lolos) → `gembok_beli_<kelompok>` ("Beli Sekarang" diketuk) lewat `catatStat`. Per KELOMPOK, bukan per game; sekali per browser per hari per tahap; tanpa id/cookie. Kelompok baru yang dijual wajib ditambah di `ALLOWED_EVENTS` functions.
   - Ini **pengecualian kedua** dari larangan penghitung di area anak (yang pertama `countFreePlay`). Kebijakan Privasi diubah di commit yang sama (berlaku 31 Desember 2026).
   - **Build penguji tidak dihitung** (`TEST_TOGGLE_ALLOWED`), karena memakai Firebase produksi. Jadi angkanya tidak bisa dicoba dari link development.
@@ -172,7 +172,7 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
   - Dasbor (`docs/dasbor-statistik.html`): kartu baru "Layar gembok", dan "Klik beli" sekarang = landing + gembok. `statistik-game.mjs` tidak perlu diubah (peristiwanya ikut di tabel ketiga & JSON).
   - **Urutan rilis: Deploy backend (`functions`) DULU, baru Deploy web.** Terbalik = peristiwanya dibuang server, dan browser itu baru mengirim lagi besok.
   - Narasi: `LOCK_LINE` (1 baris, scope `engine`) → render #71 `only: engine`.
-  - Teruji headless di build RILIS (`sendBeacon` disadap) 360×640 untuk `tk`/`sd1`/`sd2`: tiap tahap terkirim sekali, jawaban gerbang salah tidak dihitung, klik kedua & muat ulang tidak menambah, nol error halaman; Hutan Hewan (gratis) tidak bergembok. BELUM diuji ke server sungguhan maupun di HP asli.
+  - Teruji headless di build RILIS (`sendBeacon` disadap) 360×640 untuk `tk`/`sd1`/`sd2`: tiap tahap terkirim sekali, jawaban gerbang salah tidak dihitung, klik kedua & muat ulang tidak menambah, nol error halaman; Hutan Hewan (gratis) tidak bergembok. Suara dan tampilannya sudah dicek pemilik di HP (2026-12-31). Angka di server sungguhan BELUM dilihat.
 
 - **Gerbang orang tua di tombol "Orang Tua"/"Akun" dan lonceng** (2026-12-29, permintaan pemilik "Pasang gerbang lainnya"; temuan evaluasi poin 1). **SUDAH TER-DEPLOY 2026-12-29** (Deploy web run 52486306115, `main` `f2c4c24`).
   - `TopBar`: tombol akun sekarang `<button>` (bukan `<Link>`) yang membuka `ParentGate`; sesudah lolos baru `navigate()` ke `/masuk` atau `/aktivasi`. Berlaku di landing & portal (keduanya memakai `TopBar`).
