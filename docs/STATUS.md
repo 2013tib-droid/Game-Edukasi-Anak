@@ -26,6 +26,7 @@
 
 - Masa refund 7 hari di halaman Ketentuan masih usulan.
 - 3 ide game dari referensi: `docs/rencana-referensi-3-game.md`. **Jangan mulai sebelum pemilik bilang "kerjakan".**
+- **16 game SD Kelas 5 & 6 (`sd3`)**: `docs/rencana-game-sd-kelas-5-6.md`, belum satu pun dibuat (akan dikerjakan sesi lain). Tanya dulu keputusan di bagian 6 (kurikulum acuan, mapel Koding & Logika, game gratis, urutan) dan cocokkan materinya dengan dokumen resmi. Kota Kubus & Robot Gudang bertumpang tindih dengan Lipat Kubus & Misi Robot di bawah.
 - Ditunda: Misi Robot, Lipat Kubus. Jelajah Kampung (IPAS) belum dibuat, sebagian isinya sudah jadi Kurir Kompas: tanya dulu.
 - Waktu Tepat: kalender & konversi hari–minggu belum dibuat.
 - `firebase-functions` versi lama; naik versi = perubahan tersendiri.
