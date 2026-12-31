@@ -1,12 +1,13 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #73 — Mandi Busa, game TK baru (9 baris baru, semuanya scope mandi-busa).
+only: mandi-busa
+
 render #72 — game baru "Tangkap Buah" (16 baris baru, semuanya scope
 tangkap-buah; nol baris lama berubah atau pindah scope).
-only: tangkap-buah
 
 render #71 — layar gembok: "Game ini bagian dari versi lengkap…" (1 baris
 baru, scope engine).
-only: engine
 
 render #70 — Kurir Kompas: "mawar angin" → "kompas" dan "legenda" →
 "keterangan peta" (5 baris baru, scope kurir-kompas).
