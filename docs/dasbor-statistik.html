@@ -7,18 +7,18 @@
 /* Layout: one column on phones. Month bar → KPI strip → funnel (total + per kelompok) → games per kelompok → free games → month-to-month table. */
 :root {
   --bg: #fbf8ef; --panel: #ffffff; --line: #ebe3cc; --fg: #2d2618; --muted: #776b52; --chip: #f3ecd8;
-  --accent: #b4540f; --tk: #d98a06; --sd1: #3a6fb4; --sd2: #2f8f6d; --play: #8a7a5c;
+  --accent: #b4540f; --tk: #d98a06; --sd1: #3a6fb4; --sd2: #2f8f6d; --sd3: #2b8f87; --play: #8a7a5c;
   --ok: #1f8a4c; --warn: #a96a12; --bad: #c2372b;
   --display: "Fredoka", "Trebuchet MS", system-ui, sans-serif;
   --body: "Nunito Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
   --bg: #1a1710; --panel: #24201a; --line: #3a3326; --fg: #f1ead8; --muted: #b1a584; --chip: #2f2a20;
-  --accent: #f0a05a; --tk: #f2b544; --sd1: #7aa7e6; --sd2: #5cc9a0; --play: #b3a383;
+  --accent: #f0a05a; --tk: #f2b544; --sd1: #7aa7e6; --sd2: #5cc9a0; --sd3: #63c7c0; --play: #b3a383;
   --ok: #5cc98a; --warn: #e3b35c; --bad: #ef7d70; color-scheme: dark } }
 :root[data-theme="dark"] {
   --bg: #1a1710; --panel: #24201a; --line: #3a3326; --fg: #f1ead8; --muted: #b1a584; --chip: #2f2a20;
-  --accent: #f0a05a; --tk: #f2b544; --sd1: #7aa7e6; --sd2: #5cc9a0; --play: #b3a383;
+  --accent: #f0a05a; --tk: #f2b544; --sd1: #7aa7e6; --sd2: #5cc9a0; --sd3: #63c7c0; --play: #b3a383;
   --ok: #5cc98a; --warn: #e3b35c; --bad: #ef7d70; color-scheme: dark }
 body { background: var(--bg); color: var(--fg); font-family: var(--body); font-size: 15px; line-height: 1.5; }
 .wrap { max-width: 1040px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); padding-block: 20px 48px; display: grid; gap: 18px; }
@@ -193,8 +193,8 @@ code { font-size: 13px; background: var(--chip); padding: 1px 6px; border-radius
 
 <script>
 // Titles from src/games/registry.ts (2026-12-31). A game not listed here shows its id.
-const GAMES = {"hutan-hewan":["tk","Hutan Hewan"],"taman-huruf":["tk","Taman Huruf"],"labirin-warna":["tk","Labirin Warna"],"pasar-buah":["tk","Pasar Buah"],"kenal-huruf":["tk","Kenal Huruf"],"tulis-angka":["tk","Tulis Angka"],"jalan-kendaraan":["tk","Jalan Kendaraan"],"kartu-kembar":["tk","Kartu Kembar"],"puzzle-gambar":["tk","Puzzle Gambar"],"anggota-tubuh":["tk","Anggota Tubuh"],"kode-kelinci":["tk","Kode Kelinci"],"petak-ajaib":["tk","Cari Jagung"],"cari-beda":["tk","Cari Beda"],"taman-labirin":["tk","Taman Labirin"],"wajah-perasaan":["tk","Wajah Perasaan"],"mandi-busa":["tk","Mandi Busa"],"labirin-hujan":["sd1","Labirin Hujan"],"timbangan-seimbang":["sd1","Timbangan Seimbang"],"tangkap-buah":["sd1","Tangkap Buah"],"kurir-kompas":["sd2","Kurir Kompas"],"bengkel-gerabah":["sd2","Bengkel Gerabah"],"tulis-huruf":["sd1","Tulis Huruf"],"rute-kendaraan":["sd1","Rute Kendaraan"],"misi-kode":["sd1","Misi Kode"],"kode-warna":["sd1","Panah Warna"],"teliti-gambar":["sd1","Teliti Gambar"],"hitung-hebat":["sd1","Hitung Hebat"],"suku-kata":["sd1","Suku Kata"],"ejaan-jitu":["sd1","Ejaan Jitu"],"tangga-membaca":["sd1","Tangga Membaca"],"pasangan-pintar":["sd1","Pasangan Pintar"],"jam-pintar":["sd1","Jam Pintar"],"pasang-kata":["sd1","Pasang Kata"],"pola-pintar":["sd1","Pola Pintar"],"cerita-kancil":["sd1","Baca Cerita"],"istana-bilangan":["sd2","Istana Bilangan"],"kebun-ilmu":["sd2","Kebun Ilmu"],"kapten-kata":["sd2","Bahasa Inggris"],"sahabat-bumi":["sd2","Sahabat Bumi"],"lab-cahaya-bunyi":["sd2","Lab Cahaya & Bunyi"],"mata-jeli":["sd2","Mata Jeli"],"toko-kembalian":["sd2","Toko Kembalian"],"ukur-yuk":["sd2","Ukur Yuk"],"detektif-data":["sd2","Detektif Data"],"waktu-tepat":["sd2","Waktu Tepat"],"perisai-garuda":["sd2","Perisai Garuda"],"susun-kalimat":["sd2","Susun Kalimat"],"kali-kilat":["sd2","Kali Kilat"],"lompat-katak":["sd2","Lompat Katak"],"bagi-kue":["sd2","Bagi Kue"],"detektif-bacaan":["sd2","Detektif Bacaan"],"sanggar-warna":["sd2","Sanggar Warna"],"studio-kolase":["sd2","Studio Kolase"]};
-const FREE = ['hutan-hewan', 'tulis-huruf', 'toko-kembalian', 'kebun-ilmu']; // FREE_GAME_IDS in src/data/access.ts
+const GAMES = {"hutan-hewan":["tk","Hutan Hewan"],"taman-huruf":["tk","Taman Huruf"],"labirin-warna":["tk","Labirin Warna"],"pasar-buah":["tk","Pasar Buah"],"kenal-huruf":["tk","Kenal Huruf"],"tulis-angka":["tk","Tulis Angka"],"jalan-kendaraan":["tk","Jalan Kendaraan"],"kartu-kembar":["tk","Kartu Kembar"],"puzzle-gambar":["tk","Puzzle Gambar"],"anggota-tubuh":["tk","Anggota Tubuh"],"kode-kelinci":["tk","Kode Kelinci"],"petak-ajaib":["tk","Cari Jagung"],"cari-beda":["tk","Cari Beda"],"taman-labirin":["tk","Taman Labirin"],"wajah-perasaan":["tk","Wajah Perasaan"],"mandi-busa":["tk","Mandi Busa"],"labirin-hujan":["sd1","Labirin Hujan"],"timbangan-seimbang":["sd1","Timbangan Seimbang"],"tangkap-buah":["sd1","Tangkap Buah"],"kurir-kompas":["sd2","Kurir Kompas"],"bengkel-gerabah":["sd2","Bengkel Gerabah"],"tulis-huruf":["sd1","Tulis Huruf"],"rute-kendaraan":["sd1","Rute Kendaraan"],"misi-kode":["sd1","Misi Kode"],"kode-warna":["sd1","Panah Warna"],"teliti-gambar":["sd1","Teliti Gambar"],"hitung-hebat":["sd1","Hitung Hebat"],"suku-kata":["sd1","Suku Kata"],"ejaan-jitu":["sd1","Ejaan Jitu"],"tangga-membaca":["sd1","Tangga Membaca"],"pasangan-pintar":["sd1","Pasangan Pintar"],"jam-pintar":["sd1","Jam Pintar"],"pasang-kata":["sd1","Pasang Kata"],"pola-pintar":["sd1","Pola Pintar"],"cerita-kancil":["sd1","Baca Cerita"],"istana-bilangan":["sd2","Istana Bilangan"],"kebun-ilmu":["sd2","Kebun Ilmu"],"kapten-kata":["sd2","Bahasa Inggris"],"sahabat-bumi":["sd2","Sahabat Bumi"],"lab-cahaya-bunyi":["sd2","Lab Cahaya & Bunyi"],"mata-jeli":["sd2","Mata Jeli"],"toko-kembalian":["sd2","Toko Kembalian"],"ukur-yuk":["sd2","Ukur Yuk"],"detektif-data":["sd2","Detektif Data"],"waktu-tepat":["sd2","Waktu Tepat"],"perisai-garuda":["sd2","Perisai Garuda"],"susun-kalimat":["sd2","Susun Kalimat"],"kali-kilat":["sd2","Kali Kilat"],"lompat-katak":["sd2","Lompat Katak"],"bagi-kue":["sd2","Bagi Kue"],"detektif-bacaan":["sd2","Detektif Bacaan"],"sanggar-warna":["sd2","Sanggar Warna"],"studio-kolase":["sd2","Studio Kolase"],"kotak-misteri":["sd3","Kotak Misteri"],"bengkel-listrik":["sd3","Bengkel Listrik"]};
+const FREE = ['hutan-hewan', 'tulis-huruf', 'toko-kembalian', 'kebun-ilmu', 'kotak-misteri']; // FREE_GAME_IDS in src/data/access.ts
 const GROUPS = { tk: 'Playgroup dan TK', sd1: 'SD Kelas 1 & 2', sd2: 'SD Kelas 3 & 4' };
 const DEFAULT_PRICES = { tk: 19000, sd1: 29000, sd2: 39000 };
 const MONTH_NAMES = ['Januari','Februari','Maret','April','Mei','Juni','Juli','Agustus','September','Oktober','November','Desember'];
@@ -317,10 +317,10 @@ function render() {
   const prevAcc = p ? Object.fromEntries(months[p].akun.game.map((r) => [r.game, r])) : null;
   const byGroup = {};
   acc.forEach((r) => (byGroup[groupOfGame(r.game)] ??= []).push(r));
-  const order = ['tk', 'sd1', 'sd2', 'lain'];
+  const order = ['tk', 'sd1', 'sd2', 'sd3', 'lain'];
   $('#games').innerHTML = acc.length ? order.filter((k) => byGroup[k]).map((k) => {
     const rows = byGroup[k].sort((a, b) => b.akunMain - a.akunMain || b.hariTamat - a.hariTamat);
-    return `<div class="card" style="padding:12px 14px;gap:4px"><h3 class="g g-${k}" style="color:var(--${k === 'lain' ? 'muted' : k})">${GROUPS[k] || 'Game lain'}</h3>${rows.map((r) => {
+    return `<div class="card" style="padding:12px 14px;gap:4px"><h3 class="g g-${k}" style="color:var(--${k === 'lain' ? 'muted' : k})">${GROUPS[k] || (k === 'sd3' ? 'SD Kelas 5 & 6' : 'Game lain')}</h3>${rows.map((r) => {
       const flag = r.akunMain >= 3 && r.hariTamat === 0 ? '<span class="tag belum">belum pernah ditamatkan</span>'
         : r.akunMain >= 5 && r.hariTamat / r.akunMain < 0.25 ? '<span class="tag jarang">jarang ditamatkan</span>' : '';
       const pr = prevAcc?.[r.game];

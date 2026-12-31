@@ -111,6 +111,7 @@ const mod = await load(
     `\nexport { COMPASS_LINES } from ${JSON.stringify(path.resolve('src/engine/core/compass.ts').split(path.sep).join('/'))};` +
     `\nexport { bathLines } from ${JSON.stringify(path.resolve('src/engine/core/bath.ts').split(path.sep).join('/'))};` +
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
+    `\nexport { MYSTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/mystery.ts').split(path.sep).join('/'))};` +
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
@@ -280,6 +281,20 @@ for (const config of mod.configs) {
         }
         if (st.mode === 'fewest') add(L.tooMany, config.id, voice);
         if (st.mode === 'equation') add(L.pick, config.id, voice);
+      }
+      continue;
+    }
+
+    // mystery-box (Kotak Misteri): the prompt changes once the box stands alone,
+    // and each kind of wrong move says why (MYSTERY_LINES — the SAME object the
+    // template uses). Later steps' sentences come through `steps[].say`.
+    if ((level.template ?? config.template) === 'mystery-box') {
+      const L = mod.MYSTERY_LINES;
+      for (const st of level.data.steps) {
+        if (st.mode !== 'fill') add(L.tilt, config.id, voice);
+        if (st.mode === 'ops') for (const line of [L.idle, L.fill]) add(line, config.id, voice);
+        if (st.mode !== 'pair') add(L.wrongFill, config.id, voice);
+        if (st.story) add(L.matched, config.id, voice);
       }
       continue;
     }

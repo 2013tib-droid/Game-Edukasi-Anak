@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2409,
-  "chars": 102328,
+  "count": 2430,
+  "chars": 103478,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -12214,6 +12214,195 @@
       "voice": "gadis",
       "games": [
         "kode-warna"
+      ]
+    },
+    {
+      "key": "064cf874f3f4",
+      "text": "Ada dua kotak kembar dan enam jeruk. Semua jeruk ada lima puluh.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "c5367b5c73a6",
+      "text": "Ada empat kotak kembar dan enam telur. Semua telur ada lima puluh.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "8bbbef4945ed",
+      "text": "Ada empat kotak kembar dan tiga bola. Semua bola ada tiga puluh satu.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "61dd31d57709",
+      "text": "Ada tiga kotak kembar dan empat pensil. Semua pensil ada empat puluh.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "ee81f8ceaf82",
+      "text": "Ada tiga kotak kembar dan lima roti. Semua roti ada lima puluh tiga.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "86646b400f3f",
+      "text": "Ada tiga kotak kembar dan tujuh apel. Semua apel ada lima puluh dua.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "574bb0d63c8a",
+      "text": "Ambil balok yang sama dari kedua sisi, sampai kotaknya sendirian!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "6bf8c3bead57",
+      "text": "Berapa isi satu kotak?",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "08c2e9b653b0",
+      "text": "Cocok! Sekarang cari isi satu kotak.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "09dcfe0f5241",
+      "text": "Kotak ada di kedua sisi. Ambil yang sama dari kedua sisi!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "26f101c23c66",
+      "text": "Kotak biru sudah ketemu. Sekarang, buka kotak merah!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "ba861567cc71",
+      "text": "Kotaknya harus sendirian. Berapa yang diambil dari kedua sisi?",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "856f8dbfb761",
+      "text": "Kotaknya sekarang ditulis dengan huruf. Buat hurufnya sendirian!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "db5429aa64f9",
+      "text": "Masih seimbang, tapi kotaknya belum sendirian.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "96dcb66daad4",
+      "text": "Miring! Ambil yang sama dari kedua sisi.",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "bca22b1da5a7",
+      "text": "Misi besar! Buka brankasnya, mulai dari kotak biru!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "6769d524e290",
+      "text": "Pilih kebalikannya supaya kotaknya kembali seperti semula!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "44f0a8cdc16f",
+      "text": "Semua kotak isinya sama. Berapa isi satu kotak?",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "3a387ae1e53f",
+      "text": "Singkirkan angkanya dulu, baru cari isi satu kotak!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "0a92cab26cfe",
+      "text": "Timbangannya miring. Coba angka yang lain!",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
+      ]
+    },
+    {
+      "key": "1edddf66a8f5",
+      "text": "Tinggal satu angka lagi. Berapa isi satu kotak hijau?",
+      "scope": "kotak-misteri",
+      "voice": "gadis",
+      "games": [
+        "kotak-misteri"
       ]
     },
     {

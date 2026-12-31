@@ -48,12 +48,17 @@ export type LockMode = 'buka' | 'kunci';
  *
  * `kebun-ilmu` = demo KEDUA `sd2` (keputusan pemilik 2026-10-17): IPAS, jadi
  * calon pembeli SD 3 & 4 melihat lebih dari sekadar matematika.
+ *
+ * `kotak-misteri` = demo `sd3` (keputusan pemilik 2026-12-31): matematika,
+ * cara mainnya beda dari demo kelompok lain. Masih `draft` di registry, jadi
+ * belum tampil di situs pembeli.
  */
 export const FREE_GAME_IDS: readonly string[] = [
   'hutan-hewan',
   'tulis-huruf',
   'toko-kembalian',
   'kebun-ilmu',
+  'kotak-misteri',
 ];
 
 const envMode = import.meta.env.VITE_LOCK_MODE as string | undefined;

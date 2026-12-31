@@ -4,8 +4,9 @@ Disusun 2026-12-31. Permintaan pemilik: *"bikin game-nya berdasarkan kurikulum
 internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
-> **STATUS: USULAN. Belum ada satu game pun yang dibuat.** Jangan mulai membuat
-> config, template, atau aset sebelum pemilik memilih (bagian 6).
+> **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
+> Misteri) dan game 2 (Bengkel Listrik) sudah dibuat, masih `draft`.** 14 game lain belum: ajukan rancangan
+> levelnya dulu, baru mulai.
 
 ---
 
@@ -51,11 +52,32 @@ tiap game bertolak dari masalah nyata.
 volume, koordinat.** Itu inti kelompok ini. KPK & FPB tetap masuk karena ada di
 Fase C dan dicari orang tua di sini.
 
+#### Koreksi sesudah CP resmi dibuka (2026-12-31)
+
+Lampiran Keputusan BSKAP 046/H/KR/2025 sudah dibaca untuk Matematika Fase B–D. Kolom
+"Kurikulum Merdeka" di atas ternyata terlalu longgar. Yang tertulis di sana:
+
+| Topik | Fase C (kelas 5–6) | Akibatnya |
+|---|---|---|
+| Bilangan belum diketahui | ya, empat operasi sampai **1.000**; huruf & persamaan linear = **Fase D** | Kotak Misteri: huruf jadi "Tantangan" |
+| Desimal | membandingkan & mengurutkan, **satu** angka di belakang koma | Toko Diskon |
+| Persen | disebut di **Fase B**, tidak diulang di Fase C | Toko Diskon |
+| Koordinat | "peta yang menggunakan sistem berpetak"; bidang Kartesius = **Fase D** | Kapal Penjelajah: empat kuadran = pengayaan |
+| Bilangan negatif | tidak disebut; bilangan bulat = **Fase D** | Kapal Penjelajah |
+| Volume | tidak disebut; satuan baku di Fase B, rumus & luas permukaan bangun ruang di **Fase D** | Kota Kubus |
+| Jaring-jaring | "mengkonstruksi dan mengurai" kubus & balok; kata jaring-jaring baru di **Fase D** | Kota Kubus |
+| Rata-rata | **Fase D**; Fase C cuma tabel, diagram batang, piktogram & kejadian lebih/kurang mungkin | Laboratorium Peluang |
+| Pecahan, KPK & FPB, rasio satuan | ya | Racik Rasa, Irama Kembar aman |
+
+IPAS, Bahasa Indonesia, Pancasila, dan Bahasa Inggris **belum** dicocokkan. Berkas
+CP-nya: `bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSKAP-046_2025-ttg-CP.pdf`
+(terbuka dari environment "Game-Edukasi-Anak").
+
 ### Sains / IPAS
 
 | Topik | Cambridge | Singapura | Inggris (Year 5–6) | Kurikulum Merdeka |
 |---|---|---|---|---|
-| Rangkaian listrik seri & paralel | ✅ 6Pe.02 | ✅ P5 | ✅ Year 6 | ✅ kls 5: magnet & listrik |
+| Rangkaian listrik seri & paralel | ✅ 6Pe.02 | ✅ P5 (dokumen resmi dibaca) | ✅ Year 6, **hanya seri** (dokumen resmi dibaca) | 🟡 bab buku kls 5 "Magnet, Listrik…"; di cuplikan CP Fase C tidak ditemukan → pengayaan |
 | Jaring-jaring makanan, ekosistem | ✅ 6Be.01–02 | ✅ P6 | ✅ makhluk hidup & habitat | ✅ kls 5 |
 | Tubuh: napas, darah, gerak | ✅ kesehatan & penyakit | ✅ P5 | ✅ | ✅ kls 5: napas, cerna, darah; kls 6: rangka, otot, saraf |
 | Bumi, bulan, matahari | 🟡 | – | ✅ Year 5 | ✅ kls 6: bumi & antariksa |
@@ -121,7 +143,7 @@ sesi (P3), dan misi besar di level terakhir. Judul tanpa nama hewan.
 
 ### Gelombang 1: enam game, satu untuk tiap kekuatan utama
 
-**1. Kotak Misteri** · Matematika · pra-aljabar
+**1. Kotak Misteri** ✅ dibuat 2026-12-31 (`docs/riwayat/game/kotak-misteri.md`) · Matematika · pra-aljabar
 Timbangan berisi kotak tertutup dan balok angka. Anak mengambil benda yang sama
 dari kedua sisi sampai kotaknya sendirian, lalu isinya terbuka. Naik pelan-pelan
 ke lambang: `2x + 3 = 11`.
@@ -129,7 +151,7 @@ ke lambang: `2x + 3 = 11`.
 seimbang; di sini timbangannya sudah seimbang dan harus tetap seimbang.
 *Engine:* perluasan `balance-scale`. Biaya sedang.
 
-**2. Bengkel Listrik** · IPAS · rangkaian seri & paralel, saklar, penghantar
+**2. Bengkel Listrik** ✅ dibuat 2026-12-31 (`docs/riwayat/game/bengkel-listrik.md`) · IPAS · rangkaian seri & paralel, saklar, penghantar
 Anak menarik kabel antar baterai, lampu, saklar, dan motor. Lampunya menyala,
 meredup, atau padam sesuai rangkaiannya. Benda rumah diuji: menghantar atau tidak.
 Misi: menerangi satu rumah supaya satu lampu putus tidak memadamkan semuanya.
@@ -223,7 +245,8 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 ## 5. Aturan khusus `sd3`
 
 - **Batas bilangan (usulan):** sampai 1.000.000 untuk membaca bilangan, hitungan
-  sampai 100.000, sesuai Fase C. Desimal paling banyak dua angka di belakang koma.
+  sampai 100.000, sesuai Fase C. Desimal **satu** angka di belakang koma
+  (CP Fase C); dua angka hanya untuk uang/pengayaan. Bilangan yang belum diketahui: sampai 1.000.
 - **Rasa lebih besar umurnya:** warna lebih tenang, tokoh lebih sedikit, bengkel
   dan laboratorium alih-alih kebun hewan. Tetap tanpa ungu.
 - **Narasi:** soal tetap dibacakan (aturan proyek), tapi anak seumur ini sudah
@@ -237,7 +260,7 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 
 ---
 
-## 6. Keputusan yang ditunggu dari pemilik
+## 6. Keputusan pemilik (dijawab 2026-12-31: semua saran di bawah disetujui)
 
 | Pertanyaan | Saran |
 |---|---|

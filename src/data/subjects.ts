@@ -96,12 +96,13 @@ export const SUBJECT_STYLE: Record<SubjectId, SubjectStyle> = {
     pic: 'bahasa-inggris',
     look: { cover: '#33598f', ink: '#27467a', pattern: 'bintang', doodles: ['a', 'b', 'c', '?'] },
   },
-  // Khusus `sd3` (keputusan pemilik 2026-12-31). Ikon seninya belum ada.
+  // Mapel pilihan mulai kelas 5 (Permendikdasmen 13/2025); khusus `sd3`,
+  // keputusan pemilik 2026-12-31. Belum punya seni: prompt-ikon-mapel.md.
   'koding-logika': {
     title: 'Koding & Logika',
-    tag: 'Urut & pecahkan',
+    tag: 'Pikir & rancang',
     deco: '🤖',
-    look: { cover: '#2a9d8f', ink: '#1c6f66', pattern: 'kotak', doodles: ['{ }', '→', '?', '✓'] },
+    look: { cover: '#2b9c93', ink: '#1b6f68', pattern: 'kotak', doodles: ['→', '?', '✓', '↻'] },
   },
 };
 
@@ -129,7 +130,7 @@ export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>
     { id: 'pancasila', description: 'Makna sila, hak & kewajiban, budaya daerah.' },
     { id: 'seni-rupa', description: 'Gambar ruang, motif nusantara, warna & kolase.' },
     { id: 'bahasa-inggris', description: 'Daily activities, time, places, jobs & sentences.' },
-    { id: 'koding-logika', description: 'Percabangan, perulangan, aturan logika & sandi.', draft: true },
+    { id: 'koding-logika', description: 'Perintah, percabangan, perulangan & teka-teki logika.', draft: true },
   ],
 };
 

@@ -1,0 +1,441 @@
+/*
+ * Kotak Misteri (`mystery-box`). Panggung, lengan & piring memakai kelas `bs-*`
+ * dari `balance-scale.css` (diimpor lebih dulu, TIDAK diubah); di sini hanya isi
+ * piringnya, kartu, brankas, dan latarnya. Warna lebih tenang daripada kelompok
+ * lain: bengkel, bukan kebun (docs/rencana-game-sd-kelas-5-6.md bagian 5).
+ */
+
+.mb-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* Kertas gambar teknik: garis tipis di atas biru-hijau pucat. */
+  background:
+    linear-gradient(rgba(63, 111, 143, 0.09) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(90deg, rgba(63, 111, 143, 0.09) 1px, transparent 1px) 0 0 / 28px 28px,
+    linear-gradient(180deg, #d9e9ec 0%, #f3f6ef 62%, #ece3cf 100%);
+}
+
+.mb-chip {
+  padding: 2px 14px;
+  border-radius: 999px;
+  background: #c9622b;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 22px;
+}
+.mb-prompt--note {
+  background: #fff0c9;
+  color: #7a3b10;
+}
+
+/* ---------- Kalimat matematika ---------- */
+.mb-eq {
+  gap: 0.28em;
+  min-height: 44px;
+  font-size: clamp(22px, 7vw, 34px);
+}
+.mb-eq--proof {
+  background: #d9f5d3;
+  color: #1f5f24;
+}
+.mb-eq__ok {
+  color: #2e7d32;
+}
+.mb-mini {
+  display: inline-block;
+  width: 0.95em;
+  height: 0.95em;
+  border-radius: 0.2em;
+  background: var(--box);
+  box-shadow:
+    inset 0 0 0 0.09em var(--edge),
+    inset 0 0.26em 0 rgba(255, 255, 255, 0.28);
+}
+
+/* ---------- Kotak ---------- */
+.mb-box--kayu {
+  --box: #b9824a;
+  --edge: #7d5226;
+}
+.mb-box--biru {
+  --box: #3d8be0;
+  --edge: #1f5a9c;
+}
+.mb-box--merah {
+  --box: #dc5548;
+  --edge: #982d23;
+}
+.mb-box--hijau {
+  --box: #4a9e4f;
+  --edge: #276b2c;
+}
+.mb-pan {
+  --bb: min(
+    calc((41cqw - (var(--k) - 1) * 4px) / var(--k)),
+    calc((var(--bs-panh) - 40px - (var(--rows) - 1) * 4px) / var(--rows)),
+    78px
+  );
+}
+.mb-pan .bs-pan__load {
+  padding: 0;
+}
+.mb-box {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--bb);
+  height: var(--bb);
+  border-radius: calc(var(--bb) * 0.14);
+  background: var(--box);
+  box-shadow:
+    inset 0 0 0 calc(var(--bb) * 0.06) var(--edge),
+    0 2px 0 rgba(0, 0, 0, 0.18);
+  color: #fff;
+  font-weight: 900;
+  line-height: 1;
+}
+.mb-box__lid {
+  position: absolute;
+  left: -3%;
+  right: -3%;
+  top: -4%;
+  height: 24%;
+  border-radius: calc(var(--bb) * 0.1);
+  background: var(--edge);
+  transform-origin: 100% 100%;
+  transition:
+    transform 0.4s cubic-bezier(0.3, 1.5, 0.5, 1),
+    opacity 0.4s;
+}
+.mb-box__n {
+  margin-top: 16%;
+  font-size: min(calc(var(--bb) * 0.52), calc(var(--bb) * 1.35 / var(--len, 1)));
+  text-shadow: 0 1px 0 rgba(0, 0, 0, 0.35);
+}
+.mb-box--open {
+  background: #fffaf0;
+  color: #3a2e20;
+}
+.mb-box--open .mb-box__lid {
+  transform: rotate(38deg) translateY(-30%);
+  opacity: 0;
+}
+.mb-box--open .mb-box__n {
+  margin-top: 0;
+  text-shadow: none;
+}
+.mb-box--guess {
+  color: #b84a3a;
+}
+
+/* ---------- Balok & tanda "− 8" ---------- */
+.mb-weight,
+.mb-tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: var(--bb);
+  height: var(--bb);
+  border-radius: calc(var(--bb) * 0.2);
+  font-weight: 900;
+  line-height: 1;
+  white-space: nowrap;
+  padding: 0 4px;
+  font-size: min(calc(var(--bb) * 0.5), calc(41cqw / var(--k) * 1.3 / var(--len)), calc(var(--bb) * 1.35 / min(var(--len), 4)));
+}
+.mb-weight {
+  background: var(--c);
+  color: #fff;
+  box-shadow:
+    inset 0 -5px 0 rgba(0, 0, 0, 0.18),
+    0 2px 0 rgba(0, 0, 0, 0.15);
+}
+.mb-tag {
+  color: #7a3b10;
+  background: rgba(255, 250, 240, 0.9);
+  border: 3px dashed #c9622b;
+}
+.mb-pick {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+/* ---------- Kartu ---------- */
+.mb-bottom {
+  min-height: 98px;
+  justify-content: flex-end;
+}
+.mb-panel {
+  width: 100%;
+  max-width: 560px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+.mb-panel__title {
+  font-weight: 900;
+  font-size: 17px;
+  line-height: 24px;
+  color: #35505c;
+}
+.mb-cards {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.mb-card,
+.mb-eqcard {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25em;
+  min-height: 66px;
+  padding: 0 2px;
+  border: 3px solid #8fb3bf;
+  border-radius: 16px;
+  background: #fff;
+  color: #243b45;
+  font-family: inherit;
+  font-weight: 900;
+  font-size: clamp(18px, 5.9vw, 30px);
+  white-space: nowrap;
+  box-shadow: 0 3px 0 #6f97a5;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.mb-card--fill {
+  border-color: #e0b84a;
+  box-shadow: 0 3px 0 #c19830;
+}
+.mb-card--used {
+  visibility: hidden;
+}
+.mb-card--out {
+  opacity: 0.3;
+  cursor: default;
+}
+.mb-card--right {
+  background: #d9f5d3;
+  border-color: #43a047;
+  box-shadow: 0 3px 0 #2e7d32;
+}
+.mb-sentences {
+  width: 100%;
+  max-width: 440px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.mb-eqcard {
+  font-size: clamp(22px, 7vw, 32px);
+  min-height: 64px;
+}
+
+/* ---------- Meja balok yang sudah diambil ---------- */
+.mb-table {
+  --bb: 52px;
+  --k: 1;
+  width: 100%;
+  max-width: 440px;
+  min-height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 8px;
+  border-radius: 18px;
+  background: rgba(255, 250, 240, 0.85);
+  box-shadow: inset 0 -4px 0 rgba(125, 82, 38, 0.25);
+}
+.mb-table .mb-weight {
+  font-size: 26px;
+}
+.mb-table__pair {
+  display: inline-flex;
+  gap: 4px;
+}
+.mb-table__hint {
+  font-weight: 800;
+  font-size: 18px;
+  color: #35505c;
+}
+.mb-slot {
+  width: var(--bb);
+  height: var(--bb);
+  border-radius: 10px;
+  border: 3px dashed #8fb3bf;
+}
+
+/* ---------- Cerita ---------- */
+.mb-story {
+  flex: 1 1 0;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  container-type: size;
+}
+.mb-box--big {
+  --bb: min(80cqh, 60cqw, 220px);
+}
+.mb-story__pic {
+  width: 58%;
+  height: 58%;
+  margin-top: 14%;
+  object-fit: contain;
+}
+.mb-story__emoji {
+  font-size: calc(var(--bb) * 0.4);
+  margin-top: 14%;
+}
+
+/* ---------- Brankas ---------- */
+.mb-vault {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  height: calc(var(--bs-base) - 6px);
+  margin-bottom: 4px;
+  padding: 0 8px;
+  border-radius: 10px;
+  background: linear-gradient(#7b8d95, #54656d);
+  box-shadow:
+    inset 0 0 0 3px #3f4e55,
+    0 2px 0 rgba(0, 0, 0, 0.2);
+  transition: background 0.5s;
+}
+.mb-dial {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 36px;
+  border-radius: 7px;
+  background: var(--box);
+  box-shadow: inset 0 0 0 2px var(--edge);
+  color: rgba(255, 255, 255, 0.85);
+  font-weight: 900;
+  font-size: 22px;
+}
+.mb-dial--on {
+  background: #fffaf0;
+  color: var(--edge);
+  animation: mb-pop 0.4s ease;
+}
+.mb-vault--open {
+  background: linear-gradient(#ffe28a, #f0b429);
+  box-shadow:
+    inset 0 0 0 3px #b97f0c,
+    0 0 22px 6px rgba(255, 210, 90, 0.75);
+}
+
+/* ---------- Gerak ---------- */
+.mb-pulse {
+  animation: bs-pulse 0.9s ease-in-out infinite;
+}
+@keyframes mb-pop {
+  0% {
+    scale: 0.6;
+  }
+  60% {
+    scale: 1.2;
+  }
+  100% {
+    scale: 1;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mb-pulse,
+  .mb-dial--on {
+    animation: none;
+  }
+  .mb-pulse {
+    outline: 4px solid #43a047;
+    border-radius: 14px;
+  }
+  .mb-box__lid,
+  .mb-vault {
+    transition: none;
+  }
+}
+
+/* Tablet. */
+@media (min-width: 600px) and (min-height: 700px) {
+  .mb-pan {
+    --bb: min(
+      calc((41cqw - (var(--k) - 1) * 4px) / var(--k)),
+      calc((var(--bs-panh) - 40px - (var(--rows) - 1) * 4px) / var(--rows)),
+      104px
+    );
+  }
+  .mb-card {
+    min-height: 84px;
+  }
+  .mb-panel__title {
+    font-size: 21px;
+  }
+  .mb-table {
+    --bb: 68px;
+    min-height: 96px;
+  }
+  .mb-story {
+    max-height: 420px;
+  }
+  .mb-dial {
+    width: 44px;
+    height: 58px;
+    font-size: 34px;
+  }
+}
+
+/* HP pendek. */
+@media (max-height: 620px) {
+  .mb-eq {
+    min-height: 38px;
+    font-size: 24px;
+  }
+  .mb-bottom {
+    min-height: 92px;
+  }
+}
+
+/* HP DIMIRINGKAN: timbangan di kiri, kalimat & kartu di kanan (grid `bs-wrap`). */
+@media (min-aspect-ratio: 4/3) and (max-height: 560px) {
+  .mb-story {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    min-height: 0;
+    align-self: stretch;
+  }
+  .mb-eq {
+    font-size: 24px;
+    justify-self: center;
+  }
+  .mb-card {
+    font-size: 22px;
+    min-height: 64px;
+  }
+  .mb-cards {
+    gap: 6px;
+  }
+  .mb-eqcard {
+    min-height: 56px;
+    font-size: 24px;
+  }
+  .mb-sentences {
+    gap: 6px;
+  }
+}

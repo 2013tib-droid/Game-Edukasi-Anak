@@ -107,6 +107,11 @@ jobs:
       - name: Periksa soal timbangan seimbang
         run: node scripts/check-balance-levels.mjs
 
+      # Kotak Misteri: tiap soal punya tepat satu isi kotak, SEMUA urutan
+      # tindakan yang benar berujung, kartu tak kembar, bilangan ≤ 1.000.
+      - name: Periksa soal kotak misteri
+        run: node scripts/check-mystery-levels.mjs
+
       # Kurir Kompas: tiap instruksi arah bisa dijalani, tiap soal "di sebelah
       # mana" punya tepat satu kartu benar, petunjuk antar menunjuk satu
       # bangunan, jarak ≤ 1.000 m, dan putaran peta konsisten dengan teksnya.
