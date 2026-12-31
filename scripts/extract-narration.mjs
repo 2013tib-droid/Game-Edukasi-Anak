@@ -109,8 +109,10 @@ const mod = await load(
     `\nexport { SPOT_LINES } from ${JSON.stringify(path.resolve('src/engine/core/spotDiff.ts').split(path.sep).join('/'))};` +
     `\nexport { FEEL_LINES, FEEL_ACTIONS } from ${JSON.stringify(path.resolve('src/engine/core/feelings.ts').split(path.sep).join('/'))};` +
     `\nexport { COMPASS_LINES } from ${JSON.stringify(path.resolve('src/engine/core/compass.ts').split(path.sep).join('/'))};` +
+    `\nexport { bathLines } from ${JSON.stringify(path.resolve('src/engine/core/bath.ts').split(path.sep).join('/'))};` +
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
+    `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
@@ -174,6 +176,9 @@ for (const config of mod.configs) {
     const isStory = (level.template ?? config.template) === 'story-choice';
     const voice = isStory ? STORY_VOICE : DEFAULT_VOICE;
     add(level.narration, config.id, voice);
+    // Closing line of a game without right/wrong (Mandi Busa) — the shell says
+    // it instead of "Hebat! Kamu benar!".
+    add(level.cheer, config.id, voice);
 
     // clock-set (Waktu Tepat): later steps and the closing question speak too.
     for (const step of level.data?.steps ?? []) {
@@ -296,6 +301,13 @@ for (const config of mod.configs) {
       continue;
     }
 
+    // bubble-bath (Mandi Busa): every later stage, and the second friend, is
+    // announced by the template (bathLines — the SAME sentences it speaks).
+    if ((level.template ?? config.template) === 'bubble-bath') {
+      for (const line of mod.bathLines(level.data)) add(line, config.id, voice);
+      continue;
+    }
+
     // maze (Taman Labirin): the first dead end of a level is announced, and
     // arriving home without every pickup says so (MAZE_LINES — the SAME
     // object the template uses).
@@ -303,6 +315,15 @@ for (const config of mod.configs) {
       add(mod.MAZE_LINES.deadEnd, config.id, voice);
       if (level.data.pickups?.length) add(mod.MAZE_LINES.missing, config.id, voice);
       if (level.data.puddles?.length) add(mod.MAZE_LINES.puddle, config.id, voice);
+      continue;
+    }
+
+    // catch-fall (Tangkap Buah): the first golden fruit and the first
+    // butterfly of a level are announced (CATCH_LINES — the SAME object the
+    // template uses).
+    if ((level.template ?? config.template) === 'catch-fall') {
+      if (level.data.gold) add(mod.CATCH_LINES.gold, config.id, voice);
+      if (level.data.butterfly) add(mod.CATCH_LINES.butterfly, config.id, voice);
       continue;
     }
 

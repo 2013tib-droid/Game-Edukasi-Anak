@@ -134,8 +134,13 @@ export default function Pottery({ level, onCorrect, narrate, setRepeat }: Templa
   function finish() {
     if (ended.current) return;
     ended.current = true;
-    if (step.kind === 'rak') {
+    // Penutupnya `cheer`, dibacakan shell — tulisannya ikut tampil di sini.
+    const close = () => {
+      if (level.cheer) say(level.cheer);
       done.current();
+    };
+    if (step.kind === 'rak') {
+      close();
       return;
     }
     shelf.set(data.shelf, clonePot(b.pot));
@@ -147,7 +152,7 @@ export default function Pottery({ level, onCorrect, narrate, setRepeat }: Templa
     const go = () => {
       if (!shown || !heard || gone || !alive.current) return;
       gone = true;
-      done.current();
+      close();
     };
     later(1700, () => {
       shown = true;
@@ -155,7 +160,7 @@ export default function Pottery({ level, onCorrect, narrate, setRepeat }: Templa
     });
     if (data.fact) {
       say(data.fact);
-      // `onCorrect` memicu "Hebat! Kamu benar!" yang memotong kalimat apa pun.
+      // `onCorrect` membacakan penutupnya dan memotong kalimat apa pun.
       speak(data.fact, () => {
         heard = true;
         go();

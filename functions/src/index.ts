@@ -375,6 +375,13 @@ const ALLOWED_EVENTS = new Set([
     `main_${id}`,
     `tamat_${id}`,
   ]),
+  // Corong layar gembok (keputusan pemilik 2026-12-31) — `countLock` di
+  // src/portal/stats.ts. Kelompok baru yang dijual wajib ditambah di sini.
+  ...['tk', 'sd1', 'sd2'].flatMap((g) => [
+    `gembok_lihat_${g}`,
+    `gembok_ortu_${g}`,
+    `gembok_beli_${g}`,
+  ]),
 ]);
 
 /** Tanggal UTC sebagai `YYYY-MM-DD` — satu dokumen per hari. */

@@ -148,6 +148,7 @@ M.config.levels.forEach((slot, at) => {
     const where = `${lv.id}#${v + 1}`;
     const d = lv.data;
     line(where, lv.narration);
+    line(where, lv.cheer);
     if (d.fact) line(where, d.fact);
     if (d.shelf !== at) fail(where, `shelf ${d.shelf}, seharusnya ${at}`);
     if (d.colors.length !== 5 || new Set(d.colors).size !== 5) fail(where, 'glasir harus lima & unik');

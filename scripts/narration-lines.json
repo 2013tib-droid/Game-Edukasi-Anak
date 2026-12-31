@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2345,
-  "chars": 99237,
+  "count": 2371,
+  "chars": 100018,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -897,6 +897,15 @@
     {
       "key": "c58697147df5",
       "text": "Tekan tanah liatnya, bentuk sesukamu!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "3ddefdf098ba",
+      "text": "Wah, gerabahmu indah sekali!",
       "scope": "bengkel-gerabah",
       "voice": "gadis",
       "games": [
@@ -13576,6 +13585,87 @@
       ]
     },
     {
+      "key": "b06d9b1526f9",
+      "text": "Aduh, kotor sekali! Ayo gosok sampai berbusa!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "788ad50f9ee3",
+      "text": "Dandani sesukamu!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "6b9ca1345526",
+      "text": "Keringkan dengan handuk!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "cb835812b85b",
+      "text": "Sekarang siram busanya!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "dff8ceef6f7a",
+      "text": "Temannya juga mau mandi. Ayo gosok!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "734da600526e",
+      "text": "Wah, penuh lumpur! Ayo gosok sampai berbusa!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "6c13e35ab71a",
+      "text": "Wah, sudah bersih dan wangi!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "2d69bf7c99b7",
+      "text": "Wah, sudah bersih mengilap!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "e3b68d2c6d7c",
+      "text": "Wah, wangi dan lucu sekali!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
       "key": "c70426bb14b8",
       "text": "Halaman sekolah! Temukan enam perbedaan.",
       "scope": "mata-jeli",
@@ -18568,6 +18658,150 @@
       "voice": "gadis",
       "games": [
         "tangga-membaca"
+      ]
+    },
+    {
+      "key": "44487a09a34c",
+      "text": "Ada buah emas! Tangkap!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "f866305bd59a",
+      "text": "Ada kupu-kupu! Ketuk, nanti keranjangmu melebar!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1526b5b49e72",
+      "text": "Anginnya bertiup! Tangkap buahnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "984a38467374",
+      "text": "Geser keranjangmu, tangkap buahnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "c827dd934716",
+      "text": "Pesta panen! Penuhi keranjangnya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "f49837230e2e",
+      "text": "Tangkap apel dan pisang saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "98126859ac7f",
+      "text": "Tangkap apel saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "768a1f91f848",
+      "text": "Tangkap ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1c26a091c321",
+      "text": "Tangkap jeruk dan anggur saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "16c2cfcdae03",
+      "text": "Tangkap jeruk saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "5d2411102f2b",
+      "text": "Tangkap lemon dan apel saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "1c430e62352c",
+      "text": "Tangkap mangga dan ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "ce73c6ba8434",
+      "text": "Tangkap mangga saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "9e56d4532bcb",
+      "text": "Tangkap pisang dan ceri saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "779de49b6b8d",
+      "text": "Tangkap pisang saja ya!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
+      ]
+    },
+    {
+      "key": "14640872d663",
+      "text": "Tunggu buah yang berkilau, lalu tangkap!",
+      "scope": "tangkap-buah",
+      "voice": "gadis",
+      "games": [
+        "tangkap-buah"
       ]
     },
     {

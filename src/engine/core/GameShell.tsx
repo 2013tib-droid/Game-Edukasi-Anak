@@ -88,6 +88,8 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'balance-scale': lazy(() => import('@/engine/templates/BalanceScale')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
   pottery: lazy(() => import('@/engine/templates/Pottery')),
+  'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),
+  'catch-fall': lazy(() => import('@/engine/templates/CatchFall')),
 };
 
 /** Shortest time the "Hebat! Kamu benar!" overlay stays up, in ms. */
@@ -492,7 +494,7 @@ export default function GameShell({
       moved = true;
       go();
     };
-    speak('Hebat! Kamu benar!', () => {
+    speak(level.cheer ?? 'Hebat! Kamu benar!', () => {
       spoken = true;
       step();
     });
@@ -815,7 +817,7 @@ export default function GameShell({
           hint={hintLevel}
         />
       </Suspense>
-      {feedback && <FeedbackOverlay kind={feedback} />}
+      {feedback && !(feedback === 'correct' && level.cheer) && <FeedbackOverlay kind={feedback} />}
     </div>
   );
 }

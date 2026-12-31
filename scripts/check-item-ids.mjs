@@ -14,7 +14,7 @@ import { existsSync, readdirSync } from 'node:fs';
 import path from 'node:path';
 
 /** Level-data fields that hold a registry id. */
-const ID_FIELDS = ['item', 'pictureItem', 'vehicleItem', 'goalItem', 'cueItem', 'leftItem', 'rightItem', 'customer', 'heroItem', 'pickupItem', 'hero', 'who', 'courier'];
+const ID_FIELDS = ['item', 'pictureItem', 'vehicleItem', 'goalItem', 'cueItem', 'leftItem', 'rightItem', 'customer', 'heroItem', 'pickupItem', 'hero', 'who', 'courier', 'fruits', 'wanted'];
 
 const games = [];
 for (const group of ['tk', 'sd1', 'sd2']) {
@@ -57,9 +57,20 @@ function walk(node, game) {
   if (Array.isArray(node)) return node.forEach((n) => walk(n, game));
   if (!node || typeof node !== 'object') return;
   for (const [key, value] of Object.entries(node)) {
-    if (ID_FIELDS.includes(key) && typeof value === 'string') {
-      if (!used.has(value)) used.set(value, new Set());
-      used.get(value).add(game);
+    if (ID_FIELDS.includes(key)) {
+      // Satu id, atau beberapa (Mandi Busa: `who` = dua teman bergantian).
+      for (const id of Array.isArray(value) ? value : [value]) {
+        if (typeof id !== 'string') continue;
+        if (!used.has(id)) used.set(id, new Set());
+        used.get(id).add(game);
+      }
+    }
+    // catch-fall (Tangkap Buah): daftar id, bukan satu id.
+    if (ID_FIELDS.includes(key) && Array.isArray(value) && value.every((v) => typeof v === 'string')) {
+      for (const id of value) {
+        if (!used.has(id)) used.set(id, new Set());
+        used.get(id).add(game);
+      }
     }
     walk(value, game);
   }

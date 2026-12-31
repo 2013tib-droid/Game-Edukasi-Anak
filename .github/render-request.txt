@@ -1,9 +1,17 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
-render #71 — Bengkel Gerabah (22 baris baru, scope bengkel-gerabah) + kalimat
-layar gembok (scope engine) yang belum punya rekaman. SENGAJA tanpa perintah
-"only", dan perintah "only" milik #70 ikut dihapus: workflow memakai yang PERTAMA
-ditemukan di seluruh berkas, jadi yang tertinggal membuat baris baru terlewat.
+render #74 — Bengkel Gerabah (scope bengkel-gerabah): 22 baris sudah dirender di
+branch-nya, ditambah 1 kalimat penutup (`cheer`). Perintah "only" milik #73
+dihapus: workflow memakai yang PERTAMA ditemukan di seluruh berkas.
+only: bengkel-gerabah
+
+render #73 — Mandi Busa, game TK baru (9 baris baru, semuanya scope mandi-busa).
+
+render #72 — game baru "Tangkap Buah" (16 baris baru, semuanya scope
+tangkap-buah; nol baris lama berubah atau pindah scope).
+
+render #71 — layar gembok: "Game ini bagian dari versi lengkap…" (1 baris
+baru, scope engine).
 
 render #70 — Kurir Kompas: "mawar angin" → "kompas" dan "legenda" →
 "keterangan peta" (5 baris baru, scope kurir-kompas).

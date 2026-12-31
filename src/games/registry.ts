@@ -232,6 +232,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'face-feel',
     load: () => import('@/games/tk/wajah-perasaan'),
   },
+  {
+    // Game REFRESHING (2026-12-31), bukan soal: gosok hewan berlumpur sampai
+    // berbusa, siram, keringkan, dandani. Tanpa salah, selalu tiga bintang.
+    // Ikon seni 2026-12-31 (bak mandi berwajah + bebek karet); 🫧 cadangan.
+    id: 'mandi-busa',
+    group: 'tk',
+    title: 'Mandi Busa',
+    emoji: '🫧',
+    pic: 'mandi-busa',
+    template: 'bubble-bath',
+    load: () => import('@/games/tk/mandi-busa'),
+  },
   // --- SD Kelas 1 & 2 (group id tetap `sd1`) ---
   {
     // PALING ATAS (keputusan pemilik 2026-09-24, ditukar dengan "Pasang Kata"):
@@ -412,6 +424,18 @@ const ALL_GAMES: GameMeta[] = [
     pic: 'timbangan-seimbang',
     template: 'balance-scale',
     load: () => import('@/games/sd1/timbangan-seimbang'),
+  },
+  {
+    // Jeda menyegarkan: geser keranjang, tangkap buah yang jatuh. Tak bisa
+    // kalah — template `catch-fall` (2026-12-31). Ikon seni: keranjang rotan
+    // berwajah + apel jatuh; 🧺 cadangan.
+    id: 'tangkap-buah',
+    group: 'sd1',
+    title: 'Tangkap Buah',
+    emoji: '🧺',
+    pic: 'tangkap-buah',
+    template: 'catch-fall',
+    load: () => import('@/games/sd1/tangkap-buah'),
   },
   {
     // Sengaja PALING BAWAH di daftar SD (permintaan pemilik 2026-09-03): ia

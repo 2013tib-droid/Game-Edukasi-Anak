@@ -18,7 +18,7 @@ import { GLAZES, POT_SHAPES, type LumpId, type PotShapeId, type PotteryStep } fr
  *
  * - Pemesan hanya di slot bercontoh, hewan berseni, dan gelembungnya GAMBAR —
  *   tidak dinarasikan (belasan rekaman tanpa guna).
- * - Narasi dipakai ulang antar varian: 22 baris untuk 35 varian.
+ * - Narasi dipakai ulang antar varian: 23 baris untuk 35 varian.
  */
 
 type Level = GameLevel<'pottery'>;
@@ -30,6 +30,8 @@ const LINE = {
   motif: 'Sekarang beri motif!',
   bakar: 'Masukkan ke tungku!',
   rak: 'Taruh karyamu di rak!',
+  /** Penutup level (`GameLevel.cheer`): di sini tak ada jawaban yang "benar". */
+  selesai: 'Wah, gerabahmu indah sekali!',
 };
 
 const SLOTS: Record<string, { shelf: number; stamp: LevelStamp; fact?: string }> = {
@@ -54,6 +56,7 @@ function level(id: string, variant: number, narration: string, first: PotterySte
   return {
     id,
     narration,
+    cheer: LINE.selesai,
     stamp: s.stamp,
     data: {
       shelf: s.shelf,

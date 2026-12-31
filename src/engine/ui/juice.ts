@@ -77,6 +77,8 @@ const POP_SELECTOR = [
   '.lab-check',
   '.pt-swatch',
   '.pt-btn',
+  '.bb-decor',
+  '.bb-done',
 ].join(',');
 
 function reducedMotion(): boolean {
