@@ -574,14 +574,22 @@ Jangan menggambar stop kontak, tiang listrik, atau petir: anak hanya boleh menir
 percobaan baterai. Pasang ke `public/assets/games/bengkel-listrik.webp`, lalu isi
 `pic: 'bengkel-listrik'` di registry.
 
-## `racik-rasa` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+## `racik-rasa` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 
-Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+TANPA wajah, bukan kawaii (pemilik: ikon kelas 5–6 "udah ga kawai lagi"). BLOK GAYA
+di atas TIDAK dipakai; ini prompt utuh yang menghasilkan gambarnya, + EKOR PROMPT:
 
-> Satu teko kaca bulat yang gemuk dan imut, berwajah (mata besar berkilau, senyum
-> kecil) di badannya, berisi es sirup jingga dengan dua es batu yang mengapung.
-> Satu irisan jeruk terselip di bibir tekonya. Kacanya polos, tanpa garis ukur,
-> tanpa tulisan, tanpa angka. Hanya satu teko, bentuknya hampir persegi. Warna
-> jingga madu dan biru kehijauan, tanpa ungu.
+> Buatkan satu ikon untuk game edukasi anak usia 10-12 tahun. Gaya: ilustrasi datar
+> modern yang rapi dan bersih, seperti ikon aplikasi atau game untuk anak yang lebih
+> besar. BUKAN kawaii: tanpa wajah, tanpa mata, tanpa mulut, tanpa pipi merona. Bentuk
+> tegas dan proporsional, tidak gemuk menggelembung. Warna kaya tapi tenang, bukan
+> pastel pucat, dengan dua atau tiga tingkat bayangan datar. Outline cokelat tua yang
+> rapi dengan tebal merata.
+>
+> Objek: satu teko kaca berisi es sirup jingga dengan beberapa es batu. Warna sirupnya
+> bergradasi lembut, jingga pekat di dasar dan makin muda ke permukaan. Satu irisan
+> jeruk terselip di bibir teko. Teko punya satu gagang berwarna biru kehijauan. Kacanya
+> polos. Hanya satu teko, bentuk keseluruhannya hampir persegi. Warna utama jingga madu
+> dan biru kehijauan, tanpa ungu.
 
-Pasang ke `public/assets/games/racik-rasa.webp`, lalu isi `pic: 'racik-rasa'` di registry.
+Lubang gagangnya ditembus `cut-holes.py` (latar terkurung tetap putih kalau tidak).
