@@ -1,8 +1,12 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #71 — Bengkel Gerabah (22 baris baru, scope bengkel-gerabah) + kalimat
+layar gembok (scope engine) yang belum punya rekaman. SENGAJA tanpa perintah
+"only", dan perintah "only" milik #70 ikut dihapus: workflow memakai yang PERTAMA
+ditemukan di seluruh berkas, jadi yang tertinggal membuat baris baru terlewat.
+
 render #70 — Kurir Kompas: "mawar angin" → "kompas" dan "legenda" →
 "keterangan peta" (5 baris baru, scope kurir-kompas).
-only: kurir-kompas
 
 render #68 — Wajah Perasaan slot l7 diganti "Ups, tidak sengaja!" (12 baris
 baru, semuanya scope wajah-perasaan).

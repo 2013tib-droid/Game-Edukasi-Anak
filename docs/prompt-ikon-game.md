@@ -497,3 +497,19 @@ BLOK GAYA).
   sesudah `cut-item.py`, tembus manual per lubang kalau masih putih.
 - Pasang: `scripts/cut-item.py <art> public/assets/games/kurir-kompas.webp 320`, tempel di
   atas latar berwarna, lalu tambah `pic: 'kurir-kompas',` di entri registry-nya.
+
+## Ikon "Bengkel Gerabah" (`pottery`) — 2026-12-31
+
+`bengkel-gerabah` (SD Kelas 3 & 4 · Seni Rupa, 🏺 cadangan) belum punya seni. Pakai BLOK
+GAYA + EKOR PROMPT di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda"
+di BLOK GAYA).
+
+| id file | Baris prompt |
+|---|---|
+| `bengkel-gerabah` | Buatkan: sebuah guci tanah liat gemuk berwarna jingga bata dengan wajah imut (mata bulat, senyum kecil, pipi merona) di badannya, berdiri di atas roda putar tembikar bundar abu-abu muda. Di atas wajahnya ada satu pita glasir biru muda dan satu pita motif segitiga krem yang melingkari badan guci. Bibir gucinya bundar dan terbuka. Garis luar cokelat tebal, warna pastel cerah. Tanpa tangan, tanpa orang, tanpa hewan, tanpa tulisan, tanpa angka, tanpa emoji. Tinggi dan lebar gambarnya kira-kira sama. |
+
+- **Tanpa gagang & tanpa cerat**: di game ini semua benda bulat diputar; kendi bercerat
+  menjanjikan sesuatu yang tak bisa dibuat anak.
+- **Roda putarnya wajib terlihat** — itu yang membedakannya dari vas bunga biasa.
+- Pasang: `scripts/cut-item.py <art> public/assets/games/bengkel-gerabah.webp 320`, tempel
+  di atas latar berwarna, lalu tambah `pic: 'bengkel-gerabah',` di entri registry-nya.

@@ -87,6 +87,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'face-feel': lazy(() => import('@/engine/templates/FaceFeel')),
   'balance-scale': lazy(() => import('@/engine/templates/BalanceScale')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
+  pottery: lazy(() => import('@/engine/templates/Pottery')),
 };
 
 /** Shortest time the "Hebat! Kamu benar!" overlay stays up, in ms. */

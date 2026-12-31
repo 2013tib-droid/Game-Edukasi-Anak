@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
-  "count": 2323,
-  "chars": 98515,
+  "generated": "2026-12-31",
+  "count": 2345,
+  "chars": 99237,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -703,6 +703,204 @@
       "voice": "gadis",
       "games": [
         "bagi-kue"
+      ]
+    },
+    {
+      "key": "9ced0a362293",
+      "text": "Banyumulek di Lombok juga membuat gerabah.",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "c52d0911326c",
+      "text": "Buat karya pameranmu, bentuk sesukamu!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "5648b0069bcc",
+      "text": "Gerabah dibuat dari tanah liat.",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "a1a81bc542b0",
+      "text": "Ikuti garisnya, jadikan botol!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "752ddda8f3b3",
+      "text": "Ikuti garisnya, jadikan cobek!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "4e5dcde5c129",
+      "text": "Ikuti garisnya, jadikan gelas!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "cec57ccdee3e",
+      "text": "Ikuti garisnya, jadikan gentong!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "bdc7de2fe99f",
+      "text": "Ikuti garisnya, jadikan guci!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "d01dd4ceedf7",
+      "text": "Ikuti garisnya, jadikan mangkuk!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "b080b09f418d",
+      "text": "Ikuti garisnya, jadikan piring dalam!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "72c6332fa3be",
+      "text": "Ikuti garisnya, jadikan pot bunga!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "dc355044997b",
+      "text": "Ikuti garisnya, jadikan tempayan!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "6f606bef2298",
+      "text": "Ikuti garisnya, jadikan vas!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "02d4ca03f716",
+      "text": "Kasongan di Yogyakarta terkenal dengan gerabahnya.",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "fe6f574f9e24",
+      "text": "Masukkan ke tungku!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "a74979fe07c7",
+      "text": "Pilih warnanya, lalu tempelkan jarimu!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "e9653351f02e",
+      "text": "Plered di Purwakarta terkenal dengan gerabahnya.",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "f7a7090d6118",
+      "text": "Sedikit lagi, ikuti garisnya ya!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "c9560b0a72ff",
+      "text": "Sekarang beri motif!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "74263a2ce332",
+      "text": "Tanah liat dibakar supaya kuat.",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "301e35067b13",
+      "text": "Taruh karyamu di rak!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "c58697147df5",
+      "text": "Tekan tanah liatnya, bentuk sesukamu!",
+      "scope": "bengkel-gerabah",
+      "voice": "gadis",
+      "games": [
+        "bengkel-gerabah"
       ]
     },
     {

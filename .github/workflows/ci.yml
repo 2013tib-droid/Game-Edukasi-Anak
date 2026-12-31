@@ -113,6 +113,11 @@ jobs:
       - name: Periksa soal kurir kompas
         run: node scripts/check-compass-levels.mjs
 
+      # Bengkel Gerabah: tanah liat tak pernah bergerigi / meleleh / keluar
+      # batas, tiap bentuk contoh bisa ditiru jari, dan urutan langkahnya sah.
+      - name: Periksa soal bengkel gerabah
+        run: node scripts/check-pottery-levels.mjs
+
       # Sinkron bintang ke Firestore harus MENGGABUNG (maksimum per level),
       # tidak menimpa. Kalau ini jadi penulisan biasa, anak yang main di
       # tablet lalu di HP kehilangan bintang tabletnya — dan itu cuma

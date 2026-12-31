@@ -636,6 +636,17 @@ const ALL_GAMES: GameMeta[] = [
     template: 'collage-studio',
     load: () => import('@/games/sd2/studio-kolase'),
   },
+  {
+    // Tanah liat di roda putar (template `pottery`, 2026-12-31): bentuk dengan
+    // jari, warnai, beri motif, bakar — tanpa salah. Seni `pic` belum ada.
+    id: 'bengkel-gerabah',
+    group: 'sd2',
+    subject: 'seni-rupa',
+    title: 'Bengkel Gerabah',
+    emoji: '🏺',
+    template: 'pottery',
+    load: () => import('@/games/sd2/bengkel-gerabah'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

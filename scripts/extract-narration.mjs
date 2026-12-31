@@ -110,6 +110,7 @@ const mod = await load(
     `\nexport { FEEL_LINES, FEEL_ACTIONS } from ${JSON.stringify(path.resolve('src/engine/core/feelings.ts').split(path.sep).join('/'))};` +
     `\nexport { COMPASS_LINES } from ${JSON.stringify(path.resolve('src/engine/core/compass.ts').split(path.sep).join('/'))};` +
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
+    `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
@@ -282,6 +283,16 @@ for (const config of mod.configs) {
     // object the template uses). Step sentences come through `steps[].say`.
     if ((level.template ?? config.template) === 'compass-map') {
       if (level.data.steps.some((st) => st.task.kind === 'follow' || st.task.kind === 'go')) add(mod.COMPASS_LINES.check, config.id, voice);
+      continue;
+    }
+
+    // pottery (Bengkel Gerabah): pressing "Sudah" while the clay is still far
+    // from the outline gives a nudge (POTTERY_LINES — the SAME object the
+    // template uses), and a finished pot is shown off with one fact. Later
+    // steps' lines come through `steps[].say`.
+    if ((level.template ?? config.template) === 'pottery') {
+      if (level.data.steps[0].mode === 'contoh') add(mod.POTTERY_LINES.near, config.id, voice);
+      add(level.data.fact, config.id, voice);
       continue;
     }
 

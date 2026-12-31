@@ -75,6 +75,8 @@ const POP_SELECTOR = [
   '.lab-mcell--mirror',
   '.lab-switch',
   '.lab-check',
+  '.pt-swatch',
+  '.pt-btn',
 ].join(',');
 
 function reducedMotion(): boolean {
