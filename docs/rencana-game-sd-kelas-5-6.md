@@ -114,7 +114,7 @@ jualan ("terbukti menaikkan nilai").
 
 ---
 
-## 4. Usulan 14 game
+## 4. Usulan 16 game
 
 Semua memakai cara main yang dipegang langsung, petunjuk bertingkat (P2), proyek
 sesi (P3), dan misi besar di level terakhir. Judul tanpa nama hewan.
@@ -159,7 +159,7 @@ Robot memindahkan peti: "KALAU petinya merah → kiri", "ULANGI sampai kosong",
 *Bedanya dengan Misi Kode (`sd1`):* di sana urutan & ulangi; di sini kondisi dan
 penghitung. *Engine:* perluasan `code-quest`. Biaya sedang.
 
-### Gelombang 2: delapan game
+### Gelombang 2: sepuluh game
 
 | # | Game | Mapel | Materi | Yang dilakukan anak |
 |---|---|---|---|---|
@@ -172,12 +172,51 @@ penghitung. *Engine:* perluasan `code-quest`. Biaya sedang.
 | 13 | **English Quest** | Bahasa Inggris | kegiatan harian, waktu, tempat | percakapan bercabang; jawaban anak menentukan ke mana ceritanya |
 | 14 | **Musyawarah Desa** | Pancasila | nilai sila, hak & kewajiban, mufakat | mendengar tiga warga yang berbeda kepentingan lalu menyusun keputusan yang adil |
 
+| 15 | **Gerbang Logika** | Koding & logika | DAN, ATAU, BUKAN, tabel kebenaran (setara SMP, puncaknya SMA) | memasang aturan supaya pintu terbuka hanya untuk orang yang tepat |
+| 16 | **Sandi Rahasia** | Koding & logika | bilangan biner, sandi geser, memecahkan sandi (setara SMP) | menyalakan lampu 16-8-4-2-1 jadi angka & huruf, memutar roda sandi untuk membaca pesan |
+
+#### Dua game logika setara SMP/SMA (permintaan pemilik 2026-12-31)
+
+Pemilik: *"koding dan logika tambah 2 game lagi, yang setara SMP atau SMA boleh,
+kan kaitannya dengan logic."* Keduanya mulai dari nol; yang naik kelas adalah
+puncaknya.
+
+**15. Gerbang Logika**
+- Slot: satu syarat → DAN ("punya tiket DAN tinggi cukup") → ATAU → BUKAN →
+  gabungan dua aturan → aturan salah yang harus diperbaiki → tabel kebenaran →
+  dua gerbang bertingkat → misi: mengatur seluruh pintu museum.
+- Anak menguji aturannya: beberapa pengunjung lewat satu per satu. Pintu yang
+  membuka untuk orang yang salah langsung kelihatan.
+- Pengecoh khas: DAN tertukar ATAU; "ATAU" dikira harus salah satu saja.
+- *Bedanya dengan Bengkel Listrik:* di sana kabel dan lampu sungguhan, di sini
+  syarat dan orang. Jangan digambar sebagai rangkaian kabel.
+- Engine: template baru. Biaya sedang.
+
+**16. Sandi Rahasia**
+- Slot: lampu biner jadi angka → angka jadi lampu → angka jadi huruf → sandi
+  geser dengan roda → mencari besar geserannya → menebak dari huruf yang paling
+  sering muncul → misi: pesan berlapis (biner lalu geser).
+- Pengecoh khas: biner dibaca seperti bilangan biasa; roda diputar ke arah
+  terbalik.
+- Pesan yang dipecahkan kata/kalimat pendek Indonesia yang wajar untuk anak.
+- Engine: template baru. Biaya sedang.
+
+**Dasar tingkatnya:** logika Boolean & data biner disebut di kurikulum Inggris
+KS3, usia 11–14 (🟡, dari situs non-pemerintah). Pelajaran sandi geser micro:bit
+ditujukan untuk 11–14 tahun ✅, dan kartu biner CS Unplugged malah untuk 8–10
+tahun ✅. Label "SMA" untuk tabel kebenaran & gerbang bertingkat itu penilaian
+sendiri 🟡; CP Informatika SMP/SMA yang terbaca tidak menyebut topiknya satu per
+satu.
+
+**Kalau dipasarkan**, sebut "tantangan logika tingkat lanjut", bukan "materi
+SMA", sampai CP resminya dicek.
+
 **Cadangan:** Observatorium (bulan, siang-malam, musim) dan Studio Perspektif
 (Seni Rupa, titik hilang). Tanpa Studio Perspektif, Seni Rupa `sd3` tetap
 "Segera hadir".
 
 Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
-1 Pancasila · 1 Koding, ditambah satu dari cadangan kalau mau lebih rata.
+1 Pancasila · 3 Koding & logika, ditambah satu dari cadangan kalau mau lebih rata.
 
 ---
 
@@ -225,5 +264,6 @@ Jumlah: 7 Matematika · 3 IPAS · 1 Bahasa Indonesia · 1 Bahasa Inggris ·
 - Singapura: [Sains, Valour Primary](https://www.valourpri.moe.edu.sg/subjects/science/)
 - Fase C: [Matematika](https://klaten.pikiran-rakyat.com/pendidikan/pr-2414978502/capaian-pembelajaran-cp-matematika-sd-fase-c-kelas-5-dan-kelas-6), [IPAS kelas 6 (detik)](https://www.detik.com/jateng/berita/d-8297640/rangkuman-materi-ipas-kelas-6-sd-semester-2-kurikulum-merdeka), [CP Fase C 2025](https://id.scribd.com/document/890803683/Cp-Fase-c-Terbaru-No-046-Tahun-2025)
 - Koding di Inggris: [Oxford Owl](https://www.oxfordowl.co.uk/for-home/at-school/subject-guides/computer-science-at-primary-school/) · Bebras: [kategori umur](https://bebraschallenge.org/)
+- Logika & sandi: [Computing KS3](https://nationalcurriculum.uk/subjects/computing/by-keystage/ks3), [sandi Caesar micro:bit](https://microbit.org/teach/lessons/cryptography-caesar-cipher/), [biner CS Unplugged](https://www.csunplugged.org/en/topics/binary-numbers/how-binary-digits-work/)
 - Penelitian: [Clark dkk. 2016](https://journals.sagepub.com/doi/10.3102/0034654315582065), [ringkasan sesi tunggal vs berulang](https://www.peabody.kids/blog/do-educational-games-work-what-the-meta-analyses-say), [Nuraydin dkk. 2022](https://www.sciencedirect.com/science/article/abs/pii/S002209652100271X), [Catch the Monster 2016](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5074569/), [Nielsen Norman](https://www.nngroup.com/articles/childrens-websites-usability-issues/)
 - Ulasan game (Common Sense Media): [DragonBox](https://www.commonsensemedia.org/app-reviews/dragonbox-algebra-5), [Slice Fractions 2](https://www.commonsensemedia.org/app-reviews/slice-fractions-2), [Motion Math: Pizza!](https://www.commonsensemedia.org/app-reviews/motion-math-pizza), [Cargo-Bot](https://www.commonsensemedia.org/app-reviews/cargo-bot), [Lightbot](https://www.commonsensemedia.org/app-reviews/lightbot-programming-puzzles)
