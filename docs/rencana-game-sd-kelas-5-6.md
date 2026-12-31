@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 12 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 11 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -168,11 +168,15 @@ bahan dikali tiga. Kepekatan warnanya langsung kelihatan, jadi 2 : 8 terbukti
 sama dengan 1 : 4.
 *Engine:* template baru; gelas takar dan campur warna sudah ada. Biaya sedang.
 
-**4. Kapal Penjelajah** · Matematika · koordinat empat kuadran & bilangan negatif
+**4. Kapal Penjelajah** ✅ dibuat 2026-12-31 (`docs/riwayat/game/kapal-penjelajah.md`) · Matematika · koordinat empat kuadran & bilangan negatif
 Peta laut berpetak dengan titik nol di tengah. Anak menaruh kapal di (−3, 2),
 menyelam ke −40 meter, mencerminkan rute, dan mencari harta dari petunjuk.
 *Bedanya dengan Kurir Kompas (`sd2`):* di sana arah mata angin, di sini pasangan
-bilangan. *Engine:* template baru. Biaya sedang.
+bilangan. *Engine:* template baru `sea-chart`.
+**Koreksi sumber:** silabus Singapura P1–P6 (Oktober 2025, dibaca utuh) TIDAK memuat
+koordinat maupun bilangan negatif, jadi jangan menyebut Singapura untuk game ini.
+Inggris: Year 4 (kuadran pertama), Year 5–6 (negatif), Year 6 (empat kuadran, cermin).
+California: 5.G.1–2, 6.NS.5, 6.NS.6, 6.NS.8.
 
 **5. Meja Redaksi** · Bahasa Indonesia · menafsirkan & menilai bacaan
 Anak jadi editor koran sekolah: memilih judul yang sesuai isi, menandai kalimat

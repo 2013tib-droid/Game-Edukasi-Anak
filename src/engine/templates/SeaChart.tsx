@@ -511,8 +511,11 @@ function Write({ t, p }: TaskProps<'write'>) {
     const at = s.points()[0]!;
     const ok = same(at, t.target);
     setFlag({ at, ok });
-    if (ok) p.later(() => p.win(flagRef.current), 30);
-    else {
+    if (ok) {
+      // Terkunci sejak sekarang: ketukan ganda tak boleh menang dua kali.
+      p.setBusy(true);
+      p.later(() => p.win(flagRef.current), 30);
+    } else {
       p.miss(pointFault(t, at), 600);
       s.setActive(0);
     }

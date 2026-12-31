@@ -622,3 +622,19 @@ GAYA SD 5-6, tapi kalimat "tanpa wajah, tanpa mata, …" DIGANTI (robot tetap pu
 > hijau kebiruan, putih keabu-abuan, dan merah, tanpa ungu.
 
 Dua celah antara lengan dan badan ditembus `cut-holes.py`.
+
+## `kapal-penjelajah` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu:
+
+> Objek: satu kapal penjelajah kecil yang kokoh, tampak samping dan menghadap ke kiri.
+> Lambungnya merah bata dengan satu garis putih, kabinnya putih gading dengan dua
+> jendela bulat, dan satu bendera kecil jingga polos di tiangnya. Kapal itu berada di
+> atas selembar peta laut persegi berwarna biru kehijauan muda dengan garis petak yang
+> tipis dan rapi, sudut kertasnya sedikit melengkung. Kapal adalah bagian paling besar.
+> Peta tanpa angka, tanpa huruf, tanpa simbol. Hanya satu kapal dan satu peta, bentuk
+> keseluruhannya hampir persegi. Warna utama merah bata, biru kehijauan, dan jingga,
+> tanpa ungu.
+
+Jangan menggambar kompas: itu ikon Kurir Kompas. Tiangnya jangan membentuk lubang
+tertutup dengan tali (latar yang terkurung tetap putih).
