@@ -48,7 +48,7 @@ Daftar semua versi development yang sedang hidup: `https://2013tib-droid.github.
 1. **Kerjakan di branch pendek dari `main`** (`claude/<fitur>`), seperti biasa (lihat "Branch & Alur Kerja" di CLAUDE.md).
 2. **Uji di sesi** (typecheck, build, headless) seperti biasa.
 3. **Deploy ke development dulu** — Actions → "Deploy development" → Run workflow:
-   - `ref` = branch fiturnya (mis. `claude/lompat-katak`) — fitur BELUM perlu masuk `main`.
+   - `ref` = **selalu `main`** — fitur di-merge ke `main` dulu (keputusan pemilik 2026-10-12, lihat di atas).
    - `nama` = **selalu `main`** (keputusan pemilik 2026-10-09, lihat di atas).
    - Claude boleh menjalankannya sendiri lewat `actions_run_trigger` (`workflow_id: deploy-dev.yml`, `ref: main`, `inputs: { ref, nama }`).
 4. **Kirim link ke pemilik** untuk dicek di HP. Bentuk link:

@@ -6,7 +6,7 @@ awalnya menyebut "kelas 2 & 3"; pemilik meluruskan di sesi yang sama: **untuk
 kelas 3 & 4**, yaitu kelompok `sd2` ("SD Kelas 3 & 4", masih `draft`).
 
 Tiap game yang mulai dikerjakan diberi tanda di tabel "Status" paling bawah, dan
-catatan pengerjaannya tetap masuk ke "Status Pengerjaan" di `CLAUDE.md`.
+catatan pengerjaannya masuk ke `docs/riwayat/game/<id>.md`.
 
 ---
 

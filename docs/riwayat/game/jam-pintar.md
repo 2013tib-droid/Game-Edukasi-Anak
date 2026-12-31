@@ -1,0 +1,15 @@
+# Riwayat: jam-pintar
+
+> Arsip apa adanya dari `CLAUDE.md` lama (dipindah 2026-12-31). Entri terbaru di atas.
+> Kalau bertentangan dengan `CLAUDE.md` atau `.claude/rules/`, yang di sana yang berlaku.
+
+- **Jam Pintar: muka jam digambar sendiri, LENGKAP DENGAN ANGKA 1–12** (2026-08-01, keluhan pemilik dari tangkapan layar "jamnya gaada angkanya"), teruji headless 360×640, 380×800 & 820×1180 (8 slot dimainkan sampai "Selamat!", tanpa scroll & tanpa error console):
+  - Dulu jam dirender pakai **emoji muka jam** (🕐–🕧). Emoji itu **tidak punya angka sama sekali** — anak cuma bisa membandingkan sudut jarum, bukan membaca jam — dan di sebagian HP jarumnya nyaris tak terlihat (lihat tangkapan layar pemilik). **JANGAN dipakai lagi.**
+  - Sekarang ada komponen engine **`src/engine/ui/Clock.tsx`**: muka jam SVG dengan **angka 1–12**, titik penanda jam, dan dua jarum yang sengaja dibedakan — **jarum pendek gemuk biru tua** vs **jarum panjang tipis merah**, supaya "jarum pendek/panjang" jelas di layar HP. Tampilannya sama persis di semua perangkat (tidak bergantung font emoji), pola yang sama dengan `Shape.tsx`.
+  - Jarum pendek **ikut bergeser mengikuti menit** (`hourDeg = jam*30 + menit*0.5`), jadi pukul setengah benar-benar terlihat di ANTARA dua angka — inilah yang membuat soal "setengah" bisa dibaca.
+  - Field data baru: **`TapAnswerData.clock`** (jam besar sebagai cue soal) dan **`TapChoice.clock`** (jam di kartu jawaban), keduanya `ClockSpec { h: 1–12, m?: 0–59 }` di `types.ts`. Config cukup menyebut waktunya; bentuk jamnya urusan engine.
+  - Kartu jawaban berisi jam ikut memakai **grid lebar 2 kolom** (`choice-grid--pics`) — angka di muka jam baru terbaca kalau kartunya lebar. Terukur: kartu 153px di HP 380px, cue 213px; tablet 820px cue 260px.
+  - **`.choice-text--md` diturunkan ke `clamp(26px, 7.6vw, 44px)`**: jawaban jam "10.30" (5 karakter tanpa spasi) dulu patah dua baris jadi "10.3 / 0" di kartu 3 kolom HP 380px. Ini melengkapi `mainTextClass()` — ukurannya tetap otomatis, jangan menambal dengan CSS baru.
+  - `Clock.tsx` menandai tiap SVG dengan `data-clock="H:MM"` supaya tes headless bisa memeriksa jam yang benar-benar tampil.
+  - **Ikon kartu game ikut diganti** (2026-08-02, keluhan pemilik dari tangkapan layar daftar game SD): kartu Jam Pintar dulu memakai emoji 🕒 yang di HP tampil seperti piringan abu-abu polos tanpa angka. Sekarang kartunya memakai muka jam SVG yang sama pada **pukul 10.10** (posisi jarum paling seimbang, langsung terbaca "jam"). **Ikon dideklarasikan di SATU tempat: `GameMeta.iconClock` di `src/games/registry.ts`** — `GamePage` meneruskannya ke `GameShell` untuk layar intro, jadi kartu portal & layar intro tak pernah berbeda. Jangan menyalin nilai ikon ke config game.
+  - **Pasangan Pintar: 🧠 → 🤝** (keputusan pemilik di sesi yang sama). Otak mentah bukan gambar yang ramah untuk anak dan tak menggambarkan isi game; jabat tangan = "berpasangan", sesuai isinya (profesi↔alat, hewan↔rumah, lawan kata). **Penggantian ini baru benar-benar sampai ke layar intro pada 2026-08-09** — lihat entri di bawah.
