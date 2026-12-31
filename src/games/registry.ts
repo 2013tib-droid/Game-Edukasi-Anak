@@ -704,8 +704,8 @@ const ALL_GAMES: GameMeta[] = [
     group: 'sd3',
     subject: 'matematika',
     title: 'Racik Rasa',
-    // Ikon seni belum ada (docs/prompt-ikon-game.md).
     emoji: '🥤',
+    pic: 'racik-rasa',
     draft: true,
     template: 'ratio-mix',
     load: () => import('@/games/sd3/racik-rasa'),

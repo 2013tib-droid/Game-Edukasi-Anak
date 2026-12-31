@@ -12,14 +12,14 @@
 | Narasi | 2.478/2.478 baris punya rekaman | render #77 |
 
 - Dijual: `tk`, `sd1`, `sd2`. `sd3` cuma "Segera hadir".
-- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 3 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡, Racik Rasa 🥤), ikon seninya belum ada.
+- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 3 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡, Racik Rasa); ikon seni baru Racik Rasa.
 - Mode kunci menyala di produksi, development terbuka.
 
 ## Belum beres
 
 - [ ] **Kotak Misteri (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada (juga ikon mapel Koding & Logika). Sebelum `draft` dihapus: Deploy backend dulu (`ALLOWED_EVENTS` bertambah `main_/tamat_kotak-misteri`).
 - [ ] **Bengkel Listrik (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada. Seri/paralel = pengayaan, bukan "sesuai Kurikulum Merdeka".
-- [ ] **Racik Rasa (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada.
+- [ ] **Racik Rasa (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar.
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
 - [ ] Angka statistik gembok & game gratis di server sungguhan belum pernah dilihat.
 - [ ] Build demo itch.io belum dibuat.
