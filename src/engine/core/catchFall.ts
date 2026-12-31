@@ -22,7 +22,7 @@ import type { SceneId } from '@/engine/core/types';
 export interface CatchFallData {
   /** Benih jadwal jatuhnya (acak-tetap). */
   seed: number;
-  /** Banyak buah sampai keranjang penuh (8–14). */
+  /** Banyak buah sampai keranjang penuh. */
   target: number;
   /** Id item registry semua buah yang bisa jatuh, termasuk yang bukan pesanan. */
   fruits: string[];
@@ -56,7 +56,7 @@ export const GOLD = 'emas';
 
 /* ---------- Tetapan ---------- */
 
-export const POOL = 12;
+export const POOL = 14;
 export const FIRST_DROP_MS = 1200;
 export const RUSTLE_MS = 550;
 /** Jatuhan hujan buah. */
@@ -166,6 +166,8 @@ export interface CatchState {
   lastDue: number;
   lastLane: number;
   lastItem: string;
+  /** Jenis buah yang sudah jatuh di putaran ini. */
+  used: string[];
   /** Urutan buah kembar terakhir: paling rapat tiap empat buah. */
   lastPair: number;
   wantedSpawned: number;
@@ -214,7 +216,8 @@ function drawSix(rnd: () => number) {
 export function createCatch(data: CatchFallData, layout: CatchLayout, calm = false): CatchState {
   const rnd = seeded(data.seed);
   const windDir = rnd() < 0.5 ? -1 : 1;
-  const goldAt = data.gold ? 4 + Math.floor(rnd() * 2) : -1;
+  // Buah emas = buah keenam, jadi hujannya menutup permainan (8 buah).
+  const goldAt = data.gold ? 5 : -1;
   return {
     data,
     layout,
@@ -248,6 +251,7 @@ export function createCatch(data: CatchFallData, layout: CatchLayout, calm = fal
     lastDue: -Infinity,
     lastLane: -1,
     lastItem: '',
+    used: [],
     lastPair: 0,
     wantedSpawned: 0,
     decoyRun: 0,
@@ -276,14 +280,18 @@ function freeSlot(s: CatchState, item: string): number {
 /** Buah apa yang jatuh berikutnya. */
 function pickItem(s: CatchState, eased: boolean): string {
   const { data } = s;
-  if (data.gold && !s.rainDone && s.spawned >= s.goldAt && data.target - s.caught >= 6) return GOLD;
+  if (data.gold && !s.rainDone && s.spawned >= s.goldAt && data.target - s.caught >= 2) return GOLD;
   const r = s.draw[0]!;
   const r2 = s.draw[1]!;
   const from = (list: string[]) => {
     const fresh = list.length > 1 ? list.filter((x) => x !== s.lastItem) : list;
     return fresh[Math.floor(r2 * fresh.length)]!;
   };
-  if (!data.wanted) return from(data.fruits);
+  if (!data.wanted) {
+    // Kantong acak: semua jenis buah kebagian dulu sebelum ada yang berulang.
+    const fresh = data.fruits.filter((x) => !s.used.includes(x));
+    return from(fresh.length ? fresh : data.fruits);
+  }
   const decoys = data.fruits.filter((f) => !data.wanted!.includes(f));
   // Pesanan ≥ 60%: buah lain tak pernah dua kali berturut-turut, dan hitungan
   // berjalannya dijaga. Sebaliknya paling lama tiga pesanan berturut-turut,
@@ -372,6 +380,7 @@ function trySpawn(s: CatchState, out: CatchEvent[]): void {
   s.lastDue = due;
   s.lastLane = lane;
   s.lastItem = item;
+  if (item !== GOLD) s.used = s.used.length >= data.fruits.length ? [item] : [...s.used, item];
   s.draw = drawSix(s.rnd);
   out.push({ type: 'spawn', slot, lane, due, wanted, fall, start: s.now, eased });
 }
@@ -395,6 +404,7 @@ function stepRain(s: CatchState, dt: number, out: CatchEvent[]): void {
     s.rain = 0;
     s.lastDue = s.now + 900;
     out.push({ type: 'rain-end' });
+    finishIfFull(s, out);
   }
 }
 
@@ -414,10 +424,14 @@ function land(s: CatchState, i: number, out: CatchEvent[], rain: boolean): void 
     s.rainDone = true;
     out.push({ type: 'gold' });
   }
-  if (s.caught >= s.data.target && !s.done) {
-    s.done = true;
-    out.push({ type: 'done' });
-  }
+  finishIfFull(s, out);
+}
+
+/** Keranjang penuh = selesai — tapi hujan buahnya dibiarkan habis dulu. */
+function finishIfFull(s: CatchState, out: CatchEvent[]): void {
+  if (s.done || s.rain > 0 || s.caught < s.data.target) return;
+  s.done = true;
+  out.push({ type: 'done' });
 }
 
 function stepFruit(s: CatchState, i: number, dt: number, out: CatchEvent[]): void {

@@ -426,8 +426,8 @@ const ALL_GAMES: GameMeta[] = [
     load: () => import('@/games/sd1/timbangan-seimbang'),
   },
   {
-    // Jeda menyegarkan: geser keranjang, tangkap buah yang jatuh. Tak bisa
-    // kalah — template `catch-fall` (2026-12-31). Ikon seni: keranjang rotan
+    // Jeda menyegarkan: geser keranjang, tangkap buah yang jatuh. SATU kali
+    // main, tak bisa kalah — template `catch-fall` (2026-12-31). Ikon seni: keranjang rotan
     // berwajah + apel jatuh; 🧺 cadangan.
     id: 'tangkap-buah',
     group: 'sd1',
