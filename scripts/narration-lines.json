@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-29",
-  "count": 2323,
-  "chars": 98515,
+  "generated": "2026-12-31",
+  "count": 2332,
+  "chars": 98785,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -13375,6 +13375,87 @@
       "voice": "gadis",
       "games": [
         "lompat-katak"
+      ]
+    },
+    {
+      "key": "b06d9b1526f9",
+      "text": "Aduh, kotor sekali! Ayo gosok sampai berbusa!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "788ad50f9ee3",
+      "text": "Dandani sesukamu!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "6b9ca1345526",
+      "text": "Keringkan dengan handuk!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "cb835812b85b",
+      "text": "Sekarang siram busanya!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "dff8ceef6f7a",
+      "text": "Temannya juga mau mandi. Ayo gosok!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "734da600526e",
+      "text": "Wah, penuh lumpur! Ayo gosok sampai berbusa!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "6c13e35ab71a",
+      "text": "Wah, sudah bersih dan wangi!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "2d69bf7c99b7",
+      "text": "Wah, sudah bersih mengilap!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
+      ]
+    },
+    {
+      "key": "e3b68d2c6d7c",
+      "text": "Wah, wangi dan lucu sekali!",
+      "scope": "mandi-busa",
+      "voice": "gadis",
+      "games": [
+        "mandi-busa"
       ]
     },
     {
