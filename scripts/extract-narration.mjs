@@ -116,6 +116,7 @@ const mod = await load(
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
+    `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -339,6 +340,13 @@ for (const config of mod.configs) {
         if (t.kind === 'pour' && t.recipe.susu !== undefined) add(L.off, config.id, voice);
         if (t.kind === 'pour' && t.goal === 'gelas') for (const l of [L.few, L.many]) add(l, config.id, voice);
       }
+      continue;
+    }
+    // sea-chart (Kapal Penjelajah): each typical mistake has its own sentence
+    // (seaLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'sea-chart') {
+      for (const st of level.data.steps) for (const line of mod.seaLines(st.task)) add(line, config.id, voice);
       continue;
     }
     // robot-depot (Robot Gudang): every way a program can fail is named aloud

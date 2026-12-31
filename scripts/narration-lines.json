@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2563,
-  "chars": 110072,
+  "count": 2635,
+  "chars": 113252,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -9433,6 +9433,654 @@
       "voice": "gadis",
       "games": [
         "kali-kilat"
+      ]
+    },
+    {
+      "key": "ac1b15f89a01",
+      "text": "Arahnya terbalik.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "c353c3164927",
+      "text": "Bawa kapal ke titik mendatar dua, tegak lima.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "e0b72e1ee815",
+      "text": "Bawa kapal ke titik mendatar empat, tegak enam.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "01be079602de",
+      "text": "Bawa kapal ke titik mendatar empat, tegak negatif satu.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "5012b1ba562c",
+      "text": "Bawa kapal ke titik mendatar enam, tegak satu.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "966cda7f6c08",
+      "text": "Bawa kapal ke titik mendatar lima, tegak tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "20241a229026",
+      "text": "Bawa kapal ke titik mendatar negatif dua, tegak negatif empat.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "b995702dd303",
+      "text": "Bawa kapal ke titik mendatar negatif empat, tegak tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "9921dbeb99f4",
+      "text": "Bawa kapal ke titik mendatar negatif satu, tegak negatif dua.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "0ad6de7a7a31",
+      "text": "Bawa kapal ke titik mendatar negatif tiga, tegak dua.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "738c55fd39d3",
+      "text": "Bawa kapal ke titik mendatar satu, tegak empat.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "18ea668a8e1d",
+      "text": "Bawa kapal ke titik mendatar satu, tegak negatif tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "13fc92b3d33b",
+      "text": "Bawa kapal ke titik mendatar tiga, tegak dua.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "114d8420750a",
+      "text": "Bawa kapal selam ke negatif dua puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "9208d387ff2d",
+      "text": "Bawa kapal selam ke negatif empat puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "195aed9e1297",
+      "text": "Bawa kapal selam ke negatif enam puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "50332071c0ae",
+      "text": "Bawa kapal selam ke negatif lima puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "a524a78bef80",
+      "text": "Bawa kapal selam ke negatif tiga puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "14d596d46f21",
+      "text": "Belum cocok. Titik yang kamu tulis ada di bendera.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "91bbdf86db36",
+      "text": "Belum di sana. Lihat letak kapalmu di buku log.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "c96820dea711",
+      "text": "Berapa meter jarak lampu ke peti?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "73a336f9b919",
+      "text": "Dari pulau, dua petak ke kiri, tiga petak ke bawah. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "e7f5decd0fc1",
+      "text": "Dari pulau, empat petak ke kanan, tiga petak ke bawah. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "717a1b9889f5",
+      "text": "Dari pulau, tiga petak ke kanan, dua petak ke atas. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "e0be3fb2ec11",
+      "text": "Dari pulau, tiga petak ke kanan, empat petak ke bawah. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "f674674b5f89",
+      "text": "Dari pulau, tiga petak ke kiri, dua petak ke atas. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "3fecbb8a096e",
+      "text": "Dari pulau, tiga petak ke kiri, tiga petak ke atas. Petak mana?",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "7d92a7ab7618",
+      "text": "Hampir! Petak awal jangan ikut dihitung.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "5ab7bc90e19c",
+      "text": "Itu seberang garis yang satunya.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "ef3914b0cd07",
+      "text": "Jaraknya ke garis harus sama.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "88a3e1522a59",
+      "text": "Kait ada di dua puluh meter. Turunkan enam puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "97f96b6fee94",
+      "text": "Kait ada di dua puluh meter. Turunkan lima puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "0618a50f04fa",
+      "text": "Kait ada di negatif dua puluh meter. Naikkan empat puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "14a65ea2f241",
+      "text": "Kait ada di negatif empat puluh meter. Naikkan enam puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "dd38267bcf71",
+      "text": "Kait ada di negatif tiga puluh meter. Naikkan lima puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "e0dfd4c4d7bb",
+      "text": "Kait ada di sepuluh meter. Turunkan empat puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "a1745c52c08f",
+      "text": "Kait ada di sepuluh meter. Turunkan lima puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "3b013deefc37",
+      "text": "Kait ada di tiga puluh meter. Turunkan enam puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "29c09ab1a9a9",
+      "text": "Kait ada di tiga puluh meter. Turunkan lima puluh meter.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "b54e389f2e26",
+      "text": "Kapalnya cuma bisa lurus, mendatar atau tegak.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "9a1a3e3e382e",
+      "text": "Kena karang! Coba titik belok yang lain.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "fd13fd4a5c37",
+      "text": "Kirim kapal ke petak B lima.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "7154ade618a6",
+      "text": "Kirim kapal ke petak B tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "af5c49ee8f53",
+      "text": "Kirim kapal ke petak C empat.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "cc64603200fd",
+      "text": "Kirim kapal ke petak D satu.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "1473d6438c49",
+      "text": "Kirim kapal ke petak E tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "e3a3cdd40651",
+      "text": "Kirim kapal ke petak F dua.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "a8e55d874532",
+      "text": "Kunci peti ada di seberang garis mendatar dari pelampung.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "bf7d88b113b2",
+      "text": "Kunci peti ada di seberang garis tegak dari pelampung.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "f88b93775958",
+      "text": "Lanjut ke petak A empat.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "6e8018f6d85f",
+      "text": "Lanjut ke petak B enam.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "1388662d8596",
+      "text": "Lanjut ke petak C lima.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "40c63fd47c9f",
+      "text": "Lanjut ke petak D enam.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "32481c16e7a1",
+      "text": "Lanjut ke petak E dua.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "b8d8db28264f",
+      "text": "Lanjut ke petak F tiga.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "284277d6bc3c",
+      "text": "Lihat tandanya. Negatif ada di kiri atau di bawah nol.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "5d9472dd640b",
+      "text": "Masih ada yang lebih dalam dari itu.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "c85b131dcec6",
+      "text": "Pasang pelampung kembar di seberang garis mendatar.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "6d84efabe124",
+      "text": "Pasang pelampung kembar di seberang garis tegak.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "ed15f35887a5",
+      "text": "Pelampung itu ada di titik mana? Tulis!",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "c9a50014b4fa",
+      "text": "Pulau ini ada di petak mana? Tulis di buku log.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "8eb5939d5d29",
+      "text": "Sekarang bawa kapal ke titik di kartu.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "14e37e783274",
+      "text": "Sekarang tulis titik belok menuju peti.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "169b06c8dd10",
+      "text": "Terbalik. Angka pertama mendatar, yang kedua tegak.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "49334cf493b3",
+      "text": "Terbalik. Hurufnya mendatar, angkanya tegak.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "8dee24a01b8e",
+      "text": "Terlalu dalam.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "77d52b82e1ac",
+      "text": "Terlalu tinggi.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "750a3d41ab99",
+      "text": "Tulis titik belok supaya kapal tidak kena karang.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "bf3be3742dad",
+      "text": "Tulis titik kembarannya di seberang garis mendatar.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "eb14632a9baa",
+      "text": "Tulis titik kembarannya di seberang garis tegak.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "4a5fcb95beaa",
+      "text": "Urutkan dari yang paling dalam.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
+      ]
+    },
+    {
+      "key": "a1e6766fea58",
+      "text": "Yang ini perlu dua titik belok.",
+      "scope": "kapal-penjelajah",
+      "voice": "gadis",
+      "games": [
+        "kapal-penjelajah"
       ]
     },
     {
