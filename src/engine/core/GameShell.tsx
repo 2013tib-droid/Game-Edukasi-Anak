@@ -86,6 +86,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   maze: lazy(() => import('@/engine/templates/Maze')),
   'face-feel': lazy(() => import('@/engine/templates/FaceFeel')),
   'balance-scale': lazy(() => import('@/engine/templates/BalanceScale')),
+  'mystery-box': lazy(() => import('@/engine/templates/MysteryBox')),
   'compass-map': lazy(() => import('@/engine/templates/CompassMap')),
   pottery: lazy(() => import('@/engine/templates/Pottery')),
   'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),

@@ -546,3 +546,16 @@ di BLOK GAYA).
 - **Roda putarnya wajib terlihat** — itu yang membedakannya dari vas bunga biasa.
 - Pasang: `scripts/cut-item.py <art> public/assets/games/bengkel-gerabah.webp 320`, tempel
   di atas latar berwarna, lalu tambah `pic: 'bengkel-gerabah',` di entri registry-nya.
+
+## `kotak-misteri` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+
+Tempel BLOK GAYA + EKOR PROMPT seperti biasa, lalu:
+
+> Satu peti kayu tertutup yang imut, berwajah (mata besar berkilau, senyum kecil)
+> di papan depannya. Tutupnya sedikit terangkat dan cahaya kuning keluar dari
+> celahnya. Papan kayunya polos, tanpa tulisan, tanpa angka, tanpa tanda tanya.
+> Hanya satu peti, bentuknya hampir persegi. Warna cokelat madu dan biru kehijauan,
+> tanpa ungu.
+
+Jangan menggambar timbangan: itu ikon Timbangan Seimbang. Pasang ke
+`public/assets/games/kotak-misteri.webp`, lalu isi `pic: 'kotak-misteri'` di registry.

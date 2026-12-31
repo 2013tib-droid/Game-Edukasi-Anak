@@ -674,6 +674,19 @@ const ALL_GAMES: GameMeta[] = [
     template: 'pottery',
     load: () => import('@/games/sd2/bengkel-gerabah'),
   },
+  // --- SD Kelas 5 & 6 (docs/rencana-game-sd-kelas-5-6.md) ---
+  {
+    // Pra-aljabar: timbangan yang harus TETAP seimbang (template `mystery-box`,
+    // 2026-12-31). Demo gratis `sd3`. `draft` sampai pemilik mengeceknya di HP.
+    id: 'kotak-misteri',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Kotak Misteri',
+    emoji: '📦',
+    template: 'mystery-box',
+    draft: true,
+    load: () => import('@/games/sd3/kotak-misteri'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

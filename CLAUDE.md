@@ -44,7 +44,7 @@ Aturan di `.claude/rules/` termuat otomatis saat file terkait dibuka dengan alat
 | `tk` | Playgroup dan TK | usia 4–7 |
 | `sd1` | SD Kelas 1 & 2 | usia 6–8 |
 | `sd2` | SD Kelas 3 & 4 | usia 8–10, ber-mapel |
-| `sd3` | SD Kelas 5 & 6 | tampil "Segera hadir", nol game, **belum dijual** |
+| `sd3` | SD Kelas 5 & 6 | tampil "Segera hadir", game pertamanya masih `draft`, **belum dijual** |
 
 - Sumber: `src/data/groups.json`. Judul = jenjang sekolah, umur jadi bagian pertama deskripsi. Istilah "SD Awal/Tengah/Akhir" dipensiunkan.
 - **Id kelompok, id game, dan id level TIDAK PERNAH diubah atau dinomori ulang** walau judulnya ganti: bintang anak, sesi, route, dan folder suara menempel ke id. Jangan memberi id game yang diawali `bonus-`, atau bernama `shared`/`engine`.
@@ -54,7 +54,7 @@ Aturan di `.claude/rules/` termuat otomatis saat file terkait dibuka dengan alat
 ## Sistem Kunci Game
 
 - **`src/data/access.ts` = satu-satunya tempat keputusan akses.** `canPlayGame()` keputusan akhirnya; jangan menaruh keputusan akses di tempat lain, jangan menghidupkan field `freeDemo`.
-- `FREE_GAME_IDS`: `hutan-hewan` (TK), `tulis-huruf` (SD 1-2), `toko-kembalian` + `kebun-ilmu` (SD 3-4). Tiap kelompok yang dijual WAJIB punya demo gratis, tanpa login, tidak dipotong. Demo antar-kelompok diusahakan beda template.
+- `FREE_GAME_IDS`: `hutan-hewan` (TK), `tulis-huruf` (SD 1-2), `toko-kembalian` + `kebun-ilmu` (SD 3-4), `kotak-misteri` (SD 5-6, masih `draft`). Tiap kelompok yang dijual WAJIB punya demo gratis, tanpa login, tidak dipotong. Demo antar-kelompok diusahakan beda template.
 - `DEFAULT_LOCK_MODE = 'kunci'`. **Jangan diubah.** `'buka'` cuma tombol darurat. Development selalu terbuka (`VITE_FORCE_OPEN`), gembok hanya di produksi.
 
 ## Standar UX Anak (WAJIB)
@@ -83,7 +83,7 @@ Aturan di `.claude/rules/` termuat otomatis saat file terkait dibuka dengan alat
 - Soal tidak monoton: selalu campur target dengan 2–3 jenis pengecoh, jumlah target dilebihkan dari yang diminta.
 - **Teks/narasi/gambar soal tidak boleh membocorkan jawaban**, termasuk lewat posisi kartu.
 - Pengecoh berasal dari kesalahan khas anak, tidak kembar, dan benar-benar salah.
-- Batas bilangan: SD 1-2 = **30**, SD 3-4 = **1.000** (nominal rupiah dikecualikan).
+- Batas bilangan: SD 1-2 = **30**, SD 3-4 = **1.000**, SD 5-6 = lihat `docs/rencana-game-sd-kelas-5-6.md` bagian 5 (nominal rupiah dikecualikan).
 - Game menyegarkan (Mandi Busa, Tangkap Buah, Bengkel Gerabah) sengaja tanpa salah, waktu, skor, dan soal. **Jangan ditambahi soal.**
 
 ## Rahasia & Data (PALING MAHAL KALAU SALAH)

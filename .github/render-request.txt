@@ -1,9 +1,13 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #75 — game baru Kotak Misteri, SD Kelas 5 & 6 (21 baris baru, semuanya
+scope kotak-misteri; nol baris lama berubah atau pindah scope).
+only: kotak-misteri
+
 render #74 — Bengkel Gerabah (scope bengkel-gerabah): 22 baris sudah dirender di
 branch-nya, ditambah 1 kalimat penutup (`cheer`). Perintah "only" milik #73
 dihapus: workflow memakai yang PERTAMA ditemukan di seluruh berkas.
-only: bengkel-gerabah
+(perintah only milik #74 dihapus)
 
 render #73 — Mandi Busa, game TK baru (9 baris baru, semuanya scope mandi-busa).
 
