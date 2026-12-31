@@ -655,3 +655,20 @@ GAYA SD 5-6, lalu:
 
 Jangan menggambar kompas: itu ikon Kurir Kompas. Tiangnya jangan membentuk lubang
 tertutup dengan tali (latar yang terkurung tetap putih).
+
+## `gerbang-logika` (SD Kelas 5 & 6), BELUM ADA GAMBARNYA
+
+GAYA SD 5-6, lalu:
+
+> Objek: satu pintu museum berdaun dua yang kokoh, terlihat dari depan. Kusennya batu
+> berwarna krem hangat dengan atap segitiga pendek. Kedua daun pintunya biru tua dengan
+> bingkai emas polos, sedikit terbuka sehingga ada cahaya kuning hangat di celahnya. Di
+> tengah atap segitiga ada satu lampu bulat hijau yang menyala. Di depan pintu, menempel
+> pada bagian bawah kusen, ada satu tiket emas polos berukuran besar. Pintu dan tiket
+> tanpa huruf, tanpa angka, tanpa simbol. Hanya satu pintu dan satu tiket, bentuk
+> keseluruhannya hampir persegi. Warna utama biru tua, krem, dan emas, tanpa ungu.
+
+Kusennya krem (bukan putih) supaya tepinya tidak ikut terpotong bersama latar. Jangan
+menggambar kabel atau bohlam: itu ikon Bengkel Listrik.
+Pasang: `cut-item.py <art> public/assets/games/gerbang-logika.webp 320`, tempel di atas
+latar berwarna, lalu tambah `pic: 'gerbang-logika',` di entri registry-nya.

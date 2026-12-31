@@ -23,6 +23,7 @@ import type { RatioMixData } from '@/engine/core/ratio';
 import type { RobotDepotData } from '@/engine/core/depot';
 import type { NewsDeskData } from '@/engine/core/newsDesk';
 import type { SeaChartData } from '@/engine/core/sea';
+import type { LogicGateData } from '@/engine/core/gate';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -63,6 +64,7 @@ export type TemplateId =
   | 'robot-depot' // program robot: ulangi, kalau, hitung; satu program untuk tiga kiriman (Robot Gudang)
   | 'news-desk' // editor koran: judul, fakta/pendapat, bukti, sumber (Meja Redaksi)
   | 'sea-chart' // peta laut berpetak: taruh kapal, tulis titik, cermin, titik belok, kedalaman (Kapal Penjelajah)
+  | 'logic-gate' // aturan pintu museum: DAN, ATAU, BUKAN, tabel kebenaran, dua gerbang (Gerbang Logika)
   | 'ratio-mix' // racik minuman: tuang, bandingkan, bagi menurut rasio (Racik Rasa)
   | 'pottery'; // bentuk tanah liat di roda putar dengan jari, warnai, bakar — tanpa salah (Bengkel Gerabah)
 
@@ -1638,6 +1640,8 @@ export interface LevelDataMap {
   'news-desk': NewsDeskData;
   /** Kapal Penjelajah — data & aturannya di `src/engine/core/sea.ts`. */
   'sea-chart': SeaChartData;
+  /** Gerbang Logika — data & aturannya di `src/engine/core/gate.ts`. */
+  'logic-gate': LogicGateData;
 }
 
 /* ---------- Game config ---------- */

@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 10 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), game 4 (Kapal Penjelajah), game 5 (Meja Redaksi), game 6 (Robot Gudang), dan game 15 (Gerbang Logika) sudah dibuat, masih `draft`.** 9 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -217,7 +217,7 @@ Pemilik: *"koding dan logika tambah 2 game lagi, yang setara SMP atau SMA boleh,
 kan kaitannya dengan logic."* Keduanya mulai dari nol; yang naik kelas adalah
 puncaknya.
 
-**15. Gerbang Logika**
+**15. Gerbang Logika** ✅ dibuat 2026-12-31 (`docs/riwayat/game/gerbang-logika.md`), template baru `logic-gate`
 - Slot: satu syarat → DAN ("punya tiket DAN tinggi cukup") → ATAU → BUKAN →
   gabungan dua aturan → aturan salah yang harus diperbaiki → tabel kebenaran →
   dua gerbang bertingkat → misi: mengatur seluruh pintu museum.
@@ -238,11 +238,12 @@ puncaknya.
 - Engine: template baru. Biaya sedang.
 
 **Dasar tingkatnya:** logika Boolean & data biner disebut di kurikulum Inggris
-KS3, usia 11–14 (🟡, dari situs non-pemerintah). Pelajaran sandi geser micro:bit
+KS3, usia 11–14 (✅, dokumen gov.uk dibaca 2026-12-31). Pelajaran sandi geser micro:bit
 ditujukan untuk 11–14 tahun ✅, dan kartu biner CS Unplugged malah untuk 8–10
 tahun ✅. Label "SMA" untuk tabel kebenaran & gerbang bertingkat itu penilaian
-sendiri 🟡; CP Informatika SMP/SMA yang terbaca tidak menyebut topiknya satu per
-satu.
+sendiri 🟡. **Koreksi (BSKAP 046/2025 dibaca):** CP Koding & KA dan Informatika
+SMP/SMA tidak menyebutnya; aljabar Boolean, gerbang logika & tabel kebenaran ada di
+CP **SMK** Teknik Elektronika Fase E. California 6-8.AP.12 menyebut AND, OR, NOT ✅.
 
 **Kalau dipasarkan**, sebut "tantangan logika tingkat lanjut", bukan "materi
 SMA", sampai CP resminya dicek.

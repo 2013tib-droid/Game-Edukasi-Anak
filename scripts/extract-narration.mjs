@@ -115,6 +115,7 @@ const mod = await load(
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
+    `\nexport { gateLines } from ${JSON.stringify(path.resolve('src/engine/core/gate.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
@@ -354,6 +355,14 @@ for (const config of mod.configs) {
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'robot-depot') {
       for (const st of level.data.steps) for (const line of mod.depotLines(st)) add(line, config.id, voice);
+      continue;
+    }
+
+    // logic-gate (Gerbang Logika): every reply and the meaning of dan/atau/bukan
+    // (gateLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'logic-gate') {
+      for (const st of level.data.steps) for (const line of mod.gateLines(st)) add(line, config.id, voice);
       continue;
     }
 

@@ -107,6 +107,11 @@ jobs:
       - name: Periksa soal robot gudang
         run: node scripts/check-depot-levels.mjs
 
+      # Gerbang Logika: SEMUA cara mengisi aturan dicoba dan dihitung ulang
+      # dengan cara lain; yang lulus harus senilai untuk semua kemungkinan.
+      - name: Periksa soal gerbang logika
+        run: node scripts/check-gate-levels.mjs
+
       # Meja Redaksi: tiap soal punya tepat satu jawaban, panjang judul tidak
       # membocorkan jawabannya, jebakannya ada, dan teksnya muat di HP kecil.
       - name: Periksa soal meja redaksi

@@ -93,6 +93,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'robot-depot': lazy(() => import('@/engine/templates/RobotDepot')),
   'news-desk': lazy(() => import('@/engine/templates/NewsDesk')),
   'sea-chart': lazy(() => import('@/engine/templates/SeaChart')),
+  'logic-gate': lazy(() => import('@/engine/templates/LogicGate')),
   'ratio-mix': lazy(() => import('@/engine/templates/RatioMix')),
   'bubble-bath': lazy(() => import('@/engine/templates/BubbleBath')),
   'catch-fall': lazy(() => import('@/engine/templates/CatchFall')),

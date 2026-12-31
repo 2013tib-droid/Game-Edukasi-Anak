@@ -1,0 +1,757 @@
+/*
+ * Gerbang Logika (`logic-gate`). Tinggi `.gl-wrap` pasti (100dvh − topbar), sisa
+ * tinggi diambil gambar pintunya (`.gl-stage`), jadi tak pernah scroll.
+ * `--tile` = tinggi kotak aturan, `--person` = tinggi kartu pengunjung.
+ */
+.gl-wrap {
+  --tile: 60px;
+  --person: 74px;
+  --tr: 42px;
+  height: calc(100dvh - 92px - env(safe-area-inset-bottom));
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+.gl-wrap[data-gates='2'] {
+  --tile: 54px;
+}
+.gl-bg {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* Museum malam hari: dinding biru tua, sorot lampu keemasan. */
+  background:
+    radial-gradient(60% 34% at 50% 16%, rgba(255, 214, 120, 0.28), transparent 72%),
+    repeating-linear-gradient(90deg, rgba(255, 255, 255, 0.035) 0 2px, transparent 2px 54px),
+    linear-gradient(180deg, #1d4560 0%, #16354c 60%, #122a3d 100%);
+}
+
+.gl-head {
+  flex: none;
+  width: 100%;
+  max-width: 600px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+.gl-chip {
+  padding: 0 14px;
+  border-radius: 999px;
+  background: #c9622b;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 22px;
+}
+.gl-prompt,
+.gl-note {
+  margin: 0;
+  box-sizing: border-box;
+  padding: 5px 12px;
+  border-radius: 14px;
+  text-align: center;
+  font-weight: 800;
+  font-size: clamp(16px, 4.6vw, 22px);
+  line-height: 1.2;
+}
+.gl-prompt {
+  background: #fff8e6;
+  color: #26333d;
+}
+/* Tanggapan menumpang di atas gambar pintu: tingginya tak menggeser apa pun. */
+.gl-note {
+  position: absolute;
+  z-index: 3;
+  top: calc(100% + 4px);
+  width: max-content;
+  max-width: 100%;
+  background: #ffe9ad;
+  color: #7a3b10;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.3);
+}
+.gl-note--empty {
+  display: none;
+}
+
+/* ---------- Pintu ---------- */
+.gl-stage {
+  flex: 1 1 0;
+  min-height: 56px;
+  max-height: 260px;
+  width: 100%;
+  max-width: 680px;
+  overflow: hidden;
+  border-radius: 14px;
+}
+.gl-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+.gl-leaf {
+  transition: transform 0.28s ease-in-out;
+}
+.gl-leaf--left {
+  transform: translateX(-29px);
+}
+.gl-leaf--right {
+  transform: translateX(29px);
+}
+.gl-walker {
+  animation: gl-arrive 0.3s ease-out;
+  transition: transform 0.42s ease-in 0.12s, opacity 0.2s linear 0.42s;
+}
+.gl-walker--in {
+  transform: translateX(90px);
+  opacity: 0;
+}
+.gl-walker--stay {
+  transition: transform 0.3s ease-out;
+  transform: translateX(-26px);
+}
+@keyframes gl-arrive {
+  from {
+    transform: translateX(-120px);
+    opacity: 0;
+  }
+}
+
+/* ---------- Pengunjung ---------- */
+.gl-crowd {
+  flex: none;
+  width: 100%;
+  max-width: 560px;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 6px;
+}
+.gl-crowd[data-count='5'],
+.gl-crowd[data-count='6'] {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.gl-visitor {
+  position: relative;
+  height: var(--person);
+  min-width: 0;
+  padding: 2px 2px 3px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  border: 3px solid #6f95a8;
+  border-radius: 12px;
+  background: #eaf3f5;
+  font-family: inherit;
+  color: #26333d;
+}
+.gl-visitor--touch {
+  background: #fff;
+  border-color: #d9b25f;
+  box-shadow: 0 3px 0 #a98a52;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gl-visitor--on {
+  background: #ffe9ad;
+  border-color: #43a047;
+}
+.gl-visitor--on::before {
+  content: '✓';
+  position: absolute;
+  left: -5px;
+  top: -5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #f0a92b;
+  color: #3d2703;
+  font-weight: 900;
+  font-size: 17px;
+  line-height: 24px;
+}
+.gl-bust {
+  flex: 1 1 0;
+  min-height: 0;
+  display: block;
+}
+.gl-bag {
+  flex: none;
+  width: 100%;
+  height: 27px;
+  display: flex;
+  justify-content: center;
+  gap: 1px;
+}
+.gl-thing {
+  flex: none;
+  width: 27px;
+  height: 27px;
+  display: block;
+}
+.gl-bag .gl-thing {
+  flex: 0 1 27px;
+  min-width: 0;
+}
+.gl-badge {
+  position: absolute;
+  right: -4px;
+  top: -5px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #2e8b3d;
+  color: #fff;
+  font-weight: 900;
+  font-size: 16px;
+  line-height: 24px;
+  text-align: center;
+}
+.gl-badge--no {
+  background: #cf2f2f;
+}
+.gl-is-now {
+  outline: 4px solid #ffd257;
+}
+.gl-is-bad,
+.gl-visitor.gl-is-bad {
+  border-color: #e02424;
+  outline: 4px solid #ff8a6b;
+}
+
+/* Empat kartu sebaris: tiga barang harus tetap terbaca. */
+.gl-crowd[data-count='7'],
+.gl-crowd[data-count='8'] {
+  gap: 5px;
+}
+.gl-crowd[data-count='7'] .gl-visitor,
+.gl-crowd[data-count='8'] .gl-visitor {
+  padding-inline: 0;
+}
+.gl-crowd[data-count='7'] .gl-bag,
+.gl-crowd[data-count='8'] .gl-bag {
+  gap: 0;
+}
+
+/* ---------- Tabel ---------- */
+.gl-table {
+  flex: none;
+  width: 100%;
+  max-width: 460px;
+  box-sizing: border-box;
+  padding: 5px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  border-radius: 14px;
+  background: #eaf3f5;
+  color: #26333d;
+}
+.gl-tr {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1.25fr;
+  align-items: center;
+  height: var(--tr);
+  border-radius: 9px;
+  background: #fff;
+}
+.gl-tr--head {
+  height: auto;
+  background: none;
+}
+.gl-th {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 1.05;
+}
+.gl-td {
+  text-align: center;
+  font-weight: 900;
+  font-size: 21px;
+  color: #8a969d;
+}
+.gl-td--yes {
+  color: #2e8b3d;
+}
+.gl-door {
+  box-sizing: border-box;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 3px solid transparent;
+  border-radius: 9px;
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 18px;
+  color: #26333d;
+}
+.gl-door--btn {
+  border: 3px dashed #c08a1e;
+  background: #fff8e6;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gl-door--open {
+  background: #d3f0d8;
+  color: #1c6a2b;
+}
+.gl-door--shut {
+  background: #f8d9d4;
+  color: #9c2020;
+}
+.gl-door--btn.gl-door--open,
+.gl-door--btn.gl-door--shut {
+  border-style: solid;
+}
+
+/* ---------- Papan aturan ---------- */
+.gl-rule {
+  flex: none;
+  width: 100%;
+  max-width: 460px;
+  box-sizing: border-box;
+  padding: 3px 7px 7px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  border-radius: 14px;
+  border: 2px solid #d9b25f;
+  background: #0e2536;
+}
+.gl-rule__title {
+  text-align: center;
+  color: #ffd98a;
+  font-weight: 900;
+  font-size: 15px;
+  line-height: 18px;
+}
+.gl-gate {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 5px;
+}
+.gl-gate__name {
+  flex: none;
+  width: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3px;
+  color: #ffd98a;
+  font-weight: 900;
+  font-size: 17px;
+}
+.gl-lamp {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #54707f;
+}
+[data-lamp='on'] .gl-lamp {
+  background: #43c463;
+}
+[data-lamp='off'] .gl-lamp {
+  background: #ef4444;
+}
+.gl-tile {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 190px;
+  height: var(--tile);
+  box-sizing: border-box;
+  padding: 1px 3px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 3px solid transparent;
+  border-radius: 11px;
+  background: #cfe3ea;
+  color: #1f2f35;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.08;
+  text-align: center;
+}
+.gl-tile__text {
+  min-width: 0;
+}
+.gl-tile--join {
+  flex: 0 0 64px;
+  background: #f5b52e;
+  font-weight: 900;
+  font-size: 18px;
+}
+.gl-tile--pass {
+  background: #bfe6d3;
+}
+.gl-not {
+  display: block;
+  color: #b91c1c;
+  font-weight: 900;
+}
+.gl-slot {
+  border: 3px dashed #ffe28a;
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffe28a;
+  font-size: 22px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gl-slot--full {
+  border: 3px solid #fff;
+  background: #dff1f5;
+  color: #1f2f35;
+  font-size: 15px;
+}
+.gl-slot--full.gl-tile--join {
+  background: #f5b52e;
+  font-size: 18px;
+}
+.gl-slot--active {
+  outline: 4px solid #ffc83d;
+}
+.gl-slot--need {
+  animation: gl-shake 0.4s;
+  border-color: #ff8a6b;
+}
+.gl-slot--look {
+  animation: gl-pulse 0.9s ease-in-out infinite;
+  border-color: #ff8a6b;
+}
+.gl-slot:disabled {
+  cursor: default;
+}
+
+/* ---------- Bawah ---------- */
+.gl-bottom {
+  flex: none;
+  width: 100%;
+  max-width: 560px;
+  min-height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.gl-task {
+  margin: 0;
+  color: #ffe9ad;
+  text-align: center;
+  font-weight: 900;
+  font-size: 18px;
+  line-height: 1.2;
+}
+.gl-cards {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+}
+.gl-card {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 170px;
+  min-height: 66px;
+  padding: 2px;
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  border: 3px solid #d9b25f;
+  border-radius: 14px;
+  background: #fff;
+  color: #243b45;
+  font-family: inherit;
+  font-weight: 800;
+  font-size: 15px;
+  line-height: 1.02;
+  box-shadow: 0 3px 0 #a98a52;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gl-card .gl-thing {
+  width: 25px;
+  height: 25px;
+}
+.gl-card--join {
+  font-weight: 900;
+  font-size: 24px;
+}
+.gl-card--on {
+  background: #ffe9ad;
+  border-color: #e0a100;
+}
+.gl-run {
+  min-width: 210px;
+  min-height: 62px;
+  padding: 0 24px;
+  border: 0;
+  border-radius: 18px;
+  background: linear-gradient(#ffd257, #f0a92b);
+  box-shadow: 0 4px 0 #a8720a;
+  color: #4a2f05;
+  font-family: inherit;
+  font-weight: 900;
+  font-size: 22px;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+.gl-run--fast {
+  background: linear-gradient(#e8f1f3, #c6d9de);
+  box-shadow: 0 4px 0 #8fa6ad;
+  color: #243b45;
+}
+
+.gl-pulse {
+  animation: gl-pulse 0.9s ease-in-out infinite;
+}
+@keyframes gl-pulse {
+  50% {
+    scale: 1.05;
+    box-shadow: 0 0 0 6px rgba(255, 200, 61, 0.65);
+  }
+}
+@keyframes gl-shake {
+  25% {
+    translate: -5px 0;
+  }
+  75% {
+    translate: 5px 0;
+  }
+}
+
+@media (max-width: 420px) {
+  .gl-wrap[data-gates='2'] .gl-tile .gl-thing {
+    width: 21px;
+  }
+  .gl-wrap[data-gates='2'] .gl-tile {
+    padding: 0 1px;
+    gap: 2px;
+  }
+}
+
+/* HP pendek. */
+@media (max-height: 620px) {
+  .gl-wrap {
+    --tile: 52px;
+    --person: 62px;
+    --tr: 38px;
+    gap: 5px;
+  }
+  .gl-wrap[data-gates='2'] {
+    --tile: 46px;
+  }
+  .gl-prompt,
+  .gl-note {
+    font-size: 16px;
+    line-height: 1.15;
+    padding: 3px 10px;
+  }
+  .gl-bottom {
+    min-height: 66px;
+  }
+  .gl-stage {
+    min-height: 40px;
+  }
+  .gl-chip {
+    line-height: 18px;
+    font-size: 15px;
+  }
+  .gl-card .gl-thing {
+    width: 22px;
+    height: 22px;
+  }
+}
+@media (max-width: 350px) {
+  .gl-tile,
+  .gl-slot--full,
+  .gl-card {
+    font-size: 14px;
+  }
+  .gl-tile--join,
+  .gl-slot--full.gl-tile--join {
+    flex-basis: 54px;
+    padding: 0;
+    font-size: 15px;
+  }
+  .gl-wrap[data-gates='2'] .gl-tile .gl-thing {
+    width: 17px;
+  }
+  .gl-wrap[data-gates='2'] .gl-gate {
+    gap: 3px;
+  }
+  .gl-wrap[data-gates='2'] .gl-gate__name {
+    width: 17px;
+  }
+  .gl-card--join {
+    font-size: 22px;
+  }
+  .gl-tile {
+    padding: 0 1px;
+    gap: 2px;
+  }
+  .gl-tile .gl-thing {
+    width: 21px;
+    height: 24px;
+  }
+}
+
+/* Tablet. */
+@media (min-width: 600px) and (min-height: 700px) {
+  .gl-wrap,
+  .gl-wrap[data-gates='2'] {
+    --tile: 84px;
+    --person: 146px;
+    --tr: 62px;
+    gap: 14px;
+    justify-content: safe center;
+  }
+  .gl-crowd,
+  .gl-rule,
+  .gl-table {
+    max-width: 660px;
+  }
+  .gl-rule {
+    padding: 8px 14px 14px;
+    gap: 9px;
+  }
+  .gl-tile,
+  .gl-slot--full,
+  .gl-card {
+    font-size: 21px;
+  }
+  .gl-tile {
+    max-width: 260px;
+  }
+  .gl-tile--join,
+  .gl-slot--full.gl-tile--join {
+    flex-basis: 104px;
+    font-size: 27px;
+  }
+  .gl-card--join {
+    font-size: 30px;
+  }
+  .gl-rule__title,
+  .gl-th {
+    font-size: 21px;
+    line-height: 26px;
+  }
+  .gl-thing,
+  .gl-card .gl-thing {
+    width: 42px;
+    height: 42px;
+  }
+  .gl-bag {
+    height: 48px;
+    gap: 4px;
+  }
+  .gl-bag .gl-thing {
+    flex-basis: 48px;
+    height: 48px;
+  }
+  .gl-stage {
+    max-height: 320px;
+  }
+  .gl-card {
+    min-height: 100px;
+  }
+  .gl-door,
+  .gl-td {
+    font-size: 25px;
+  }
+  .gl-task {
+    font-size: 24px;
+  }
+  .gl-run {
+    min-height: 76px;
+    font-size: 27px;
+  }
+  .gl-gate__name {
+    width: 34px;
+    font-size: 24px;
+  }
+  .gl-lamp {
+    width: 22px;
+    height: 22px;
+  }
+}
+
+/* HP DIMIRINGKAN: kalimat, pintu & tombol di kiri; pengunjung & aturan di kanan. */
+@media (min-aspect-ratio: 4/3) and (max-height: 560px) {
+  .gl-wrap,
+  .gl-wrap[data-gates='2'] {
+    --tile: 50px;
+    --person: 62px;
+    --tr: 31px;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 350px);
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    gap: 5px 12px;
+  }
+  .gl-wrap[data-gates='2'] {
+    --tile: 44px;
+    --person: 58px;
+  }
+  .gl-wrap[data-table] {
+    --tr: 35px;
+  }
+  .gl-wrap[data-table] .gl-rule {
+    padding-top: 6px;
+  }
+  .gl-wrap[data-table] .gl-rule__title {
+    display: none;
+  }
+  .gl-head {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .gl-stage {
+    grid-column: 1;
+    grid-row: 2;
+    height: 100%;
+    min-height: 0;
+  }
+  .gl-bottom {
+    grid-column: 1;
+    grid-row: 3;
+  }
+  .gl-crowd,
+  .gl-table {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    align-self: start;
+  }
+  .gl-rule {
+    grid-column: 2;
+    grid-row: 1 / 4;
+    align-self: end;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .gl-walker,
+  .gl-pulse,
+  .gl-slot--look,
+  .gl-slot--need {
+    animation: none;
+  }
+  .gl-walker,
+  .gl-leaf {
+    transition: none;
+  }
+}
