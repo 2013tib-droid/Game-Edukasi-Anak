@@ -1,8 +1,11 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
+render #71 — game baru "Tangkap Buah" (16 baris baru, semuanya scope
+tangkap-buah; nol baris lama berubah atau pindah scope).
+only: tangkap-buah
+
 render #70 — Kurir Kompas: "mawar angin" → "kompas" dan "legenda" →
 "keterangan peta" (5 baris baru, scope kurir-kompas).
-only: kurir-kompas
 
 render #68 — Wajah Perasaan slot l7 diganti "Ups, tidak sengaja!" (12 baris
 baru, semuanya scope wajah-perasaan).
