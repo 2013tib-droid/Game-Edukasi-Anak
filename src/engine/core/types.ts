@@ -24,6 +24,8 @@ import type { RobotDepotData } from '@/engine/core/depot';
 import type { NewsDeskData } from '@/engine/core/newsDesk';
 import type { SeaChartData } from '@/engine/core/sea';
 import type { RhythmTwinData } from '@/engine/core/rhythm';
+import type { DiscountShopData } from '@/engine/core/discount';
+import type { CipherDeskData } from '@/engine/core/cipher';
 
 export type GroupId = 'tk' | 'sd1' | 'sd2' | 'sd3';
 
@@ -64,6 +66,8 @@ export type TemplateId =
   | 'robot-depot' // program robot: ulangi, kalau, hitung; satu program untuk tiga kiriman (Robot Gudang)
   | 'news-desk' // editor koran: judul, fakta/pendapat, bukti, sumber (Meja Redaksi)
   | 'sea-chart' // peta laut berpetak: taruh kapal, tulis titik, cermin, titik belok, kedalaman (Kapal Penjelajah)
+  | 'discount-shop' // toko: gunting pita harga, isi struk, urutkan berat, untung-rugi (Toko Diskon)
+  | 'cipher-desk' // ruang sandi: lampu biner, roda sandi geser, menebak kunci (Sandi Rahasia)
   | 'rhythm-twin' // dua irama & dua pita: kelipatan, faktor, KPK, FPB, pohon faktor (Irama Kembar)
   | 'ratio-mix' // racik minuman: tuang, bandingkan, bagi menurut rasio (Racik Rasa)
   | 'pottery'; // bentuk tanah liat di roda putar dengan jari, warnai, bakar — tanpa salah (Bengkel Gerabah)
@@ -1642,6 +1646,10 @@ export interface LevelDataMap {
   'sea-chart': SeaChartData;
   /** Irama Kembar — data & aturannya di `src/engine/core/rhythm.ts`. */
   'rhythm-twin': RhythmTwinData;
+  /** Toko Diskon — data & aturannya di `src/engine/core/discount.ts`. */
+  'discount-shop': DiscountShopData;
+  /** Sandi Rahasia — data & aturannya di `src/engine/core/cipher.ts`. */
+  'cipher-desk': CipherDeskData;
 }
 
 /* ---------- Game config ---------- */

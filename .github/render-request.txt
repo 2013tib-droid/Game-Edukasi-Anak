@@ -1,8 +1,16 @@
 Ubah file ini lalu push untuk merender narasi jadi file suara.
 
-render #81 — game baru Irama Kembar, SD Kelas 5 & 6 (112 baris baru, semuanya
+render #83 — game baru Irama Kembar, SD Kelas 5 & 6 (112 baris baru, semuanya
 scope irama-kembar; nol baris lama berubah atau pindah scope).
-only: irama-kembar
+(perintah only milik #83 dihapus)
+
+render #82 — game baru Sandi Rahasia, SD Kelas 5 & 6 (58 baris baru, semuanya
+scope sandi-rahasia; nol baris lama berubah atau pindah scope).
+(perintah only milik #82 dihapus)
+
+render #81 — game baru Toko Diskon, SD Kelas 5 & 6 (76 baris baru, semuanya
+scope toko-diskon; nol baris lama berubah atau pindah scope).
+(perintah only milik #81 dihapus)
 
 render #80 — game baru Kapal Penjelajah, SD Kelas 5 & 6 (72 baris baru, semuanya
 scope kapal-penjelajah; nol baris lama berubah atau pindah scope).

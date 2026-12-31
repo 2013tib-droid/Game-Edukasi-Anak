@@ -1,0 +1,16 @@
+# Riwayat: sandi-rahasia
+
+> Entri terbaru di atas. Aturan yang berlaku tetap di `CLAUDE.md` dan `.claude/rules/`.
+
+- **Game SD Kelas 5 & 6 "Sandi Rahasia": bilangan biner, sandi geser, menebak kunci** (2026-12-31; 9 level disetujui pemilik, termasuk level 8 yang tidak ada di rencana awal). Template baru `cipher-desk`. **`draft: true`**, mapel Koding & Logika, tidak masuk `FREE_GAME_IDS`.
+  - **Sumber aturan `src/engine/core/cipher.ts`** (`encode`, `cardsFor`, `*Fault`, `cipherLines`), dipakai `CipherDesk.tsx`, builder `src/games/sd3/sandi-rahasia.ts`, `scripts/check-cipher-levels.mjs` (CI, menghitung ulang dengan tabel huruf sendiri), dan narasi. Gambar SVG di `ui/CipherArt.tsx`, CSS berawalan `rs-`.
+  - **Isi 9 × 6 varian**: l1 lampu → angka · l2 angka → lampu · l3 lampu → huruf → kata · l4 menulis sandi geser · l5 membaca, langkah kedua lewat Z ke A · l6 cari kunci dari kata yang diketahui · l7 Tantangan: huruf tersering (A) · l8 Tantangan: kunci berganti 1-2-3 · l9 brankas: lampu → kunci → pesan → lampu.
+  - **Dicocokkan dengan dokumen resmi** (teks aslinya): **SELURUHNYA PENGAYAAN.** CP Koding & KA Fase C (BSKAP 046/2025) tidak menyebut biner maupun sandi; yang terdekat "instruksi logis … sekumpulan kosakata atau simbol" dan "pengamanan informasi pribadi". Sandi: California 3-5.NI.6 & 6-8.NI.6. Biner: Inggris Computing KS3 & California 6-8.DA.7. Panduan Koding & KA 2025 dan rincian Cambridge 0059 **TIDAK terbaca**.
+  - **Roda tidak menerjemahkan otomatis** dan mulai dari kunci 0: anak memutar sendiri lalu membaca pasangannya. Krem = huruf asli (lingkaran luar), biru tua = huruf sandi (dalam), sama di keping hurufnya. Di l7 pesannya benar-benar dibuka dengan kunci yang dipilih, betul maupun salah.
+  - **Tidak ada tempat mengetik bebas** (kartu huruf dari soalnya), supaya nama atau kata sandi sungguhan tidak bisa dimasukkan. Jangan ditambahkan.
+  - Nilai lampu tampil di l1–l2, disembunyikan di l3 & l9, muncul lagi di petunjuk 1. **Salah = senyap**, kalimatnya menyebut salahnya (deretan dibaca sebagai bilangan, banyak lampu, terbalik, arah roda, huruf awal ikut dihitung).
+  - **JEBAKAN:** (1) kata biasa bisa memuat kata tak pantas ("PANTAI"); pemeriksa memutar tiap sandi ke 26 kunci dan menolaknya, ganti katanya, jangan longgarkan. (2) SVG roda harus `position: absolute`; kalau tidak, tinggi aslinya melarkan baris grid di HP miring. (3) `--side` menyisakan tepi supaya tombol − / + tidak menutupi huruf. (4) 21, 4, 10 sama saja dibaca terbalik, jadi cuma boleh di soal pertama l2 atau sebagai kunci brankas.
+  - Di bawah 64 px supaya muat tanpa scroll: kunci huruf l3 (±38 × 43 px di HP 320), kartu huruf 44–56 px, keping pesan l7 (cukup ketuk salah satu huruf yang sama).
+  - **58 baris narasi baru**, scope `sandi-rahasia`, nol baris lama berubah → render #82.
+  - Teruji headless (dev server, suara dipalsukan): ke-54 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, tiga kali salah dulu di tiap langkah dan kalimat salahnya dicocokkan; roda diseret dengan mouse; nol scroll, nol teks meluber, nol error console. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar.**
+  - Ikon masih emoji 🔐; prompt gambarnya di `docs/prompt-ikon-game.md`.
