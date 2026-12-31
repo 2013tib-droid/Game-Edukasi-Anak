@@ -113,6 +113,11 @@ jobs:
       - name: Periksa soal kurir kompas
         run: node scripts/check-compass-levels.mjs
 
+      # Mandi Busa: seninya ada, urutan tahap benar, tak ada hewan kembar dalam
+      # satu slot, noda di dalam gambar dan tak menutup wajah, kuas ≥ 48 px.
+      - name: Periksa level mandi busa
+        run: node scripts/check-bath-levels.mjs
+
       # Tangkap Buah: pemain tiruan (cepat, lambat, diam) memainkan SEMUA
       # varian di beberapa ukuran layar — tiap level pasti tamat, tiap buah
       # terjangkau, pesanan >= 60%, dan tak ada buah mirip satu layar.

@@ -109,6 +109,7 @@ const mod = await load(
     `\nexport { SPOT_LINES } from ${JSON.stringify(path.resolve('src/engine/core/spotDiff.ts').split(path.sep).join('/'))};` +
     `\nexport { FEEL_LINES, FEEL_ACTIONS } from ${JSON.stringify(path.resolve('src/engine/core/feelings.ts').split(path.sep).join('/'))};` +
     `\nexport { COMPASS_LINES } from ${JSON.stringify(path.resolve('src/engine/core/compass.ts').split(path.sep).join('/'))};` +
+    `\nexport { bathLines } from ${JSON.stringify(path.resolve('src/engine/core/bath.ts').split(path.sep).join('/'))};` +
     `\nexport { BALANCE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/balance.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
@@ -174,6 +175,9 @@ for (const config of mod.configs) {
     const isStory = (level.template ?? config.template) === 'story-choice';
     const voice = isStory ? STORY_VOICE : DEFAULT_VOICE;
     add(level.narration, config.id, voice);
+    // Closing line of a game without right/wrong (Mandi Busa) — the shell says
+    // it instead of "Hebat! Kamu benar!".
+    add(level.cheer, config.id, voice);
 
     // clock-set (Waktu Tepat): later steps and the closing question speak too.
     for (const step of level.data?.steps ?? []) {
@@ -283,6 +287,13 @@ for (const config of mod.configs) {
     // object the template uses). Step sentences come through `steps[].say`.
     if ((level.template ?? config.template) === 'compass-map') {
       if (level.data.steps.some((st) => st.task.kind === 'follow' || st.task.kind === 'go')) add(mod.COMPASS_LINES.check, config.id, voice);
+      continue;
+    }
+
+    // bubble-bath (Mandi Busa): every later stage, and the second friend, is
+    // announced by the template (bathLines — the SAME sentences it speaks).
+    if ((level.template ?? config.template) === 'bubble-bath') {
+      for (const line of mod.bathLines(level.data)) add(line, config.id, voice);
       continue;
     }
 

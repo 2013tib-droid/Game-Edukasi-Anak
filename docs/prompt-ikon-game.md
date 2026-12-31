@@ -515,3 +515,18 @@ GAYA).
 - Apel yang jatuh harus DEKAT keranjang; kalau terlalu jauh, keranjangnya mengecil di kartu.
 - Pasang: `scripts/cut-item.py <art> public/assets/games/tangkap-buah.webp 320`, tempel di
   atas latar berwarna, lalu tambah `pic: 'tangkap-buah',` di entri registry-nya.
+
+## Ikon "Mandi Busa" (`bubble-bath`) — 2026-12-31
+
+`mandi-busa` (Playgroup & TK, 🫧 cadangan) belum punya seni. Pakai BLOK GAYA + EKOR PROMPT
+di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda" di BLOK GAYA).
+
+| id file | Baris prompt |
+|---|---|
+| `mandi-busa` | Buatkan: sebuah bak mandi kecil bulat warna biru muda berwajah imut (mata bulat, senyum lebar) di sisi depannya, penuh busa putih kebiruan yang menggunung di atasnya, dengan satu spons kuning berpori menyembul dari busa. Tiga gelembung sabun menempel rapat di puncak busa. Garis luar cokelat tebal, warna pastel cerah. Tanpa hewan, tanpa orang, tanpa tulisan, tanpa huruf, tanpa angka, tanpa emoji. Tinggi dan lebar gambarnya kira-kira sama. |
+
+- **Tanpa hewan**: judulnya tidak menyebut hewan, dan ikon hewan sudah milik Hutan Hewan.
+- **Busanya wajib bertepi biru muda / bergaris luar**: busa putih polos di latar putih ikut
+  terbuang `cut-item.py`. Gelembung yang MELAYANG lepas juga terbuang atau jadi serpihan.
+- Pasang: `scripts/cut-item.py <art> public/assets/games/mandi-busa.webp 320`, tempel di atas
+  latar berwarna, lalu tambah `pic: 'mandi-busa',` di entri registry-nya.
