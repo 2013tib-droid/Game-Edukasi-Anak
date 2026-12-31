@@ -162,6 +162,8 @@ Kerjakan bertahap, satu fase selesai & teruji dulu sebelum lanjut. Selalu tanyak
 
 ## Status Pengerjaan
 
+- **Prompt 3 game SANTAI ditulis, gamenya BELUM dibuat → `docs/prompt-3-game-santai.md`** (2026-12-31, permintaan pemilik: *"refreshing aja jangan terlalu mikir"*, satu per tingkatan). **Mandi Busa** (TK, menggosok & memandikan hewan, template `bubble-bath`) · **Tangkap Buah** (SD 1-2, geser keranjang, `catch-fall`) · **Bengkel Gerabah** (SD 3-4 Seni Rupa, roda putar tanah liat, `pottery`). Tiap game punya prompt Claude Code + prompt ikon Gemini. Ketiganya sengaja tanpa jawaban salah (selalu tiga bintang). Kerjakan satu game per sesi, sesudah pemilik menyuruh.
+
 - **Gerbang orang tua di tombol "Orang Tua"/"Akun" dan lonceng** (2026-12-29, permintaan pemilik "Pasang gerbang lainnya"; temuan evaluasi poin 1). **Belum ter-deploy ke produksi.**
   - `TopBar`: tombol akun sekarang `<button>` (bukan `<Link>`) yang membuka `ParentGate`; sesudah lolos baru `navigate()` ke `/masuk` atau `/aktivasi`. Berlaku di landing & portal (keduanya memakai `TopBar`).
   - `NotificationBell`: ketukan untuk MEMBUKA panel melewati `ParentGate` dulu; menutup tidak. Badge tetap tampil (cuma angka).
