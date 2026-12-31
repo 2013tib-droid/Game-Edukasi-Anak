@@ -9,10 +9,10 @@
 |---|---|---|
 | Situs (Deploy web) | 2026-12-31, run 52895031942 (#59) | `d63afff` |
 | Backend (Deploy backend) | 2026-12-31, run 52888734690 (#22) | `47c3e94` (functions & rules belum berubah lagi sejak itu) |
-| Narasi | 2.478/2.478 baris punya rekaman | render #77 |
+| Narasi | 2.528/2.528 baris punya rekaman | render #78 |
 
 - Dijual: `tk`, `sd1`, `sd2`. `sd3` cuma "Segera hadir".
-- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 3 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡, Racik Rasa); ikon seni baru Racik Rasa.
+- Jumlah game: TK 16 · SD 1-2 17 · SD 3-4 20. Semuanya sudah punya ikon seni. SD 5-6: 4 game `draft` (Kotak Misteri 📦, Bengkel Listrik 💡, Racik Rasa, Robot Gudang 🏭); ikon seni baru Racik Rasa.
 - Mode kunci menyala di produksi, development terbuka.
 
 ## Belum beres
@@ -20,6 +20,7 @@
 - [ ] **Kotak Misteri (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada (juga ikon mapel Koding & Logika). Sebelum `draft` dihapus: Deploy backend dulu (`ALLOWED_EVENTS` bertambah `main_/tamat_kotak-misteri`).
 - [ ] **Bengkel Listrik (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada. Seri/paralel = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] **Racik Rasa (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar.
+- [ ] **Robot Gudang (`sd3`, `draft`)**: belum dicek pemilik di HP, suaranya belum didengar, ikon seninya belum ada. KALAU/ULANGI/penghitung = pengayaan, bukan "sesuai Kurikulum Merdeka".
 - [ ] Bengkel Gerabah belum dicek pemilik di HP; suaranya (cobek, gentong, tempayan) belum didengar.
 - [ ] Angka statistik gembok & game gratis di server sungguhan belum pernah dilihat.
 - [ ] Build demo itch.io belum dibuat.
@@ -28,7 +29,7 @@
 
 - Masa refund 7 hari di halaman Ketentuan masih usulan.
 - 3 ide game dari referensi: `docs/rencana-referensi-3-game.md`. **Jangan mulai sebelum pemilik bilang "kerjakan".**
-- **SD Kelas 5 & 6 (`sd3`)**: `docs/rencana-game-sd-kelas-5-6.md`. Keputusan bagian 6 sudah dijawab, Kotak Misteri, Bengkel Listrik & Racik Rasa sudah dibuat, 13 game lain belum (tanya dulu). Mapel Koding & Logika hanya tampil di development (`draft`). Baca koreksi kurikulum di bagian 2 sebelum memilih materinya. Kota Kubus & Robot Gudang bertumpang tindih dengan Lipat Kubus & Misi Robot di bawah.
+- **SD Kelas 5 & 6 (`sd3`)**: `docs/rencana-game-sd-kelas-5-6.md`. Keputusan bagian 6 sudah dijawab, Kotak Misteri, Bengkel Listrik, Racik Rasa & Robot Gudang sudah dibuat, 12 game lain belum (tanya dulu). Mapel Koding & Logika hanya tampil di development (`draft`). Baca koreksi kurikulum di bagian 2 sebelum memilih materinya. Kota Kubus bertumpang tindih dengan Lipat Kubus di bawah; Misi Robot sebagian isinya sudah jadi Robot Gudang.
 - Ditunda: Misi Robot, Lipat Kubus. Jelajah Kampung (IPAS) belum dibuat, sebagian isinya sudah jadi Kurir Kompas: tanya dulu.
 - Waktu Tepat: kalender & konversi hari–minggu belum dibuat.
 - `firebase-functions` versi lama; naik versi = perubahan tersendiri.

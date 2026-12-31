@@ -710,6 +710,18 @@ const ALL_GAMES: GameMeta[] = [
     template: 'ratio-mix',
     load: () => import('@/games/sd3/racik-rasa'),
   },
+  {
+    // Perulangan, percabangan, variabel (template `robot-depot`, 2026-12-31).
+    // Mapelnya sendiri juga masih `draft` (subjects.ts). Ikon seni belum ada.
+    id: 'robot-gudang',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Robot Gudang',
+    emoji: '🏭',
+    draft: true,
+    template: 'robot-depot',
+    load: () => import('@/games/sd3/robot-gudang'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

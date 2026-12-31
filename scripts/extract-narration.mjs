@@ -114,6 +114,7 @@ const mod = await load(
     `\nexport { MYSTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/mystery.ts').split(path.sep).join('/'))};` +
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
+    `\nexport { depotLines } from ${JSON.stringify(path.resolve('src/engine/core/depot.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -339,6 +340,14 @@ for (const config of mod.configs) {
       }
       continue;
     }
+    // robot-depot (Robot Gudang): every way a program can fail is named aloud
+    // (depotLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'robot-depot') {
+      for (const st of level.data.steps) for (const line of mod.depotLines(st)) add(line, config.id, voice);
+      continue;
+    }
+
     // bubble-bath (Mandi Busa): every later stage, and the second friend, is
     // announced by the template (bathLines — the SAME sentences it speaks).
     if ((level.template ?? config.template) === 'bubble-bath') {

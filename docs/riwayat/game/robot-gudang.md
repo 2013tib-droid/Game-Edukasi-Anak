@@ -1,0 +1,13 @@
+# Riwayat: robot-gudang
+
+> Entri terbaru di atas. Aturan yang berlaku tetap di `CLAUDE.md` dan `.claude/rules/`.
+
+- **Game SD Kelas 5 & 6 "Robot Gudang": kondisi, perulangan, penghitung** (2026-12-31; 9 level disetujui pemilik). Template baru `robot-depot`, sengaja terpisah dari `code-quest` yang sudah dijual. **`draft: true`**, mapel Koding & Logika, tidak masuk `FREE_GAME_IDS`.
+  - **Inti: satu program harus benar untuk TIGA kiriman.** Jawaban ke "Robot Pemilah" yang dulu ditolak ("cuma cocok gambar"): tiap level selain l5 & l6 punya program yang lulus kiriman pertama tapi gagal di kiriman lain. Builder dan CI menuntutnya; jangan dilonggarkan.
+  - **Sumber aturan `src/engine/core/depot.ts`** (`runDepot`, `passes`, `nearest`, `depotLines`), dipakai `RobotDepot.tsx`, builder `src/games/sd3/robot-gudang.ts`, `scripts/check-depot-levels.mjs` (CI, menghitung ulang dengan cara lain), dan narasi. Gambar SVG di `ui/DepotArt.tsx`, CSS berawalan `rg-`.
+  - **Isi 9 × 6 varian**: l1 ULANGI SAMPAI KOSONG · l2 KALAU…LAINNYA · l3 cari aturan dari contoh · l4 dua KALAU berurutan · l5 tebak peti yang salah tempat lalu perbaiki · l6 `hitung + 1` hanya untuk peti tertentu · l7 truk penuh → berangkat → `hitung = 0` · l8 Tantangan `berat = berat + berat peti` · l9 pilah + isi truk. DAN/ATAU sengaja tidak dipakai (jatah Gerbang Logika).
+  - **Dicocokkan dengan dokumen resmi**: CP Fase C Koding & KA (BSKAP 046/2025, dibaca utuh) hanya menyebut instruksi terstruktur & klasifikasi benda; percabangan, perulangan, variabel, debugging = **pengayaan** (Inggris Computing KS2; California 3-5.AP.11, .12, .17). Panduan Koding & KA 2025 **TIDAK terbaca** (server menolak sambungan).
+  - **Salah = senyap**: robot bekerja sampai kesalahannya terlihat, programnya tidak dihapus, kalimatnya menyebut apa yang salah (`DEPOT_LINES.fault`). Kekecualian: tebakan l5 (overlay).
+  - **JEBAKAN:** (1) baris terpanjang di 320 px gampang meluber: "berangkat" (bukan "truk berangkat"), "LAINNYA KALAU" ditumpuk dua baris. (2) Tinggi kotak program di HP 34–40 px, di bawah 64 px, karena enam baris harus muat tanpa scroll; kartu pilihan & Jalankan tetap besar. (3) Jumlah peti kiriman menentukan apakah jebakannya bekerja: truk "tepat 4" bisa ikut lulus kalau isinya kebetulan pas.
+  - **50 baris narasi baru**, scope `robot-gudang`, nol baris lama berubah.
+  - Teruji headless (dev server): ke-54 varian × 320×568, 360×640, 740×360 & 820×1180 sampai tamat, minimal tiga kali salah dulu di tiap langkah; nol scroll, nol teks meluber, nol error console. Build produksi: game tidak tampil & URL-nya "Game tidak ditemukan". **BELUM: HP asli, suara didengar, ikon seni** (prompt di `docs/prompt-ikon-game.md`).

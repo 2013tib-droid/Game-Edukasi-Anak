@@ -91,6 +91,10 @@ const POP_SELECTOR = [
   '.rr-bottle',
   '.rr-btn',
   '.rr-card',
+  '.rg-card',
+  '.rg-slot',
+  '.rg-tab',
+  '.rg-run',
 ].join(',');
 
 function reducedMotion(): boolean {

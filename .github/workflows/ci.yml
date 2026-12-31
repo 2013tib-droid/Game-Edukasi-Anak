@@ -101,6 +101,12 @@ jobs:
       - name: Periksa soal wajah perasaan
         run: node scripts/check-face-levels.mjs
 
+      # Robot Gudang: SEMUA cara mengisi program dicoba; hasilnya dihitung ulang
+      # dari isi peti, peluang tebak kecil, dan ada jebakan "cuma cocok untuk
+      # kiriman pertama".
+      - name: Periksa soal robot gudang
+        run: node scripts/check-depot-levels.mjs
+
       # Racik Rasa: tiap soal punya tepat satu jawaban menurut hitungan
       # terpisah, pengecohnya tidak senilai, takaran bulat & muat di layar,
       # warna racikan senilai persis sama, dan narasi pendek tanpa angka.
