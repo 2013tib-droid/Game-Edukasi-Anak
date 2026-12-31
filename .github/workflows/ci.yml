@@ -122,6 +122,17 @@ jobs:
       - name: Periksa soal kapal penjelajah
         run: node scripts/check-sea-levels.mjs
 
+      # Toko Diskon: tiap isian punya tepat satu jawaban yang bisa diketik,
+      # kesalahan khas tidak pernah kebetulan benar, dan promo tidak bisa
+      # ditebak dari persennya saja.
+      - name: Periksa soal toko diskon
+        run: node scripts/check-discount-levels.mjs
+
+      # Sandi Rahasia: lampu & sandi dihitung ulang dengan tabel sendiri, tepat
+      # satu kunci yang membuka tiap pesan, dan putaran lain tidak berarti apa-apa.
+      - name: Periksa soal sandi rahasia
+        run: node scripts/check-cipher-levels.mjs
+
       # Racik Rasa: tiap soal punya tepat satu jawaban menurut hitungan
       # terpisah, pengecohnya tidak senilai, takaran bulat & muat di layar,
       # warna racikan senilai persis sama, dan narasi pendek tanpa angka.

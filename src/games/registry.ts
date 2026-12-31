@@ -761,6 +761,30 @@ const ALL_GAMES: GameMeta[] = [
     template: 'logic-gate',
     load: () => import('@/games/sd3/gerbang-logika'),
   },
+  {
+    // Persen, harga bayar, desimal, untung & rugi (template `discount-shop`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'toko-diskon',
+    group: 'sd3',
+    subject: 'matematika',
+    title: 'Toko Diskon',
+    emoji: '🏷️',
+    draft: true,
+    template: 'discount-shop',
+    load: () => import('@/games/sd3/toko-diskon'),
+  },
+  {
+    // Bilangan biner, sandi geser & memecahkan sandi (template `cipher-desk`,
+    // 2026-12-31). `draft` = hanya tampil di development.
+    id: 'sandi-rahasia',
+    group: 'sd3',
+    subject: 'koding-logika',
+    title: 'Sandi Rahasia',
+    emoji: '🔐',
+    draft: true,
+    template: 'cipher-desk',
+    load: () => import('@/games/sd3/sandi-rahasia'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */

@@ -118,6 +118,8 @@ const mod = await load(
     `\nexport { gateLines } from ${JSON.stringify(path.resolve('src/engine/core/gate.ts').split(path.sep).join('/'))};` +
     `\nexport { newsLines } from ${JSON.stringify(path.resolve('src/engine/core/newsDesk.ts').split(path.sep).join('/'))};` +
     `\nexport { seaLines } from ${JSON.stringify(path.resolve('src/engine/core/sea.ts').split(path.sep).join('/'))};` +
+    `\nexport { shopLines } from ${JSON.stringify(path.resolve('src/engine/core/discount.ts').split(path.sep).join('/'))};` +
+    `\nexport { cipherLines } from ${JSON.stringify(path.resolve('src/engine/core/cipher.ts').split(path.sep).join('/'))};` +
     `\nexport { RATIO_LINES } from ${JSON.stringify(path.resolve('src/engine/core/ratio.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
     `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
@@ -343,11 +345,23 @@ for (const config of mod.configs) {
       }
       continue;
     }
+    // cipher-desk (Sandi Rahasia): same idea as sea-chart below, cipherLines.
+    if ((level.template ?? config.template) === 'cipher-desk') {
+      for (const st of level.data.steps) for (const line of mod.cipherLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
     // sea-chart (Kapal Penjelajah): each typical mistake has its own sentence
     // (seaLines — the SAME sentences the template speaks). Later steps' lines
     // come through the `steps` loop above.
     if ((level.template ?? config.template) === 'sea-chart') {
       for (const st of level.data.steps) for (const line of mod.seaLines(st.task)) add(line, config.id, voice);
+      continue;
+    }
+    // discount-shop (Toko Diskon): each typical mistake has its own sentence
+    // (shopLines — the SAME sentences the template speaks). Later steps' lines
+    // come through the `steps` loop above.
+    if ((level.template ?? config.template) === 'discount-shop') {
+      for (const st of level.data.steps) for (const line of mod.shopLines(st.task)) add(line, config.id, voice);
       continue;
     }
     // robot-depot (Robot Gudang): every way a program can fail is named aloud

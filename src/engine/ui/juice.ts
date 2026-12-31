@@ -56,6 +56,10 @@ const POP_SELECTOR = [
   '.nd-word',
   '.gl-visitor',
   '.gl-card',
+  '.td-key',
+  '.td-card',
+  '.td-go',
+  '.td-bag',
   '.fk-choice',
   '.fk-btn',
   '.fk-plate',
@@ -105,6 +109,12 @@ const POP_SELECTOR = [
   '.kp-slot',
   '.kp-card',
   '.kp-go',
+  '.rs-key',
+  '.rs-card',
+  '.rs-slot',
+  '.rs-turn',
+  '.rs-go',
+  '.rs-lamp',
 ].join(',');
 
 function reducedMotion(): boolean {
