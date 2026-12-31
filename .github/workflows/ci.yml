@@ -118,6 +118,11 @@ jobs:
       - name: Periksa soal bengkel gerabah
         run: node scripts/check-pottery-levels.mjs
 
+      # Rangkaian listrik: jawaban contoh benar menurut simulasi arus, tiap
+      # kerusakan berpengaruh, dan petunjuk P2 selalu menuntun sampai benar.
+      - name: Periksa soal bengkel listrik
+        run: node scripts/check-circuit-levels.mjs
+
       # Mandi Busa: seninya ada, urutan tahap benar, tak ada hewan kembar dalam
       # satu slot, noda di dalam gambar dan tak menutup wajah, kuas ≥ 48 px.
       - name: Periksa level mandi busa

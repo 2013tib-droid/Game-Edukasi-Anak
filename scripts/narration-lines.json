@@ -1,7 +1,7 @@
 {
   "generated": "2026-12-31",
-  "count": 2359,
-  "chars": 99675,
+  "count": 2409,
+  "chars": 102328,
   "lines": [
     {
       "key": "f6d27af1e176",
@@ -910,6 +910,456 @@
       "voice": "gadis",
       "games": [
         "bengkel-gerabah"
+      ]
+    },
+    {
+      "key": "b43dff60eb40",
+      "text": "Ada saklar di mejamu. Pasang kabel sampai lampunya menyala!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "d73cfd00d454",
+      "text": "Bagian dalam kabel dibuat dari apa?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "bf595db746b7",
+      "text": "Bagian ini masih bagus. Periksa yang lain.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "cdab80ebc831",
+      "text": "Baterainya ditambah satu. Nyala lampunya jadi bagaimana?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "a931c864ba1b",
+      "text": "Baterainya sama. Rangkaian mana yang lampunya lebih redup?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "62ff9cadda65",
+      "text": "Baterainya sama. Rangkaian mana yang lampunya lebih terang?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "e149a9775427",
+      "text": "Benda mana yang bisa dilewati listrik? Uji dulu, lalu pilah!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "e48333f86d46",
+      "text": "Buat bel rumah! Belnya berbunyi hanya saat saklar ditutup.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "89f6b5000de7",
+      "text": "Di diagram listrik, gambar ini lambang apa?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "092c741ae83e",
+      "text": "Di rumah, percobaan seperti ini aman memakai apa?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "d84278de9045",
+      "text": "Dua lampu, satu baterai. Kalau baterainya ditambah satu?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "3ac28072f8d2",
+      "text": "Hasilnya beda dari tebakanmu. Perhatikan jalurnya, lalu coba lagi.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "7daa4de1024a",
+      "text": "Hasilnya beda dari tebakanmu. Pilih yang benar-benar terjadi.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "e6761e1c6fa6",
+      "text": "Hemat listrik, yuk! Matikan lampu di ruangan yang kosong.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "888215e6cf06",
+      "text": "Ini masih seri. Beri tiap lampu jalurnya sendiri.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "46993a8a0c6c",
+      "text": "Ini paralel. Sambung lampunya dalam satu jalur saja.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "42cffbf58c3b",
+      "text": "Kenapa kabel dibungkus plastik?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "5d1fddc3501f",
+      "text": "Korsleting! Dua kutub baterai tersambung langsung. Lepas kabelnya.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "716b3b3d4728",
+      "text": "Lampu A mau dicopot. Apa yang terjadi pada lampu lainnya?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "2a51090b822b",
+      "text": "Lampu B diganti kabel biasa. Lampu A jadi bagaimana?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "739fd9cb6916",
+      "text": "Lampu B ditambahkan di jalur yang sama. Lampu A jadi bagaimana?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "f757768ed21d",
+      "text": "Lampu B mau dicopot. Apa yang terjadi pada lampu lainnya?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "34a73daaa2a4",
+      "text": "Lampu C mau dicopot. Apa yang terjadi pada lampu lainnya?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "c148c5a59149",
+      "text": "Lampu dan baterainya sama-sama ditambah satu. Lampu A bagaimana?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "7efb6e60c019",
+      "text": "Lampunya tidak mau menyala. Sentuh bagian yang rusak!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "a523c937c840",
+      "text": "Mana yang berbahaya kalau dipakai untuk percobaan?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "554403fb65a0",
+      "text": "Masih ada yang padam. Telusuri jalur arusnya.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "1f15a1272f03",
+      "text": "Menyala, tapi belum sama dengan diagramnya.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "97fdfcc37213",
+      "text": "Pasang kabelnya sampai kedua lampu menyala!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "82d119059b01",
+      "text": "Pasang kabelnya sampai lampu dan kipas sama-sama hidup!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "e960524af9f7",
+      "text": "Pasang saklar supaya kipasnya bisa dinyalakan dan dimatikan!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "fc51ac51d0d2",
+      "text": "Pasang saklar supaya lampunya bisa dinyalakan dan dimatikan!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "8f8b2b2c7fc8",
+      "text": "Pegangan obeng tukang listrik sebaiknya dari apa?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "92baaf3bebdc",
+      "text": "Rakit rangkaian paralel: tiap lampu punya jalur sendiri!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "f1ace7cbc0ea",
+      "text": "Rakit rangkaian seri: kedua lampu berada di satu jalur!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "c47962735f12",
+      "text": "Rakit rangkaian yang sama dengan diagramnya!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "6d2e77ebfef2",
+      "text": "Ruangan itu sedang dipakai.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "740646406b71",
+      "text": "Saklar hanya mengatur lampu A. Lampu B harus tetap menyala!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "9b079eacffb6",
+      "text": "Saklarnya belum mengatur lampu yang diminta.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "855ac1cf97f2",
+      "text": "Satu saklar harus mengatur kedua lampu sekaligus!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "c4aad13d91f6",
+      "text": "Sekarang ada dua masalah. Temukan dan perbaiki semuanya!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "d97d74c07bf3",
+      "text": "Tanganmu basah dan kamu mau menyalakan lampu. Apa yang benar?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "d663af514486",
+      "text": "Tarik kabel dari baterai ke bel sampai belnya berbunyi!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "a9ea1b2fd98d",
+      "text": "Tarik kabel dari baterai ke kipas sampai kipasnya berputar!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "0da622a06ec9",
+      "text": "Tarik kabel dari baterai ke lampu sampai lampunya menyala!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "e34511b5c178",
+      "text": "Terangi rumah ini! Satu lampu putus, yang lain harus tetap menyala.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "476ffd55e82a",
+      "text": "Tiap lampu harus punya saklarnya sendiri!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "b86e311d5dd1",
+      "text": "Tiga baterai dikurangi jadi satu. Nyala lampunya bagaimana?",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "d553e94b7afa",
+      "text": "Uji dulu bendanya di celah rangkaian.",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
+      ]
+    },
+    {
+      "key": "a618b1335267",
+      "text": "Uji tiap benda di celah rangkaian. Lalu masukkan ke kotaknya!",
+      "scope": "bengkel-listrik",
+      "voice": "gadis",
+      "games": [
+        "bengkel-listrik"
       ]
     },
     {

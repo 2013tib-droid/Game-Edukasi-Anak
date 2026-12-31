@@ -78,6 +78,7 @@ const TEMPLATES: { [T in TemplateId]: LazyExoticComponent<ComponentType<Template
   'paint-studio': lazy(() => import('@/engine/templates/PaintStudio')),
   'eco-mission': lazy(() => import('@/engine/templates/EcoMission')),
   'light-lab': lazy(() => import('@/engine/templates/LightLab')),
+  'wire-lab': lazy(() => import('@/engine/templates/WireLab')),
   'collage-studio': lazy(() => import('@/engine/templates/CollageStudio')),
   'word-voyage': lazy(() => import('@/engine/templates/WordVoyage')),
   'code-quest': lazy(() => import('@/engine/templates/CodeQuest')),

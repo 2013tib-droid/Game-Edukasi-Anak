@@ -72,7 +72,7 @@ const ENGINE_LINES = [
 const LETTERS = ['A', 'B', 'C', 'D'];
 
 const gameFiles = [];
-for (const group of ['tk', 'sd1', 'sd2']) {
+for (const group of ['tk', 'sd1', 'sd2', 'sd3']) {
   for (const file of readdirSync(`src/games/${group}`)) {
     // letters.ts is a shared helper module, not a game config.
     if (file.endsWith('.ts') && file !== 'letters.ts') gameFiles.push(`src/games/${group}/${file}`);
@@ -114,6 +114,7 @@ const mod = await load(
     `\nexport { POTTERY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/pottery.ts').split(path.sep).join('/'))};` +
     `\nexport { CATCH_LINES } from ${JSON.stringify(path.resolve('src/engine/core/catchFall.ts').split(path.sep).join('/'))};` +
     `\nexport { MAZE_LINES } from ${JSON.stringify(path.resolve('src/engine/core/maze.ts').split(path.sep).join('/'))};` +
+    `\nexport { linesOf as wireLines } from ${JSON.stringify(path.resolve('src/engine/core/circuit.ts').split(path.sep).join('/'))};` +
     `\nexport { phraseText, VOY_LINES } from ${JSON.stringify(path.resolve('src/engine/core/wordVoyage.ts').split(path.sep).join('/'))};`,
 );
 
@@ -288,6 +289,14 @@ for (const config of mod.configs) {
     // object the template uses). Step sentences come through `steps[].say`.
     if ((level.template ?? config.template) === 'compass-map') {
       if (level.data.steps.some((st) => st.task.kind === 'follow' || st.task.kind === 'go')) add(mod.COMPASS_LINES.check, config.id, voice);
+      continue;
+    }
+
+    // wire-lab (Bengkel Listrik): short circuits, "belum seri/paralel" and the
+    // other nudges are read aloud (WIRE_LINES via linesOf — the SAME sentences
+    // the template speaks). Later steps' lines come through `steps[].say`.
+    if ((level.template ?? config.template) === 'wire-lab') {
+      for (const st of level.data.steps) for (const line of mod.wireLines(st.task)) add(line, config.id, voice);
       continue;
     }
 

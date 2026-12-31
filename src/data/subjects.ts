@@ -15,6 +15,7 @@
  */
 import type { GroupId } from '@/engine/core/types';
 import type { NotebookLook } from '@/portal/Notebook';
+import { isSubjectVisible } from '@/data/access';
 
 export type SubjectId =
   | 'matematika'
@@ -22,7 +23,8 @@ export type SubjectId =
   | 'ipas'
   | 'pancasila'
   | 'seni-rupa'
-  | 'bahasa-inggris';
+  | 'bahasa-inggris'
+  | 'koding-logika';
 
 export interface SubjectStyle {
   title: string;
@@ -94,12 +96,21 @@ export const SUBJECT_STYLE: Record<SubjectId, SubjectStyle> = {
     pic: 'bahasa-inggris',
     look: { cover: '#33598f', ink: '#27467a', pattern: 'bintang', doodles: ['a', 'b', 'c', '?'] },
   },
+  // Khusus `sd3` (keputusan pemilik 2026-12-31). Ikon seninya belum ada.
+  'koding-logika': {
+    title: 'Koding & Logika',
+    tag: 'Urut & pecahkan',
+    deco: '🤖',
+    look: { cover: '#2a9d8f', ink: '#1c6f66', pattern: 'kotak', doodles: ['{ }', '→', '?', '✓'] },
+  },
 };
 
 export interface GroupSubject {
   id: SubjectId;
   /** Materi di jenjang ini — beda per kelompok. */
   description: string;
+  /** Belum tayang: hanya tampil di development (`isSubjectVisible`, access.ts). */
+  draft?: true;
 }
 
 export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>> = {
@@ -118,11 +129,12 @@ export const SUBJECTS_BY_GROUP: Partial<Record<GroupId, readonly GroupSubject[]>
     { id: 'pancasila', description: 'Makna sila, hak & kewajiban, budaya daerah.' },
     { id: 'seni-rupa', description: 'Gambar ruang, motif nusantara, warna & kolase.' },
     { id: 'bahasa-inggris', description: 'Daily activities, time, places, jobs & sentences.' },
+    { id: 'koding-logika', description: 'Percabangan, perulangan, aturan logika & sandi.', draft: true },
   ],
 };
 
 export function subjectsFor(group: GroupId): readonly GroupSubject[] | null {
-  return SUBJECTS_BY_GROUP[group] ?? null;
+  return SUBJECTS_BY_GROUP[group]?.filter(isSubjectVisible) ?? null;
 }
 
 export function isSubjectId(v: string | undefined): v is SubjectId {

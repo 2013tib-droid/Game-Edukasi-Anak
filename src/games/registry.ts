@@ -674,6 +674,19 @@ const ALL_GAMES: GameMeta[] = [
     template: 'pottery',
     load: () => import('@/games/sd2/bengkel-gerabah'),
   },
+  // --- SD Kelas 5 & 6 (group id `sd3`, belum dijual) ---
+  {
+    // Rangkaian listrik (template `wire-lab`, 2026-12-31): tarik kabel, uji
+    // penghantar, seri & paralel. `draft` = hanya tampil di development.
+    id: 'bengkel-listrik',
+    group: 'sd3',
+    subject: 'ipas',
+    title: 'Bengkel Listrik',
+    emoji: '💡',
+    draft: true,
+    template: 'wire-lab',
+    load: () => import('@/games/sd3/bengkel-listrik'),
+  },
 ];
 
 /** Game yang tampil di build ini (game `draft` hanya di development). */
