@@ -5,7 +5,7 @@ internasional, kayaknya perlu research dulu, jadi tahu anak umur segitu game
 edukatifnya apa aja."*
 
 > **STATUS (2026-12-31): keputusan bagian 6 sudah dijawab pemilik. Game 1 (Kotak
-> Misteri), game 2 (Bengkel Listrik), dan game 3 (Racik Rasa) sudah dibuat, masih `draft`.** 13 game lain belum: ajukan rancangan
+> Misteri), game 2 (Bengkel Listrik), game 3 (Racik Rasa), dan game 6 (Robot Gudang) sudah dibuat, masih `draft`.** 12 game lain belum: ajukan rancangan
 > levelnya dulu, baru mulai.
 
 ---
@@ -94,6 +94,11 @@ CP-nya: `bpmpbabel.kemendikdasmen.go.id/PPID/wp-content/uploads/2025/07/KepKaBSK
   variabel. ✅ Di Indonesia, **Koding & Kecerdasan Artifisial jadi mapel pilihan
   mulai kelas 5** sejak 2025/2026 (Permendikdasmen 13/2025). ✅ Tidak semua
   sekolah menyediakannya, jadi ini nilai jual yang jelas buat orang tua.
+  **Koreksi (CP Fase C Koding & KA dibaca utuh, BSKAP 046/2025):** yang disebut
+  hanya "instruksi logis dan terstruktur" dan "mengklasifikasi benda konkret
+  berdasarkan sifatnya". Percabangan, perulangan, variabel, dan memperbaiki
+  program TIDAK disebut = pengayaan (Inggris KS2 & California 3–5 menyebutnya).
+  Panduan Koding & KA 2025 belum terbaca (server menolak sambungan).
 - **Pancasila (Fase C 2025):** sejarah lahirnya Pancasila dan makna nilainya. ✅
 - **Seni Rupa & Bahasa Inggris:** capaiannya umum (berkarya dari pengamatan;
   berinteraksi di situasi sosial yang makin luas), bukan daftar topik. ✅
@@ -175,11 +180,11 @@ yang cuma pendapat, menemukan dua sumber yang bertentangan, dan memutuskan mana
 yang layak terbit. Misi: menerbitkan satu halaman koran.
 *Engine:* perluasan `read-find`. Biaya sedang, suaranya banyak.
 
-**6. Robot Gudang** · Koding & logika · percabangan, perulangan, variabel
+**6. Robot Gudang** ✅ dibuat 2026-12-31 (`docs/riwayat/game/robot-gudang.md`) · Koding & logika · percabangan, perulangan, variabel
 Robot memindahkan peti: "KALAU petinya merah → kiri", "ULANGI sampai kosong",
 "hitung = hitung + 1". Anak juga memperbaiki program yang salah.
 *Bedanya dengan Misi Kode (`sd1`):* di sana urutan & ulangi; di sini kondisi dan
-penghitung. *Engine:* perluasan `code-quest`. Biaya sedang.
+penghitung. *Engine:* template baru `robot-depot` (bukan perluasan `code-quest`).
 
 ### Gelombang 2: sepuluh game
 
