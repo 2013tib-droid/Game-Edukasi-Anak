@@ -559,7 +559,7 @@ terpasang. Tiap pesan = paragraf ini + baris objek + EKOR PROMPT:
 > pastel pucat, dengan dua atau tiga tingkat bayangan datar. Outline cokelat tua yang
 > rapi dengan tebal merata.
 
-## `kotak-misteri` (SD Kelas 5 & 6, 2026-12-31), menunggu gambar
+## `kotak-misteri` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 
 GAYA SD 5-6, lalu:
 
@@ -568,8 +568,9 @@ GAYA SD 5-6, lalu:
 > keluar dari celahnya, isinya tidak terlihat. Papan kayunya polos. Hanya satu peti.
 > Warna utama cokelat madu dan biru kehijauan, tanpa ungu.
 
-Jangan menggambar timbangan (itu ikon Timbangan Seimbang) atau tanda tanya. Pasang ke
-`public/assets/games/kotak-misteri.webp`, lalu isi `pic: 'kotak-misteri'` di registry.
+Jangan menggambar timbangan (itu ikon Timbangan Seimbang) atau tanda tanya.
+Sinar yang keluar MELEWATI tepi peti memudar ke putih dan jadi noda bergerigi sesudah
+dipotong; dua ujungnya dihapus manual. Kalau digambar ulang, minta "cahaya tetap di dalam peti".
 
 ## `bengkel-listrik` (SD Kelas 5 & 6), SUDAH TERPASANG 2026-12-31
 

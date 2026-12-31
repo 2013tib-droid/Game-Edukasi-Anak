@@ -683,6 +683,7 @@ const ALL_GAMES: GameMeta[] = [
     subject: 'matematika',
     title: 'Kotak Misteri',
     emoji: '📦',
+    pic: 'kotak-misteri',
     template: 'mystery-box',
     draft: true,
     load: () => import('@/games/sd3/kotak-misteri'),
