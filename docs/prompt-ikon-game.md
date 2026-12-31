@@ -518,7 +518,7 @@ GAYA).
 
 ## Ikon "Mandi Busa" (`bubble-bath`) — 2026-12-31
 
-`mandi-busa` (Playgroup & TK, 🫧 cadangan) belum punya seni. Pakai BLOK GAYA + EKOR PROMPT
+`mandi-busa` (Playgroup & TK, 🫧 cadangan) **SUDAH TERPASANG** 2026-12-31 (gambar pemilik: bak mandi berwajah, bebek karet di tempat spons). Untuk mengganti: Pakai BLOK GAYA + EKOR PROMPT
 di atas, SATU baris per pesan. **Tanpa warna ungu** (abaikan "ungu muda" di BLOK GAYA).
 
 | id file | Baris prompt |
