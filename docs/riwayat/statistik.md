@@ -8,6 +8,7 @@
   - Ini **pengecualian kedua** dari larangan penghitung di area anak (yang pertama `countFreePlay`). Kebijakan Privasi diubah di commit yang sama (berlaku 31 Desember 2026).
   - **Build penguji tidak dihitung** (`TEST_TOGGLE_ALLOWED`), karena memakai Firebase produksi. Jadi angkanya tidak bisa dicoba dari link development.
   - **Cara membaca:** pembeli lama yang sedang tidak masuk akun juga terhitung di `lihat`. Hitungannya browser per hari, bukan orang unik.
+  - **Artifact dasbor sudah diperbarui 2026-12-31** (versi `1798688358-26a6`): kartu "Layar gembok" + judul 8 game baru (53/53 sesuai registry). Bulan tanpa peristiwa `gembok_` ditulis "belum ada data", bukan 0. **JEBAKAN:** artifact yang tayang bisa lebih baru daripada berkas repo (waktu itu perbaikan "belum ada data" & pembuangan tanda "contoh" cuma ada di artifact). Baca dulu versi tayangnya, lalu `edit_version`; jangan menerbitkan berkas repo mentah-mentah.
   - Dasbor (`docs/dasbor-statistik.html`): kartu baru "Layar gembok", dan "Klik beli" sekarang = landing + gembok. `statistik-game.mjs` tidak perlu diubah (peristiwanya ikut di tabel ketiga & JSON).
   - **Urutan rilis: Deploy backend (`functions`) DULU, baru Deploy web.** Terbalik = peristiwanya dibuang server, dan browser itu baru mengirim lagi besok.
   - Narasi: `LOCK_LINE` (1 baris, scope `engine`) → render #71 `only: engine`.
@@ -17,7 +18,7 @@
   - **Alur bulanan**: `node scripts/statistik-game.mjs --bulan=YYYY-MM --json` (PowerShell, dari `functions`) → menulis `statistik-YYYY-MM.json` (format `pp-statistik` versi 1: `gratis[]`, `akun{pernahMain, menamatkan, game[]}`, `peristiwa{}`), tabel teks tetap tercetak → unggah/seret/tempel di dasbor. Pola `statistik-*.json` di `.gitignore`. Skrip tetap read-only.
   - **Penyimpanan**: capability `db` artifact, aturan root `read/write: owner` — hanya pemilik yang bisa membaca (teruji: level `admin` membaca kosong). Satu dokumen per bulan `bulan/<YYYY-MM>`, harga di `pengaturan/harga`. Unggah ulang bulan yang sama = menimpa. **firestore.rules & koleksi `stats`/`progress` TIDAK dibuka ke client.**
   - Isi: kartu (pengunjung, coba gratis, klik beli, bayar, aktivasi, perkiraan pendapatan = bayar × harga perkenalan tk 19.000 · sd1 29.000 · sd2 39.000, bisa diubah) + selisih bulan lalu · corong landing→coba→beli→bayar→aktif + tabel per kelompok · game akun login dikelompokkan per kelompok (judul dari registry, ditanam di halaman — **game baru tampil sebagai id sampai `GAMES` di halaman itu diperbarui**), tanda "belum pernah ditamatkan" (≥ 3 akun, 0 hari) & "jarang ditamatkan" (≥ 5 akun, hari < ¼ akun) · game gratis dibuka vs ditamatkan · tabel bulan ke bulan (≥ 2 bulan).
-  - **Oktober 2026 terisi DATA CONTOH** (bertanda "contoh") — timpa dengan berkas Oktober asli kalau mau.
+  - Oktober 2026 tidak lagi bertanda "contoh" (dicek 2026-12-31). November belum diunggah.
   - Dasbor & JSON-nya HANYA angka jumlah — jangan pernah menambah email/uid/nama/kode.
   - Teruji headless 360 px & 1200 px (terang & gelap) dengan penyimpanan tiruan berisi 1 dan 2 bulan: nol scroll mendatar, nol error console selain font yang diblokir sesi.
 
